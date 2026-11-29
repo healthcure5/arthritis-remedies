@@ -15,7 +15,9 @@ e = lambda s: html.escape(str(s), quote=True)
 
 lib = json.load(open(os.path.join(HERE, 'library.json')))
 months = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(HERE, 'month*.json')))]
-cur = months[-1]
+import datetime
+_now = datetime.date.today().strftime('%Y-%m')
+cur = ([m for m in months if m['slug'] <= _now] or months[:1])[-1]
 
 KIND = {'routine': 'Routine', 'recipe': 'Recipe', 'challenge': 'Weekend challenge', 'letter': 'Sunday letter'}
 
@@ -71,15 +73,15 @@ def month_html(m):
             e(w['routine_note']), e(rc['title']), e(rc['serves']), e(rc['why']),
             ''.join('<li>%s</li>' % e(i) for i in rc['ingredients']), ''.join('<li>%s</li>' % e(s) for s in rc['steps']), e(w['challenge']))
     days = ''.join('<div class="day"><span>%d</span></div>' % d for d in range(1, 32))
-    return ('<section class="month" id="month"><p class="eye">This month · %s</p><h2>%s</h2><p class="lede2">%s</p>'
+    return ('<section class="month" data-slug="%s"%s><p class="eye">This month · %s</p><h2>%s</h2><p class="lede2">%s</p>'
             '<div class="mgrid"><div class="box"><h3>Your four weeks</h3><ol class="plan">%s</ol></div>'
             '<div class="box"><h3>%s</h3><ol>%s</ol><p class="safe">%s</p></div>'
             '<div class="tracker" id="tracker"><div class="trhead"><h3>%s tracker: %s</h3><button class="b b2 noprint" type="button" onclick="window.print()">Print the tracker</button></div>'
             '<p class="fine">Tick a box each day you do your routine. A day with a little still counts.</p><div class="days">%s</div>'
-            '<p class="fine">Total ticks this month: ______ &nbsp; One thing my hands do more easily now: ______________________</p></div></div>'
+            '<p class="fine">Total ticks this month: ______ &nbsp; %s: ______________________</p></div></div>'
             '<h3 class="noprint" style="margin:30px 0 10px">This month\'s Sunday emails</h3><div class="list grid noprint">%s</div></section>') % (
-        e(m['month']), e(m['theme']), e(m['intro']), plan, e(r['title']), ''.join('<li>%s</li>' % e(s) for s in r['steps']), e(r['safety']),
-        e(m['month']), e(m['theme']), days, weeks)
+        m['slug'], '' if m is cur else ' hidden', e(m['month']), e(m['theme']), e(m['intro']), plan, e(r['title']), ''.join('<li>%s</li>' % e(s) for s in r['steps']), e(r['safety']),
+        e(m['month']), e(m['theme']), days, e(m.get('tracker_line', 'One thing my hands do more easily now')), weeks)
 
 CSS = """
 .hd-in{min-height:64px}.members{font:700 14px Inter,sans-serif;color:var(--g2);background:#EEF4EA;border-radius:999px;padding:6px 12px}
@@ -137,6 +139,8 @@ main{padding:34px 0 60px}.lede2{font-size:20px;color:var(--soft);max-width:60ch;
 """
 
 JS = """
+(function(){var n=new Date(),k=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2),ms=[].slice.call(document.querySelectorAll('section.month')),pick=null;
+ms.forEach(function(m){if(m.dataset.slug<=k)pick=m});if(!pick)pick=ms[0];ms.forEach(function(m){m.hidden=(m!==pick)})})();
 (function(){var bs=document.querySelectorAll('.filters button'),its=document.querySelectorAll('#library .it');
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');var k=b.dataset.k;var L=document.getElementById('liblist'),S=document.getElementById('showall');if(k!=='all'){L.classList.remove('collapsed');S.hidden=true}its.forEach(function(i){i.style.display=(k==='all'||i.dataset.kind===k)?'':'none'})})});
 var S=document.getElementById('showall');if(S)S.addEventListener('click',function(){document.getElementById('liblist').classList.remove('collapsed');S.hidden=true});
@@ -169,7 +173,7 @@ def page():
 <div class="more noprint"><div class="box"><h3>Morning Coffee</h3><p>The members' chat, where you can say hello, share a win or ask other members what helps them. We check it every weekday.</p><a class="b b2" href="https://whop.com/hingecare/" target="_blank" rel="noopener">Open Morning Coffee</a></div>
 <div class="box"><h3>Need a break?</h3><p>Life gets busy, and some months are hard. Reply PAUSE to any Club email and we'll hold your spot. To change or cancel your membership, open your Whop account.</p><a class="b b2" href="https://whop.com/@me/settings/memberships/" target="_blank" rel="noopener">Manage membership</a></div></div></div>
 <p class="fine" style="margin-top:30px">This is general information, not personal medical advice. Be kind to yourself today, and check with your doctor before you try anything new.</p>
-</div></main><script>%s</script></body></html>""" % (CSS, month_html(cur), items_html(), len(lib), FORM, LIB_URL, JS)
+</div></main><script>%s</script></body></html>""" % (CSS, '<div id="month">%s</div>' % ''.join(month_html(m) for m in months), items_html(), len(lib), FORM, LIB_URL, JS)
 
 os.makedirs(os.path.join(ROOT, LIB_DIR), exist_ok=True)
 open(os.path.join(ROOT, LIB_DIR, 'index.html'), 'w').write(page())
