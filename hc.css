@@ -462,3 +462,22 @@ html a.b[href*="checkout"] ~ a.b[href*="checkout"]{background:transparent!import
 @media (prefers-reduced-motion:reduce){.js .finale .rush svg{transform:translateX(-25%)!important;animation:none!important}.finale .rush .spray{display:none}}
 /* footer links one per line */
 .ft-cols a{display:block!important;min-height:0!important;padding:8px 0!important;line-height:1.4}
+/* Nov 30: home hero merged. Headline, button and trust line sit on the photo; photo runs edge to edge at every width */
+.hero.full{display:flex;align-items:center;min-height:min(84vh,760px);background:#06343D}
+.hero.full .heroimg{position:absolute!important;inset:0!important;left:0!important;width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover;object-position:60% 22%;margin:0!important}
+.hero.full::before{display:block!important;content:"";position:absolute;inset:0;left:0;width:auto;z-index:1;background:linear-gradient(90deg,rgba(6,52,61,.93) 0%,rgba(6,52,61,.80) 34%,rgba(6,52,61,.28) 62%,rgba(6,52,61,0) 80%)}
+.hero.full .w>div{max-width:min(560px,46vw);padding:72px 0}
+.hero.full h1{color:#fff!important;font-size:clamp(38px,5.4vw,60px);text-wrap:balance}
+.hero.full .lede{color:#E3F0F1;max-width:34ch}
+.hero.full .trust{color:#CFE3E4}
+.hero.full .btns .b3,.hero.full .btns .b3:hover{background:#fff!important;color:#0B4A52!important;border-color:#fff!important;font-size:19px;padding:17px 30px}
+.hero.full .btns .b3:hover{background:#E6F2F3!important}
+.hero.full .btns .b3:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:860px){
+.hero.full{display:flex;align-items:flex-end;min-height:min(88vh,780px);min-height:min(88svh,780px)}
+.hero.full .heroimg{object-position:58% 12%}
+.hero.full::before{background:linear-gradient(180deg,rgba(6,52,61,0) 18%,rgba(6,52,61,.72) 40%,rgba(6,52,61,.95) 60%,#06343D 100%)}
+.hero.full .w>div{max-width:none;padding:0 0 30px;display:flex;flex-direction:column}
+.hero.full h1{order:1}.hero.full .lede{order:2;margin:12px 0 0;font-size:18px;max-width:40ch}.hero.full .btns{order:3;margin-top:18px}.hero.full .trust{order:4;margin-top:12px}
+.hero.full .btns .b3{width:100%;text-align:center;justify-content:center}
+}
