@@ -204,13 +204,19 @@ body.hc{--line:#5A6478;--muted:#141E30}
  .play{padding-left:max(40px,env(safe-area-inset-left));padding-right:max(40px,env(safe-area-inset-right))}
 }
 @media print{body{padding-left:0}}
-/* Home hero */
-.hero{background:linear-gradient(135deg,var(--green) 0%,var(--green-dk) 100%);color:#fff;border-radius:22px;padding:22px 22px 20px;position:relative;overflow:hidden}
-.hero>div{position:relative;z-index:1}
-.hero h1{color:#fff;margin:3px 0 2px}
-.hero .muted{color:#CDEBEC}
-.hero:after{content:"";position:absolute;right:-34px;top:-34px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.09)}
-.hero:before{content:"";position:absolute;right:26px;bottom:-40px;width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.06)}
+/* Home hero: distinct, energetic, with a weekly progress ring */
+.hero{background:linear-gradient(140deg,#0F818B 0%,#0B6B74 42%,#063C45 100%);color:#fff;border-radius:24px;padding:26px 24px;position:relative;overflow:hidden;display:flex;align-items:center;gap:18px}
+.hero .htext{position:relative;z-index:1;flex:1;min-width:0}
+.hero>div:not(.ring2){position:relative;z-index:1}
+.hero h1{color:#fff;margin:4px 0 2px;font-size:30px}
+.hero .muted{color:#BFE6E8}
+.hero .ring2{position:relative;z-index:1;width:112px;height:112px;flex:none}
+.hero .ring2 svg{width:100%;height:100%;transform:rotate(-90deg)}
+.hero .ring2 .rc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.hero .ring2 .rc b{font:800 32px var(--head);color:#fff;letter-spacing:-.02em}
+.hero .ring2 .rc span{font-size:12px;color:#BFE6E8;margin-top:3px}
+.hero:after{content:"";position:absolute;right:-54px;top:-54px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(255,168,88,.30),transparent 68%)}
+.hero:before{content:"";position:absolute;left:-30px;bottom:-54px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.05)}
 /* Add to Home Screen banner */
 .a2hs{position:fixed;left:0;right:0;bottom:calc(74px + env(safe-area-inset-bottom));z-index:9;margin:0 auto;width:calc(100% - 28px);max-width:540px;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:16px;padding:12px 12px 12px 14px;box-shadow:0 16px 42px -14px rgba(20,30,48,.65)}
 .a2hs[hidden]{display:none}
@@ -233,6 +239,6 @@ body.hc{--line:#5A6478;--muted:#141E30}
 </nav>
 <div id="a2hs" class="a2hs" hidden></div>
 <div id="player" class="play" hidden></div>
-<script src="app.js?v=14"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>

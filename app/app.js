@@ -278,7 +278,9 @@ function home(){
  shell('home');const p=plan(),r=RB[p.r],m=todayMood(),ls=last(),wc=thisWeek(),moved=daysSet()[ymd()],readToday=st.readOn===ymd(),card=todaysCard(),total=st.sessions.reduce((a,s)=>a+(s.sec||0),0);
  const away=ls&&gap(ls.date,ymd())>3;
  let h='<div class="stack">';
- h+=`<div class="hero"><div><p class="muted">${away?'Welcome back':greet()}</p><h1>Today's session</h1><p class="muted small" style="margin-top:4px">${new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}</p></div></div>`;
+ const gp=Math.min(1,st.goal?wc/st.goal:0),RC=289,roff=Math.round(RC*(1-gp));
+ h+=`<div class="hero"><div class="htext"><p class="muted">${away?'Welcome back':greet()}</p><h1>Today's session</h1><p class="muted small" style="margin-top:4px">${new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}</p></div>`
+ +`<div class="ring2" role="img" aria-label="${Math.min(wc,st.goal)} of ${st.goal} days this week"><svg viewBox="0 0 108 108" aria-hidden="true"><circle cx="54" cy="54" r="46" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="10"/><circle cx="54" cy="54" r="46" fill="none" stroke="#FFA958" stroke-width="10" stroke-linecap="round" stroke-dasharray="${RC}" stroke-dashoffset="${roff}"/></svg><div class="rc"><b>${Math.min(wc,st.goal)}/${st.goal}</b><span>this week</span></div></div></div>`;
  h+=`<div class="box week"><div style="flex:1;min-width:0"><b>This week:</b> ${Math.min(wc,st.goal)} of ${st.goal} days${wc>=st.goal?'. Goal reached.':''}</div>${dotsHTML(wc)}</div>`;
  h+=`<div class="stats"><div><b data-to="${monthDays()}">0</b><span>days this month</span></div><div><b data-to="${weekStreak()}">0</b><span>weeks at your goal</span></div><div><b data-to="${mins(total)}">0</b><span>minutes in total</span></div></div>`;
  const fu=followUp();
