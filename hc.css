@@ -494,3 +494,12 @@ html a.b[href*="checkout"] ~ a.b[href*="checkout"]{background:transparent!import
 .hd.over:not(.solid):not(:has(.mnav[open])) .mnav summary::before{background:#fff!important;box-shadow:0 -8px 0 #fff,0 8px 0 #fff!important}
 .hd.over:not(.solid):not(:has(.mnav[open])) .mnav summary:hover{background:rgba(255,255,255,.16)!important}
 .hd.over:not(.solid):not(:has(.mnav[open])){background-repeat:no-repeat!important;background-origin:border-box!important}
+/* Nov 30: hero photo a little smaller so more of the man shows (less zoomed-in crop) */
+@media (min-width:861px){
+.hero.full .heroimg{left:20%!important;width:80%!important;object-position:50% 25%}
+.hero.full::before{background:linear-gradient(90deg,#06343D 0%,#06343D 20%,rgba(6,52,61,.86) 34%,rgba(6,52,61,.30) 58%,rgba(6,52,61,0) 76%)}
+}
+@media (max-width:860px){
+.hero.full .heroimg{bottom:auto!important;height:60%!important;object-position:55% 20%}
+.hero.full::before{background:linear-gradient(180deg,rgba(6,52,61,0) 30%,rgba(6,52,61,.78) 50%,#06343D 60%,#06343D 100%)}
+}
