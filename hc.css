@@ -28,13 +28,13 @@ h1,h2,h3{font-family:Fraunces,Lora,Georgia,serif;color:var(--g);font-weight:600;
 .eye{font:700 13px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--g2);margin:0 0 10px}
 h1{font-size:clamp(34px,5vw,50px);line-height:1.08}
 .lede{font-size:clamp(19px,2vw,21px);color:var(--soft);margin:18px 0 24px;max-width:36ch}
-.trust{margin:18px 0 0;font-size:16px;color:var(--soft)}
+.trust{margin:18px 0 0;font-size:13px;color:var(--soft)}
 .heroimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;display:block}
 .cover{width:min(360px,80%);aspect-ratio:3/4;object-fit:cover;border-radius:12px;box-shadow:0 30px 50px -24px rgba(31,58,39,.55);display:block;margin:0 auto}
 .buy{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin-top:6px;max-width:460px}
 .buy .price{font:600 40px/1 Fraunces,Georgia,serif;color:var(--g);margin:0}.buy .price small{font:500 16px Inter,sans-serif;color:var(--soft)}
 .buy .b{width:100%;margin-top:14px}.buy .fine{margin:10px 0 0}
-.fine{font-size:16px;color:var(--soft)}
+.fine{font-size:13px;line-height:1.5;color:var(--soft)}
 section.s{padding:56px 0;border-top:1px solid var(--line)}section.alt{background:var(--sand)}
 h2{font-size:clamp(28px,3.4vw,38px);line-height:1.14;margin-bottom:10px}.sub{color:var(--soft);margin:0 0 28px;max-width:62ch}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.cards.two{grid-template-columns:repeat(2,1fr)}
@@ -66,7 +66,7 @@ textarea{min-height:140px}.check{display:flex;gap:12px;align-items:flex-start;fo
 .ok{background:#E2EAD9;color:var(--g);border-radius:14px;padding:16px 18px;font-weight:600}
 .center{text-align:center}.center .btns{justify-content:center}.center .sub{margin-left:auto;margin-right:auto}
 .ft{background:var(--g);color:#DDE8D8;padding:34px 0;font-size:16px}.ft a{color:#fff;display:inline-block;padding:6px 0}.ft p{margin:6px 0}
-.ft-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 24px;margin:16px 0 20px}.ft-cols h4{font:700 13px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}.ft-cols a{display:block;padding:4px 0;font-size:15.5px}.ft-fine{font-size:14px;color:#AEC2A8;margin:4px 0 0}@media(max-width:860px){.ft-cols{grid-template-columns:repeat(2,1fr)}}
+.ft-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 24px;margin:16px 0 20px}.ft-cols h4{font:700 13px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}.ft-cols a{display:block;padding:4px 0;font-size:15.5px}.ft-fine{font-size:13px;color:#AEC2A8;margin:4px 0 0}@media(max-width:860px){.ft-cols{grid-template-columns:repeat(2,1fr)}}
 .vids{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;grid-column:1 / -1;margin-top:28px}.vids figure{margin:0}.vids video,.vids img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;background:var(--sand);display:block}.vids figcaption{font-size:15px;color:var(--soft);margin-top:8px}@media(max-width:860px){.vids{grid-template-columns:1fr 1fr}}@media(max-width:600px){.vids{grid-template-columns:1fr}}
 .vids.two{grid-template-columns:repeat(2,1fr)}.vids.one{grid-template-columns:1fr;max-width:720px;margin:28px auto 6px}.vids.one video{aspect-ratio:16/9}.vids.one figcaption{text-align:center}@media(max-width:600px){.vids.two{grid-template-columns:1fr}}
 /* scroll reveal (JS-gated: no-JS and reduced-motion show everything) */
@@ -119,7 +119,7 @@ ul.crosses li::before{content:"";position:absolute;left:0;top:.2em;width:24px;he
 .check{min-height:44px;padding:4px 0;cursor:pointer}.check input{width:28px;height:28px}
 label{display:block;min-height:24px}
 
-.payline{font:600 15px/1.45 Inter,system-ui,sans-serif;color:var(--soft);margin:10px 0 0}
+.payline{font:600 13px/1.45 Inter,system-ui,sans-serif;color:var(--soft);margin:10px 0 0}
 
 .b3{background:#1E6670;color:#fff;box-shadow:0 4px 0 #14474E}
 .b3:hover{background:#25747F}
@@ -306,7 +306,7 @@ s.was{color:#5f6560!important}
 /* Nov 27 graphic-designing pass: visible text menu on computers, larger small labels, 44px footer links */
 @media (min-width:1100px){.hd .nav{display:flex;gap:26px;margin-left:auto;margin-right:18px}.hd .nav a{font-size:17px;padding:12px 0}}
 .eye,.ft-cols h4{font-size:15px}
-.ft-fine,p.ft-fine{font-size:16px}
+.ft-fine,p.ft-fine{font-size:13px}
 footer a,.ft a{padding:10px 0}.ft-cols a,.ft-cols p a{min-height:44px}
 .mnav summary{font-size:12px}
 .vidbtn{font:600 15px/1 Inter,system-ui,sans-serif}
