@@ -481,3 +481,16 @@ html a.b[href*="checkout"] ~ a.b[href*="checkout"]{background:transparent!import
 .hero.full h1{order:1}.hero.full .lede{order:2;margin:12px 0 0;font-size:18px;max-width:40ch}.hero.full .btns{order:3;margin-top:18px}.hero.full .trust{order:4;margin-top:12px}
 .hero.full .btns .b3{width:100%;text-align:center;justify-content:center}
 }
+/* Nov 30: home header sits clear on top of the hero photo, then turns solid once you scroll */
+.hd.over{position:fixed;left:0;right:0;top:0;transition:background-color .3s ease,border-color .3s ease,box-shadow .3s ease}
+.hd.over:not(.solid):not(:has(.mnav[open])){background:linear-gradient(180deg,rgba(6,52,61,.62) 0%,rgba(6,52,61,.28) 60%,rgba(6,52,61,0) 100%)!important;border-bottom-color:transparent!important;box-shadow:none!important}
+.hd.over:not(.solid):not(:has(.mnav[open])) .brand,.hd.over:not(.solid):not(:has(.mnav[open])) .brand .lg{color:#fff!important}
+.hd.over:not(.solid):not(:has(.mnav[open])) .nav a{color:#fff!important;text-shadow:0 1px 8px rgba(6,52,61,.45)}
+.hd.over:not(.solid):not(:has(.mnav[open])) .nav a:hover{border-bottom-color:#fff}
+.hd.over:not(.solid):not(:has(.mnav[open])) .mnav summary{color:#fff!important;border-color:rgba(255,255,255,.75)!important;background:transparent!important}
+.hd.over.solid{background:rgba(250,250,247,.94)!important;backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);box-shadow:0 8px 24px -18px rgba(6,52,61,.5)}
+.hd.over~main .hero.full{padding-top:72px}
+@media (max-width:860px){.hd.over~main .hero.full{padding-top:0}}
+.hd.over:not(.solid):not(:has(.mnav[open])) .mnav summary::before{background:#fff!important;box-shadow:0 -8px 0 #fff,0 8px 0 #fff!important}
+.hd.over:not(.solid):not(:has(.mnav[open])) .mnav summary:hover{background:rgba(255,255,255,.16)!important}
+.hd.over:not(.solid):not(:has(.mnav[open])){background-repeat:no-repeat!important;background-origin:border-box!important}
