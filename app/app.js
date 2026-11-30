@@ -235,6 +235,7 @@ function shell(tab,back){nav.hidden=false;backBtn.hidden=!back;document.querySel
 backBtn.onclick=()=>{history.length>1?history.back():go('#/home')};
 function on(sel,fn){document.querySelectorAll(sel).forEach(el=>el.addEventListener('click',()=>fn(el)))}
 function $(id){return document.getElementById(id)}
+function countUp(root){const red=matchMedia('(prefers-reduced-motion:reduce)').matches;root.querySelectorAll('[data-to]').forEach(e=>{const to=+e.dataset.to||0;if(red||!to){e.textContent=to;return}const dur=900,t0=performance.now();(function s(t){const p=Math.min(1,(t-t0)/dur);e.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)})(t0)})}
 /* ================= onboarding ================= */
 function onboard(step){
  step=+step||0;nav.hidden=true;backBtn.hidden=true;
@@ -274,11 +275,12 @@ function onboard(step){
 /* ================= today ================= */
 function dotsHTML(wc){return`<div class="dots" aria-hidden="true">${Array.from({length:Math.max(st.goal,wc)},(_,i)=>`<i class="${i<wc?'on':''}"></i>`).join('')}</div>`}
 function home(){
- shell('home');const p=plan(),r=RB[p.r],m=todayMood(),ls=last(),wc=thisWeek(),moved=daysSet()[ymd()],readToday=st.readOn===ymd(),card=todaysCard();
+ shell('home');const p=plan(),r=RB[p.r],m=todayMood(),ls=last(),wc=thisWeek(),moved=daysSet()[ymd()],readToday=st.readOn===ymd(),card=todaysCard(),total=st.sessions.reduce((a,s)=>a+(s.sec||0),0);
  const away=ls&&gap(ls.date,ymd())>3;
  let h='<div class="stack">';
  h+=`<div class="hero"><div><p class="muted">${away?'Welcome back':greet()}</p><h1>Today's session</h1><p class="muted small" style="margin-top:4px">${new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}</p></div></div>`;
  h+=`<div class="box week"><div style="flex:1;min-width:0"><b>This week:</b> ${Math.min(wc,st.goal)} of ${st.goal} days${wc>=st.goal?'. Goal reached.':''}</div>${dotsHTML(wc)}</div>`;
+ h+=`<div class="stats"><div><b data-to="${monthDays()}">0</b><span>days this month</span></div><div><b data-to="${weekStreak()}">0</b><span>weeks at your goal</span></div><div><b data-to="${mins(total)}">0</b><span>minutes in total</span></div></div>`;
  const fu=followUp();
  if(fu)h+=`<div class="box tint" id="fu"><h3 style="margin-bottom:6px">A quick question</h3><p>After your last session (${esc(fu.name)}), did your joints feel worse for more than two hours afterwards?</p><div class="btns" style="margin-top:12px"><button class="btn line sm" data-a="yes">Yes</button><button class="btn line sm" data-a="no">No</button><button class="btn line sm" data-a="unsure">Not sure</button></div></div>`;
  if(soreRun())h+=`<div class="box warm"><h3 style="margin-bottom:6px">Your joints have been sore for a few days</h3><p>It may be worth checking in with your doctor or a physical therapist. In the meantime, Easy day and the Breathing break are here for you.</p><p style="margin-top:8px"><a href="#/safety">When to stop and get help</a></p></div>`;
@@ -290,7 +292,7 @@ function home(){
  h+=`<div class="box warm"><h3 style="margin-bottom:6px">Sore day or flare?</h3><p>Rest is part of looking after your joints. If you'd like to move, these are very easy.</p><div class="btns" style="margin-top:12px"><a class="btn line sm" href="#/r/easy">Easy day</a><a class="btn line sm" href="#/r/breathe">Breathing break</a></div><p style="margin-top:10px"><a href="#/flare">What helps on flare days</a></p></div>`;
  if(st.focus.length){const ids=[...new Set(st.focus.map(f=>JOINTS[f][1]))];h+=`<h2 style="margin-top:6px">For your ${st.focus.map(f=>JOINTS[f][0].toLowerCase()).join(', ').replace(/, ([^,]*)$/,' and $1')}</h2><div class="list">${ids.map(rowR).join('')}</div>`}
  h+=`<p class="note">Hinge App offers general wellness information, not medical advice. Move slowly, never push into sharp pain, and check with your doctor or physical therapist if you are unsure. <a href="#/safety">When to stop</a></p></div>`;
- app.innerHTML=h;
+ app.innerHTML=h;countUp(app);
  on('.faces button',b=>{const v=+b.dataset.m;st.checkins=st.checkins.filter(c=>c.date!==ymd());st.checkins.push({date:ymd(),m:v});save();home()});
  on('#fu button',b=>{const s=last();s.asked=true;s.worse=b.dataset.a==='yes';if(s.worse)st.lighten=ymd();save();home()});
  $('go').onclick=()=>startPlay(r);
@@ -366,7 +368,7 @@ function me(){
  const r2=st.checkins.filter(c=>gap(c.date,t)<14),p2=st.checkins.filter(c=>{const x=gap(c.date,t);return x>=14&&x<28});
  let trend='';if(r2.length>=3&&p2.length>=3){const a=good(r2),b=good(p2);trend=a>b+.1?'Your joints felt "Good" or "Great" more often in the last two weeks.':a<b-.1?'Your joints have felt sore more often lately. Go easy, and try Easy day on harder days.':'How your joints feel has been fairly steady this month.'}
  const la=st.acts[st.acts.length-1],fa=st.acts[0],due=st.activity&&(!la||gap(la.date,t)>=14);
- let h=`<div class="stack"><h1>Your progress</h1><div class="stats"><div><b>${monthDays()}</b><span>days moved this month</span></div><div><b>${weekStreak()}</b><span>weeks in a row at your goal</span></div><div><b>${mins(total)}</b><span>minutes in total</span></div></div>
+ let h=`<div class="stack"><h1>Your progress</h1><div class="stats"><div><b data-to="${monthDays()}">0</b><span>days moved this month</span></div><div><b data-to="${weekStreak()}">0</b><span>weeks in a row at your goal</span></div><div><b data-to="${mins(total)}">0</b><span>minutes in total</span></div></div>
  <div class="box week"><div style="flex:1;min-width:0"><b>This week:</b> ${Math.min(wc,st.goal)} of ${st.goal} days</div>${dotsHTML(wc)}</div>`;
  if(st.activity){h+=`<div class="box"><h3>${esc(st.activity)}</h3>`;
   h+=due?`<p style="margin-top:6px">How easy is this for you right now?</p><div class="nums" role="group" aria-label="0 means very hard, 10 means very easy">${Array.from({length:11},(_,i)=>`<button data-v="${i}">${i}</button>`).join('')}</div><div class="scale"><span>0 = very hard</span><span>10 = very easy</span></div>`
@@ -376,7 +378,7 @@ function me(){
  <div class="box"><h3>Recent sessions</h3>${st.sessions.length?`<div class="list" style="margin-top:10px">${st.sessions.slice(-5).reverse().map(s=>`<div><b>${esc(s.name)}</b><br><span class="muted small">${fmt(s.date,{weekday:'short',month:'short',day:'numeric'})} &middot; ${mins(s.sec)} min${s.feel?' &middot; felt '+({easy:'too easy',right:'just right',hard:'too hard'})[s.feel]:''}</span></div>`).join('')}</div>`:'<p class="muted" style="margin-top:6px">Your finished routines will show up here.</p>'}</div>
  <div class="btns"><a class="btn line sm" href="#/summary">Summary for your doctor</a><a class="btn line sm" href="#/settings">Settings and reminders</a></div>
  <p class="note">Your progress is saved on this device only. We don't collect it.</p></div>`;
- app.innerHTML=h;on('.nums button',b=>{st.acts.push({date:ymd(),v:+b.dataset.v});save();me()});
+ app.innerHTML=h;countUp(app);on('.nums button',b=>{st.acts.push({date:ymd(),v:+b.dataset.v});save();me()});
 }
 function summary(){
  shell('me',true);const t=ymd(),ss=st.sessions.filter(s=>gap(s.date,t)<28),cc=st.checkins.filter(c=>gap(c.date,t)<28);

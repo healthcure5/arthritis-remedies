@@ -17,21 +17,21 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 /* Layout: one calm column; Today is a numbered session (check in, move, learn); light, flat, high-contrast for older eyes */
 :root{
  --bg:#F1F6F5;--surface:#FFFFFF;--line:#CFDBD9;--ink:#141E30;--muted:#47574F;
  --green:#0B6B74;--green-dk:#06525A;--green-soft:#DBEDEE;--sun:#F4B740;--sun-soft:#FCF0D2;
  --alert:#9B2C12;--alert-soft:#FCE8E1;
- --body:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif;--head:Literata,Georgia,"Times New Roman",serif;
+ --body:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif;--head:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
  --r:18px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 var(--body);padding-bottom:calc(100px + env(safe-area-inset-bottom))}
-h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.2;margin:0;text-wrap:balance;color:var(--ink)}
-h1{font-size:30px}h2{font-size:24px}h3{font-size:21px}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance;color:var(--ink)}
+h1{font-size:32px}h2{font-size:25px}h3{font-size:21px}
 p{margin:0}
 a{color:var(--green-dk);text-underline-offset:3px}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -43,8 +43,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top .back{margin-right:4px;border:0;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line);border-radius:12px;min-height:48px;padding:0 16px;font-weight:700}
 .top .back[hidden]{display:none}
 main{max-width:720px;margin:0 auto;padding:20px max(18px,env(safe-area-inset-right)) 24px max(18px,env(safe-area-inset-left))}
-.stack{display:flex;flex-direction:column;gap:16px}
-.box{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:20px}
+.stack{display:flex;flex-direction:column;gap:20px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 1px 3px rgba(20,30,48,.04)}
 .box.tint{background:var(--green-soft);border-color:transparent}
 .box.warm{background:var(--sun-soft);border-color:transparent}
 .box.alert{background:var(--alert-soft);border-color:transparent}
@@ -107,10 +107,10 @@ a.row:hover{border-color:var(--green)}
 .nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:12px}
 .nums button{border:0;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--line);border-radius:12px;min-height:56px;font-weight:700;font-size:20px}
 .scale{display:flex;justify-content:space-between;font-size:15px;color:var(--muted);margin-top:6px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.stats div{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:14px 8px;text-align:center}
-.stats b{display:block;font:700 30px var(--head);font-variant-numeric:tabular-nums}
-.stats span{font-size:15px;color:var(--muted);line-height:1.3;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px 10px;text-align:center;box-shadow:0 1px 3px rgba(20,30,48,.04)}
+.stats b{display:block;font:800 40px var(--head);letter-spacing:-.03em;color:var(--green);font-variant-numeric:tabular-nums;line-height:1}
+.stats span{font-size:14px;color:var(--muted);line-height:1.3;display:block;margin-top:8px}
 .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
 .cal span{font-size:14px;color:var(--muted);font-weight:700}
 .cal i{display:flex;align-items:center;justify-content:center;aspect-ratio:1;max-width:42px;width:100%;margin:0 auto;border-radius:50%;font-style:normal;font-size:15px;color:var(--muted);background:var(--bg)}
@@ -233,6 +233,6 @@ body.hc{--line:#5A6478;--muted:#141E30}
 </nav>
 <div id="a2hs" class="a2hs" hidden></div>
 <div id="player" class="play" hidden></div>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>
