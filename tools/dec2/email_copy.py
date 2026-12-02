@@ -420,7 +420,7 @@ _T3 = {
  27: ["Print the doctor sheet from My Plan.", "Write your three biggest questions on it.", "Put it in your bag for your next visit."],
  28: ["Look over four weeks of ticks and pain numbers.", "Mark what to keep, what to drop and what to work on next.", "Reply to our check-in email with your list."],
  29: ["After coffee: your bed moves.", "After lunch: your chair stands.", "After dinner: a short walk. Write these hooks on a note for the fridge."],
- 30: ["Do your three favorite moves from the month.", "Open My Plan to see your report and certificate.", "Reply and tell me what you can do now that was hard on day 1."],
+ 30: ["Do your three favorite moves from the month.", "Open My Plan to see your report and certificate.", "Pick the one habit you'll keep going next month."],
 }
 def three(n):
     return ('<p style="font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 8px">Your three things today:</p>'
