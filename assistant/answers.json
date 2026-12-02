@@ -1,9 +1,10 @@
 {
+ "updated": "2026-12-02",
  "ai_url": "",
  "greeting": "Hi, I'm the Hinge Care help box. Ask me about your order, the books, the Program or easing arthritis, and I'll answer right away.",
- "fallback": "I don't have a good answer for that one yet. Send it to us below and a real person will reply within one day.",
+ "fallback": "I don't have a good answer for that one yet. Send it to us and a real person will reply within one day.",
  "chips": [
-  "free-guide-missing",
+  "free-book-missing",
   "book-access",
   "where-start",
   "prices",
@@ -12,44 +13,56 @@
  ],
  "answers": [
   {
-   "id": "free-guide-missing",
+   "id": "free-book-missing",
    "cat": "Getting your things",
    "kind": "simple",
-   "q": "I signed up but didn't get my free guide",
-   "keys": "free guide didn't get never got not arrived missing signed up where is my guide email 7 bad habits download",
-   "a": "Sorry about that. The guide usually arrives within a few minutes from arthritis@myhingecare.com. Check your Promotions or Spam folder and search for \"Hinge Care\". You can also open it straight away here: <a href=\"https://myhingecare.com/guide-files/7-bad-habits-that-keep-you-stuck.pdf\">7 Bad Habits for Arthritis</a>."
+   "q": "I signed up but didn't get my free book",
+   "keys": "free book free guide didn't get never got not arrived missing signed up where is my book guide email 7 bad habits download pdf",
+   "wants": "their free book open in the next two minutes, without hunting",
+   "a": "The free book usually arrives within a few minutes from arthritis@myhingecare.com, sender name Hinge Care. It often lands in Promotions or Spam, so search the inbox for \"Hinge Care\". They can also open it straight away: 7 Bad Habits for Arthritis at https://myhingecare.com/guide-files/7-bad-habits-that-keep-you-stuck.pdf, or with bigger text at https://myhingecare.com/read/7-bad-habits.html. The other two free books: 7 Things Not to Buy for Arthritis (https://myhingecare.com/free-guide-money.html) and 7 Well-Meant Mistakes with a Parent Who Has Arthritis (https://myhingecare.com/free-guide-parent.html).",
+   "next": "Will I keep getting emails? Yes, a few short ones with easy things to try, and every one has a one-tap Unsubscribe link."
   },
   {
    "id": "book-access",
    "cat": "Getting your things",
    "kind": "simple",
+   "verify": true,
    "q": "I bought The Joint Reset. Where is it?",
-   "keys": "bought book joint reset where find open download purchased paid can't find get my book pdf",
-   "a": "Your book is in your Whop account. Go to <a href=\"https://whop.com/hingecare\">whop.com/hingecare</a>, sign in with the email you used to pay, and you'll find The Joint Reset under your purchases. It opens on any phone, tablet or computer, and you can download and print it."
+   "keys": "bought book joint reset where find open download purchased paid can't find get my book pdf read",
+   "wants": "the book open on their screen right now, and to know their money wasn't lost",
+   "a": "The book arrives by email from Hinge Care right after buying, with a button that says Read The Joint Reset. It opens on any phone, tablet or computer, and they can print it. If the email isn't there, check Promotions and Spam and search for \"Hinge Care\". After checking they bought, the private instructions give the direct link to send.",
+   "next": "Can I print it or read it on my tablet? Yes, both."
   },
   {
    "id": "program-access",
    "cat": "Getting your things",
    "kind": "simple",
+   "verify": true,
    "q": "How do I open the Hinge Care Program?",
-   "keys": "program open access course start lessons where how get into find program bought",
-   "a": "The Program lives in your Whop account. Go to <a href=\"https://whop.com/hingecare\">whop.com/hingecare</a>, sign in with the email you used to buy it, and open The Hinge Care Program. Pick your kind of arthritis and the Next button takes you through the lessons that fit you."
+   "keys": "program open access course start lessons where how get into find program bought account make account",
+   "wants": "to be inside the Program and on Day 1 today",
+   "a": "The Program link arrives by email from Hinge Care right after buying (button: Open the Program). The first time, tap Make your account and use the same email they bought the Program with, then make up a username and password. After that, they sign in with that username and password. Tip: save it to the phone's home screen or bookmarks so it's one tap away. Start with the short welcome, then Day 1.",
+   "next": "Which lessons do I do first? Pick your kind of arthritis, and the Next button leads through the lessons that fit you."
   },
   {
    "id": "login",
    "cat": "Getting your things",
    "kind": "simple",
-   "q": "I can't sign in",
-   "keys": "can't sign in log in login password forgot locked out code doesn't work account",
-   "a": "On the Whop sign-in page, type the email you used to pay and ask for a sign-in code, or tap \"Forgot password\". The code comes by email within a minute or two, so check Spam too. Still stuck? Send us a note with the email you paid with and we'll sort it out within one day."
+   "q": "I can't sign in to the Program",
+   "keys": "can't sign in log in login password forgot locked out username doesn't work account",
+   "wants": "to get back in without a fight, today",
+   "a": "On the Program's sign-in screen, tap Forgot password?, type the email they bought the Program with, and tap Send me the link. A link to make a new password arrives by email within a few minutes, so check Spam too. If they haven't made an account yet, tap Make your account instead and use the email they bought with. Still stuck? They can reply with the email they paid with and a person sorts it out within one day.",
+   "next": "Do I need a new account on each device? No, the same username and password work on every device."
   },
   {
    "id": "receipt",
    "cat": "Getting your things",
    "kind": "simple",
-   "q": "I paid but didn't get a receipt or email",
+   "q": "I paid but didn't get an email",
    "keys": "paid no receipt no email confirmation order didn't receive charged nothing came",
-   "a": "Whop sends the receipt, so look for an email from Whop, including in Spam and Promotions. Your purchase is already in your account at whop.com/hingecare when you sign in with the same email. If you can't see it there, tell us the email you paid with and we'll check."
+   "wants": "proof the order went through and their product in hand",
+   "a": "Checkout runs through Whop, and the product itself comes by email from Hinge Care right after paying. It can land in Promotions or Spam, so search for \"Hinge Care\". If nothing is there, ask for the email they paid with; a person checks and sends it within one day.",
+   "next": "Was I charged twice? If they see two charges, they tell us and a person refunds the extra one within one day."
   },
   {
    "id": "app",
@@ -57,7 +70,9 @@
    "kind": "simple",
    "q": "Where is the Hinge App?",
    "keys": "app hinge app chair routine download install phone app store",
-   "a": "The Hinge App comes with the Program. It opens right in your web browser, so there's nothing to install. Open the Program in your Whop account and you'll find the Hinge App inside."
+   "wants": "to start the routine without installing anything",
+   "a": "The Hinge App comes with the Program. It opens right in the web browser inside the Program, so there's nothing to install.",
+   "next": "Does it talk me through the moves? Yes, a voice counts you through each move, and every move has a seated version."
   },
   {
    "id": "devices",
@@ -65,7 +80,9 @@
    "kind": "simple",
    "q": "Will it work on my phone, tablet or computer?",
    "keys": "phone tablet ipad computer laptop kindle work device android iphone",
-   "a": "Yes. The books, the Program and the Hinge App all work on phones, tablets and computers. The books are PDFs, so you can also print them."
+   "wants": "to know it'll work on what they already own",
+   "a": "Yes. The books, the Program and the Hinge App all work on phones, tablets and computers. The books can be printed too.",
+   "next": "Can I use it on more than one device? Yes."
   },
   {
    "id": "bigger-text",
@@ -73,7 +90,9 @@
    "kind": "simple",
    "q": "The writing is too small",
    "keys": "text too small bigger larger font size read eyes eyesight hard to read zoom",
-   "a": "The free guide has a bigger-text version with A+ and A- buttons: <a href=\"https://myhingecare.com/read/7-bad-habits.html\">read it with bigger text</a>. In any PDF you can also spread two fingers on the screen to zoom, or print it out. If something is still hard to read, tell us which page and we'll help."
+   "wants": "to read comfortably without squinting",
+   "a": "The free book has a bigger-text version with A+ and A- buttons: https://myhingecare.com/read/7-bad-habits.html. In any PDF, spread two fingers on the screen to zoom, or print it. The Program has its own text-size buttons. If a page is still hard to read, ask which page and a person will help.",
+   "next": "Can I print it? Yes."
   },
   {
    "id": "print",
@@ -81,7 +100,9 @@
    "kind": "simple",
    "q": "Can I print it?",
    "keys": "print printer paper copy printout",
-   "a": "Yes. The guides and The Joint Reset are PDFs you keep, so download them and print as many copies as you like for your own use."
+   "wants": "a paper copy on the kitchen table",
+   "a": "Yes. The free books and The Joint Reset can be printed as many times as they like for their own use.",
+   "next": "Is there a large-print version? Zooming before printing makes the text bigger."
   },
   {
    "id": "tech",
@@ -89,7 +110,9 @@
    "kind": "simple",
    "q": "A page or video won't load",
    "keys": "page won't load video not playing broken error blank stuck not working glitch freeze",
-   "a": "Try refreshing the page first, then try another browser like Chrome or Safari. If a video still won't play, check your internet connection. Still not working? Tell us which page or lesson and what you see, and we'll fix it."
+   "wants": "the page working, and to know it isn't their fault",
+   "a": "Steps: 1) refresh the page, 2) try another browser such as Chrome or Safari, 3) check the internet connection. Program videos open on YouTube, so YouTube needs to work on that device. Still not working? Ask which page or lesson and what they see; a person fixes it within one day.",
+   "next": "Will I lose my progress? No, ticking a lesson saves it to their account."
   },
   {
    "id": "prices",
@@ -102,7 +125,9 @@
    ],
    "q": "What does everything cost?",
    "keys": "price prices cost how much what does it cost expensive cheap pay",
-   "a": "The 7 Bad Habits guide is free. <a href=\"https://myhingecare.com/book.html\">The Joint Reset</a> is $17. <a href=\"https://myhingecare.com/course-info.html\">The Hinge Care Program</a> is $97 ($77 if you already have the book). <a href=\"https://myhingecare.com/club.html\">The Club</a> is $9 a month for the first 50 members, then $19. <a href=\"https://myhingecare.com/personal-plan.html\">The Personal Joint Plan</a> is $247 for 30 days with our team. <a href=\"https://myhingecare.com/circle.html\">The Circle</a> is $297. The book and Program are paid once and yours to keep."
+   "wants": "to know the full cost up front, with no surprises",
+   "a": "Free books: three of them, free. The Joint Reset (https://myhingecare.com/book.html): $17, paid once. The Hinge Care Program (https://myhingecare.com/course-info.html): $97 paid once, or $77 for people who own the book. The Club (https://myhingecare.com/club.html): $9 a month for the first 50 members (then $19 for new members), or $90 a year, cancel any time. Your Personal Joint Plan (https://myhingecare.com/personal-plan.html): $247, one payment, 30 days with the team. The Circle (https://myhingecare.com/circle.html): $297, nothing charged until both sides agree it's a good fit. Every paid product has a 30-day money-back promise. Always check the site page before quoting: prices can change.",
+   "next": "Which one should I start with? See where-start."
   },
   {
    "id": "where-start",
@@ -110,7 +135,9 @@
    "kind": "simple",
    "q": "Where should I start?",
    "keys": "where start begin new first which one recommend best for me what should i get",
-   "a": "Start with the free guide, <a href=\"https://myhingecare.com/guide.html\">7 Bad Habits for Arthritis</a>. It shows the habits that keep joints stiff and an easy fix for each. If it helps, The Joint Reset ($17) goes deeper on what's worth your money, and the Program helps you actually build those habits into your day."
+   "wants": "one clear first step, without spending money they don't need to",
+   "a": "Start free: 7 Bad Habits for Arthritis (https://myhingecare.com/guide.html) shows the habits that keep joints stiff and what to do instead. Or the free five-morning email challenge (https://myhingecare.com/challenge.html), one small thing each morning. If those help and they want the whole picture, The Joint Reset ($17) is next; the Program helps them actually do it day by day.",
+   "next": "Is the free book really free? Yes, no card needed."
   },
   {
    "id": "book-vs-program",
@@ -118,7 +145,9 @@
    "kind": "simple",
    "q": "What's the difference between the book and the Program?",
    "keys": "difference book program which one compare vs versus both",
-   "a": "The Joint Reset tells you what helps, so it's great for looking things up. The Program helps you actually do it, with short videos, a path for your kind of arthritis and the Hinge App. Book owners get the Program for $77 instead of $97."
+   "wants": "to pick the one that fits how they like to learn, and not pay for both if they don't need it",
+   "a": "The Joint Reset is for people who like to read and look things up: what helps, what's worth the money, a morning routine and a flare-day plan. The Program is for people who know what to do but find it hard to keep doing on stiff mornings: one short lesson a day with videos, a path for their kind of arthritis, and the Hinge App. Book owners get the Program for $77 instead of $97.",
+   "next": "Can I get the book first and the Program later? Yes, and the $77 price is there for book owners."
   },
   {
    "id": "pay-methods",
@@ -126,15 +155,19 @@
    "kind": "simple",
    "q": "How can I pay?",
    "keys": "pay payment card credit debit apple pay google pay paypal checkout",
-   "a": "You can pay by card, Apple Pay or Google Pay at checkout. Checkout runs through Whop, which also keeps your purchases in one account."
+   "wants": "to pay the way they're comfortable with",
+   "a": "Card, Apple Pay or Google Pay at checkout on myhingecare.com. The payment box is run by Whop.",
+   "next": "Is it safe? The card details go to Whop's checkout, not to us."
   },
   {
    "id": "club",
    "cat": "Prices and choosing",
    "kind": "simple",
    "q": "What is the Club?",
-   "keys": "club membership monthly what is the club sunday letter recipe routine library ask andre",
-   "a": "The Club gives you a little more ease each month, one part of your body at a time. Each month has a four-week plan (December is warm hands, January is stronger legs and easier knees), one Sunday email with everything for the week, a members' library of more than 30 routines, recipes and letters, and Ask Andre, where you send a question and get your own answer by email. It's $9 a month for the first 50 members, then $19, or $90 a year. Cancel any time. <a href=\"https://myhingecare.com/club.html\">See the Club</a>."
+   "keys": "club membership monthly what is the club sunday email recipe routine library ask hinge care ask andre",
+   "wants": "a little more ease each month, with someone keeping them going",
+   "a": "Each month the Club works on one part of the body with a four-week plan (December: warm hands; January: stronger legs and easier knees). Members get one Sunday email with the week's routine, a plant-based recipe, a small weekend challenge and one study explained in plain words, a members' library of past routines, recipes and letters, and Ask Hinge Care: send a question and get your own written answer. $9 a month for the first 50 members (then $19), or $90 a year. Cancel any time. https://myhingecare.com/club.html",
+   "next": "Can I cancel? Yes, any time, in a few clicks."
   },
   {
    "id": "circle",
@@ -142,7 +175,9 @@
    "kind": "simple",
    "q": "What is the Circle?",
    "keys": "circle group live calls small group zoom evenings join waitlist list",
-   "a": "The Circle is a small live arthritis group of 20 that meets by video on five evenings in one week, Monday to Friday at 7 pm Eastern. You get company, answers out loud and one small goal each day. It's $297 for all five evenings, and nothing is charged until we both agree it's a good fit. The founding round starts as soon as all 20 seats are filled. It works best once you've started the Program or the Club. <a href=\"https://myhingecare.com/circle.html\">Ask to join the list</a>."
+   "wants": "company and real answers from people going through the same thing",
+   "a": "The Circle is a small live arthritis group of 20 that meets by video on five evenings in one week. It's $297 for all five sessions, and nothing is charged until both sides agree it's a good fit. The founding round starts as soon as all 20 seats are filled. To ask to join the list: https://myhingecare.com/circle.html",
+   "next": "When does it start? As soon as all 20 seats are filled; people on the list hear first."
   },
   {
    "id": "personal-plan",
@@ -150,7 +185,9 @@
    "kind": "simple",
    "q": "What is the Personal Joint Plan?",
    "keys": "personal plan joint plan 30 days team one on one custom plan for me tailored 247",
-   "a": "The Personal Joint Plan is 30 days with our team, built around your joints. You tell us which joints hurt and the one thing you want to do again, and every morning your three things for the day are waiting, each with a short video. Write to us any day: if something hurts, we tell you what to try instead and build your next plan around it. Check-ins come in weeks 1, 2 and 4. It's $247, one payment, with a full refund within 30 days if it isn't right for you. <a href=\"https://myhingecare.com/personal-plan.html\">See the plan</a>."
+   "wants": "a plan written around their own joints, and someone to write to when something hurts",
+   "a": "Your Personal Joint Plan is 30 days with the Hinge Care team, built around their joints. They answer a few questions (which joints hurt, how mornings go, the one thing they want to do again), and within 3 days their plan arrives by email and their My Plan page opens with three things for each day, each with a short video. They can write to the team any day of the 30. Check-ins in weeks 1, 2 and 4. $247, one payment, full refund within 30 days if it isn't right. https://myhingecare.com/personal-plan.html",
+   "next": "Is it a real person? Yes, the team reads every message."
   },
   {
    "id": "gift",
@@ -158,7 +195,9 @@
    "kind": "simple",
    "q": "Can I give this as a gift?",
    "keys": "gift present mom dad parent christmas birthday give someone gift card",
-   "a": "Yes. Gifts are paid once and never renew, and there's a printable gift card you can hand over or tuck in a card. <a href=\"https://myhingecare.com/shop/gift-card.html\">See the gift card</a>. If the gift hasn't been opened, you can get a full refund within 30 days."
+   "wants": "a gift that helps a parent without making them feel old or pushed",
+   "a": "The Joint Reset makes an easy gift: buy it, then print the free gift card (https://myhingecare.com/shop/gift-card.html) and write a line in your own hand. Club gift memberships aren't open yet; there's a Tell me when gifts open button on the Club page. Gifts are paid once and never renew, and an unopened gift can be refunded in full within 30 days.",
+   "next": "Will my parent get emails? Only about what they open, and they can unsubscribe in one tap."
   },
   {
    "id": "parent",
@@ -166,7 +205,9 @@
    "kind": "simple",
    "q": "I'm asking for my mom or dad",
    "keys": "my mom my dad mother father parent grandmother grandfather help them caring for",
-   "a": "That's kind of you. We wrote a free guide just for sons and daughters: <a href=\"https://myhingecare.com/free-guide-parent.html\">7 Well-Meant Mistakes</a>. It covers the things we do out of love that can make a parent stop trying, and what helps instead."
+   "wants": "to help their parent without nagging or taking over",
+   "a": "There's a free book written for sons and daughters: 7 Well-Meant Mistakes with a Parent Who Has Arthritis (https://myhingecare.com/free-guide-parent.html). It covers the things we do out of love that can make a parent stop trying, and what helps instead. Two free articles help too: https://myhingecare.com/help-parent-with-arthritis.html and https://myhingecare.com/parent-wont-do-their-exercises.html.",
+   "next": "What if my parent won't try anything? The second article is about exactly that."
   },
   {
    "id": "refund-policy",
@@ -178,15 +219,19 @@
    ],
    "q": "Can I get a refund?",
    "keys": "refund money back return not happy doesn't work for me want refund guarantee",
-   "a": "Yes. For the book, the Program and the bundle, email us within 30 days and we refund you in full, no forms and no questions. Send us a note with the email you paid with and a person will take care of it within one day. <a href=\"https://myhingecare.com/refund.html\">Our refund promise</a>."
+   "wants": "their money back fast, with no argument and no feeling foolish",
+   "a": "Yes. The book and the Program: full refund within 30 days, nothing to send back. The Club: cancel any time; if the first month wasn't for them, refunded within 30 days; a yearly plan cancelled in the first 30 days is refunded in full. Your Personal Joint Plan: full refund within 30 days. The Circle: full refund before the first call, or within 7 days after it. Unopened gifts: full refund within 30 days. A person finishes it within one day. https://myhingecare.com/refund.html",
+   "next": "Do I lose access? They can keep anything they downloaded; no need to send it back."
   },
   {
    "id": "cancel-club",
    "cat": "Refunds and account",
    "kind": "simple",
    "q": "How do I cancel the Club?",
-   "keys": "cancel club membership stop subscription stop charging unsubscribe billing renew",
-   "a": "Sign in at whop.com/hingecare, open your memberships and choose Cancel. It takes a few clicks and you won't be charged again. If you'd rather we do it for you, just send us a note with the email you paid with."
+   "keys": "cancel club membership stop subscription stop charging billing renew",
+   "wants": "the charges stopped, in a minute, with no guilt",
+   "a": "Steps: 1) go to https://whop.com/hingecare and sign in with the email they paid with, 2) open their memberships, 3) choose Cancel. It takes a few clicks and they won't be charged again. Or they can reply asking us to cancel it for them, and a person does it within one day.",
+   "next": "Is there a fee to cancel? No."
   },
   {
    "id": "unsubscribe",
@@ -194,7 +239,9 @@
    "kind": "simple",
    "q": "How do I stop the emails?",
    "keys": "stop emails unsubscribe too many emails remove me mailing list opt out",
-   "a": "Every email has an Unsubscribe link at the bottom, and one tap takes you off the list. Or send us a note and we'll remove you ourselves."
+   "wants": "fewer emails, right away, with no back and forth",
+   "a": "Every email has an Unsubscribe link at the bottom. If they ask by email, the assistant removes them itself and confirms it's done (see instructions).",
+   "next": "Will I still get my purchases? Yes, anything they bought stays theirs."
   },
   {
    "id": "privacy",
@@ -202,7 +249,9 @@
    "kind": "simple",
    "q": "Please delete my details",
    "keys": "delete my details remove my data privacy information gdpr erase",
-   "a": "Of course. Send us a note with the email address to remove and we'll delete your details and confirm within one day. We never sell or share them. <a href=\"https://myhingecare.com/privacy.html\">Privacy policy</a>."
+   "wants": "their details gone and a clear yes that it's done",
+   "a": "The assistant deletes them from the email list itself and confirms (see instructions). Hinge Care never sells or shares details. https://myhingecare.com/privacy.html",
+   "next": "Does this cancel my purchases? Deleting from emails doesn't refund or cancel anything; ask them if they want that too."
   },
   {
    "id": "reply-time",
@@ -210,7 +259,9 @@
    "kind": "simple",
    "q": "How do I reach a person?",
    "keys": "talk to a person human someone contact email phone reply how long speak",
-   "a": "Write to arthritis@myhingecare.com or use the message box below. A real person reads every note and replies within one day."
+   "wants": "to know a real person will read it and answer soon",
+   "a": "Write to arthritis@myhingecare.com or use the contact page (https://myhingecare.com/contact.html). A real person reads every note and replies within one day. There's no phone line.",
+   "next": "Can I reply to any of your emails? Yes, replies come to the same place."
   },
   {
    "id": "morning-stiffness",
@@ -218,7 +269,65 @@
    "kind": "simple",
    "q": "My joints are so stiff in the morning",
    "keys": "morning stiff stiffness wake up mornings hard to get out of bed first hour",
-   "a": "Mornings are often the hardest part. A few things many people find help: move your fingers, ankles and knees slowly before you get up, take a warm shower, and have something warm to drink. The free guide covers the habits that make mornings worse: <a href=\"https://myhingecare.com/guide.html\">7 Bad Habits for Arthritis</a>."
+   "wants": "an easier first hour, so the whole day isn't lost to it",
+   "a": "Mornings are often the hardest part. Free article: https://myhingecare.com/morning-joint-stiffness.html. Free five-morning challenge: https://myhingecare.com/challenge.html.",
+   "next": "Why are mornings worse? Joints sit still all night; slow movement and warmth wake them up.",
+   "try": "Before getting up, slowly circle the ankles and open and close the hands ten times. Then a warm shower or warm water on the hands. Keep a glass of water by the bed for the morning."
+  },
+  {
+   "id": "stiff-hands",
+   "cat": "Arthritis questions",
+   "kind": "simple",
+   "q": "My hands are stiff and I keep dropping things",
+   "keys": "hands fingers stiff grip jar jars dropping things buttons hard to open lid",
+   "wants": "their hands back on the jar lid, without struggling",
+   "a": "Free articles: https://myhingecare.com/stiff-hands-in-the-morning.html and https://myhingecare.com/dropping-things-and-opening-jars.html.",
+   "next": "Is dropping things my fault? No, weaker grip comes from the joints.",
+   "try": "Two minutes of warm water on the hands, then open the hand wide and make a loose fist, five times. A rubber grip pad or a jar opener takes the strain off the joints."
+  },
+  {
+   "id": "stairs",
+   "cat": "Arthritis questions",
+   "kind": "simple",
+   "q": "Stairs are so hard on my knees",
+   "keys": "stairs steps knees hips going up down climbing handrail",
+   "wants": "to go up and down stairs without dreading them",
+   "a": "Free article: https://myhingecare.com/why-are-stairs-so-hard-with-arthritis.html.",
+   "next": "Should I avoid stairs? Not if they're safe for you; slow, steady stairs keep the legs strong.",
+   "try": "Hold the rail. Going up, lead with the stronger leg; going down, lead with the sorer one. Take one step at a time."
+  },
+  {
+   "id": "night-pain",
+   "cat": "Arthritis questions",
+   "kind": "simple",
+   "q": "Arthritis keeps me awake at night",
+   "keys": "night pain sleep awake can't sleep bed hip lying down 2 am",
+   "wants": "a night's sleep, and mornings that start rested",
+   "a": "Free article: https://myhingecare.com/arthritis-pain-at-night.html.",
+   "next": "When is night pain a doctor visit? Pain that wakes them every night or is getting worse fast is worth telling the doctor.",
+   "try": "A warm shower or bath before bed, a pillow between the knees if lying on the side, and a few slow stretches in bed before lights out."
+  },
+  {
+   "id": "heat-ice",
+   "cat": "Arthritis questions",
+   "kind": "simple",
+   "q": "Should I use heat or ice?",
+   "keys": "heat ice cold hot pack heating pad warm compress which",
+   "wants": "to reach for the right one without second-guessing",
+   "a": "Free article: https://myhingecare.com/heat-or-ice-for-arthritis.html. Simple rule: warm what's stiff, cool what's swollen.",
+   "next": "How often? A few times a day is fine, with breaks in between.",
+   "try": "Heat (a warm shower, a heating pad for up to 20 minutes) before moving a stiff joint. Something cool wrapped in a cloth for about 10 minutes on a puffy, warm one. Never put either straight on bare skin."
+  },
+  {
+   "id": "cold-weather",
+   "cat": "Arthritis questions",
+   "kind": "simple",
+   "q": "Does cold or rainy weather make arthritis worse?",
+   "keys": "weather cold rain damp winter storm barometer worse",
+   "wants": "to stop dreading gray days",
+   "a": "Free article: https://myhingecare.com/does-cold-weather-make-arthritis-worse.html. Many people feel it; the research says the effect is small and mixed.",
+   "next": "Is it all in my head? No, plenty of people feel it, and staying warm and moving helps either way.",
+   "try": "Warm layers on the sore joints, a warm drink, and a short indoor walk or chair routine so the joints still move on gray days."
   },
   {
    "id": "food",
@@ -226,7 +335,10 @@
    "kind": "simple",
    "q": "What should I eat for arthritis?",
    "keys": "food eat diet foods anti inflammatory what to eat avoid nutrition sugar",
-   "a": "Build your plate around vegetables, fruit, beans, nuts, seeds, whole grains and olive oil, and go easy on sugar and heavily processed food. Ginger, turmeric and garlic are easy to add. The Joint Reset has a full food chapter and a joint-friendly kitchen list."
+   "wants": "to know what to put on the plate tonight, without a strict diet",
+   "a": "Build the plate around vegetables, fruit, beans, lentils, nuts, seeds, whole grains and olive oil, and go easy on sugar and heavily processed food. Ginger, turmeric and garlic are easy to add. Never suggest meat, fish, eggs or dairy. The Joint Reset has a full food chapter.",
+   "next": "Do I have to give everything up? No, one swap a day adds up.",
+   "try": "One swap tonight: beans in place of some of the meat, a handful of spinach in the sauce, or berries instead of syrup."
   },
   {
    "id": "herbs",
@@ -234,7 +346,10 @@
    "kind": "care",
    "q": "Do turmeric, ginger or other herbs help?",
    "keys": "turmeric ginger herbs boswellia herbal tea curcumin spice natural remedy remedies",
-   "a": "Turmeric and ginger are two of the best-studied kitchen remedies for joint pain, and they're easy to add to food or tea. If you take blood thinners or other prescriptions, check with your doctor or pharmacist first. The Joint Reset gives a plain verdict on each herb and how people use it."
+   "wants": "a natural thing that's worth their money, and safe with what they already take",
+   "a": "Turmeric and ginger are two of the best-studied kitchen remedies for joint pain and are easy to add to food or tea. Anyone who takes a blood thinner or other prescriptions should try turmeric only after speaking with their doctor or pharmacist. Free article: https://myhingecare.com/does-glucosamine-or-turmeric-help-arthritis.html. The Joint Reset gives a plain verdict on each herb.",
+   "next": "How long until I notice anything? Give a food or herb a few weeks before judging it.",
+   "try": "Grated ginger in hot water as a tea, or turmeric with a pinch of black pepper stirred into soup or rice."
   },
   {
    "id": "supplements",
@@ -242,15 +357,21 @@
    "kind": "care",
    "q": "Which supplements should I take?",
    "keys": "supplement supplements glucosamine fish oil omega vitamin d collagen chondroitin pills take",
-   "a": "You don't need a cupboard full of pills. The Joint Reset goes through the popular supplements one by one, says which have real support and which to skip, and gives plant-based options. Before adding any, check with your doctor or pharmacist, especially if you take other medicines."
+   "wants": "to stop wasting money on pills that don't work",
+   "a": "Nobody needs a cupboard full of pills. The Joint Reset goes through the popular supplements one by one, says which have real support and which to skip, with plant-based options. Free article: https://myhingecare.com/does-glucosamine-or-turmeric-help-arthritis.html. Before adding any, speak with their doctor or pharmacist, especially with other medicines. Never suggest fish oil; plant options like ground flaxseed or walnuts instead.",
+   "next": "What should I stop buying? The free 7 Things Not to Buy for Arthritis covers that."
   },
   {
    "id": "exercise",
    "cat": "Arthritis questions",
    "kind": "simple",
-   "q": "What exercise is safe for arthritis?",
-   "keys": "exercise exercises movement stretch stretches walking safe chair yoga swimming moves",
-   "a": "Short, steady movement helps most people: chair moves, walking and water exercise are good places to start. Move slowly, a mild pull is fine, and stop if pain is sharp or getting worse. Here are some easy ones: <a href=\"https://myhingecare.com/gentle-exercises-for-arthritis-seniors.html\">exercises you can do in a chair</a>."
+   "q": "What exercise is safe? Won't moving make it worse?",
+   "keys": "exercise exercises movement stretch stretches walking safe chair yoga swimming moves make it worse hurt more",
+   "wants": "to move without paying for it later",
+   "doubt": "It already hurts, so moving more sounds like a bad idea.",
+   "a": "Short, steady movement helps most people: chair moves, walking and water exercise are good starts. Move slowly, a mild pull is fine, stop if pain is sharp or getting worse. Free articles: https://myhingecare.com/will-exercise-make-arthritis-worse.html and https://myhingecare.com/gentle-exercises-for-arthritis-seniors.html.",
+   "next": "Is some soreness normal? A little the next day is normal; sharp pain or swelling that lasts is not.",
+   "try": "Five slow sit-to-stands from a kitchen chair, then stop while it still feels okay."
   },
   {
    "id": "castor",
@@ -258,7 +379,9 @@
    "kind": "simple",
    "q": "How do I use a castor oil pack?",
    "keys": "castor oil pack packs how to use warm compress",
-   "a": "Here's a simple step-by-step: <a href=\"https://myhingecare.com/castor-oil-pack-for-joints.html\">castor oil packs for sore joints</a>. Don't use one on broken skin, and check with your doctor first if you're pregnant."
+   "wants": "clear steps they can follow tonight",
+   "a": "Step-by-step: https://myhingecare.com/castor-oil-pack-for-joints.html. Not on broken skin; anyone pregnant should check with their doctor first.",
+   "next": "How long do I leave it on? The article gives the times."
   },
   {
    "id": "pain-pills",
@@ -266,7 +389,9 @@
    "kind": "care",
    "q": "Should I stop my pain pills or medicine?",
    "keys": "stop medicine medication pills pain pills ibuprofen tylenol prescription methotrexate reduce come off",
-   "a": "We'd never ask you to stop a medicine. Pain pills help, and any change to a medicine should happen only after speaking with your doctor. What our books focus on are the daily habits, food and movement that work alongside your care."
+   "wants": "to feel safe about what they're taking, and to know someone isn't telling them to stop",
+   "a": "We'd never ask anyone to stop a medicine. Pain pills help, and any change happens only after speaking with their doctor. Hinge Care focuses on the daily habits, food and movement that work alongside their care.",
+   "next": "What can I do besides pills? Warmth, slow movement, sleep and plant-based food, all alongside their care."
   },
   {
    "id": "kinds",
@@ -274,15 +399,96 @@
    "kind": "simple",
    "q": "Is this for my kind of arthritis?",
    "keys": "rheumatoid osteoarthritis gout psoriatic lupus kind type my arthritis fibromyalgia ankylosing",
-   "a": "Yes. The Program starts by asking which kind you have: osteoarthritis, rheumatoid arthritis, gout, psoriatic arthritis, lupus, back arthritis and more, each with its own section. Then it leads you to the lessons that fit."
+   "wants": "to know it fits them before spending money",
+   "a": "Yes. The Program starts by asking which kind they have: osteoarthritis, rheumatoid arthritis, gout, psoriatic arthritis, lupus, back arthritis and more, each with its own section. Free pages per kind: https://myhingecare.com/osteoarthritis.html, https://myhingecare.com/rheumatoid-arthritis.html, https://myhingecare.com/gout.html, https://myhingecare.com/psoriatic-arthritis.html, https://myhingecare.com/ankylosing-spondylitis.html, and https://myhingecare.com/types-of-arthritis.html.",
+   "next": "What if I'm not sure which kind I have? There's a \"not sure yet\" choice, and their doctor can tell them."
   },
   {
-   "id": "copper",
+   "id": "tried-everything",
+   "cat": "Arthritis questions",
+   "kind": "care",
+   "q": "I've tried everything and nothing works",
+   "keys": "tried everything nothing works nothing helps waste of money given up useless",
+   "wants": "to be believed, and one thing that's worth trying that isn't another product",
+   "doubt": "They've been sold to many times and are tired of it.",
+   "a": "Free article written for exactly this: https://myhingecare.com/tried-everything-nothing-works.html. Don't pitch a product here.",
+   "next": "Is it me? No, many products are sold on hope; it isn't their fault they didn't work.",
+   "try": "One habit, not a product: two minutes of slow movement and warmth every morning for a week."
+  },
+  {
+   "id": "too-old",
    "cat": "Arthritis questions",
    "kind": "simple",
-   "q": "Do copper bracelets or magnets work?",
-   "keys": "copper bracelet magnet magnetic wristband",
-   "a": "In a 2013 University of York trial, copper bracelets and magnetic straps did no better than a fake bracelet for pain, swelling or getting around. Our verdict: save your money."
+   "q": "Am I too old to start?",
+   "keys": "too old age 70 80 90 elderly start late senior",
+   "wants": "permission to start, and moves they can actually do",
+   "a": "No. Every move in the Program and the Hinge App has a seated version, there's no floor work, and people start at their own pace.",
+   "next": "What if I can't get on the floor? They never need to.",
+   "try": "Ankle circles and hand opens from a chair, morning and evening."
+  },
+  {
+   "id": "worth-it",
+   "cat": "Arthritis questions",
+   "kind": "care",
+   "q": "Is this a scam? Is it worth the money?",
+   "keys": "scam legit real worth it waste trust fake reviews",
+   "wants": "to trust before paying, with nothing to lose",
+   "doubt": "They may think this is another company selling hope.",
+   "a": "Start with something free (three free books and the five-morning challenge). Every paid product has a 30-day money-back promise with no forms. No testimonials or results may be invented in a reply.",
+   "next": "How do I get my money back if it isn't for me? Email within 30 days."
+  },
+  {
+   "id": "cant-afford",
+   "cat": "Arthritis questions",
+   "kind": "care",
+   "q": "I can't afford it",
+   "keys": "can't afford money tight fixed income too expensive expensive cheaper discount",
+   "wants": "real help without spending money they don't have",
+   "a": "Never pressure. Point to the free help: the three free books, the five-morning challenge (https://myhingecare.com/challenge.html) and the free articles. If they still want something paid, the $17 book is the smallest step. No discounts may be invented.",
+   "next": "Are the free things really free? Yes."
+  },
+  {
+   "id": "wont-stick",
+   "cat": "Arthritis questions",
+   "kind": "simple",
+   "q": "I always start and then stop. I won't stick with it",
+   "keys": "stick with it motivation keep going give up stop quit lazy consistent habit fall behind",
+   "wants": "a routine small enough to keep doing on bad days, without feeling like a failure",
+   "doubt": "They may feel they've let themselves down before.",
+   "a": "Missing days is normal and isn't a failing. The trick is starting smaller than seems worth it, tied to something they already do each morning. The free five-morning challenge (https://myhingecare.com/challenge.html) is built that way. Program students can pick up where they left off; it waits for them.",
+   "next": "What if I miss a day? Start again the next morning, no catching up.",
+   "try": "Tie one two-minute move to the morning coffee or tea, every day for a week. On a bad day, do just one move."
+  },
+  {
+   "id": "too-severe",
+   "cat": "Arthritis questions",
+   "kind": "care",
+   "q": "My pain is too bad for exercises",
+   "keys": "too much pain severe can't move bedridden pain too bad worse every day unbearable",
+   "wants": "to be taken seriously, and to know what's safe right now",
+   "a": "Pain that is severe, sudden or getting worse should be seen by their doctor first. For everyday stiffness, the smallest seated moves and warmth are the place to start, only as far as feels okay.",
+   "next": "When should I call my doctor? If pain is new, severe, getting worse fast, or comes with swelling, redness or fever.",
+   "try": "Warmth first, then slow ankle circles and hand opens from a chair, stopping anything that feels sharp."
+  },
+  {
+   "id": "surgery",
+   "cat": "Arthritis questions",
+   "kind": "care",
+   "q": "My doctor talked about surgery or a replacement",
+   "keys": "surgery knee replacement hip replacement operation injection shots cortisone surgeon",
+   "wants": "to understand their options and feel steady, not pushed either way",
+   "a": "Hinge Care doesn't replace medical care, and the surgery decision belongs with their doctor or surgeon. Many people use daily movement, warmth and plant-based food alongside treatment, before or after. Never tell anyone to have or avoid surgery.",
+   "next": "Can I keep moving before surgery? That's a good question for their surgeon or physical therapist; the free article on safe exercise covers the basics."
+  },
+  {
+   "id": "ask-question",
+   "cat": "Prices and choosing",
+   "kind": "simple",
+   "q": "How do I ask you a question as a Club member?",
+   "keys": "ask hinge care ask andre question club member library form send question",
+   "wants": "their own question answered by a real person",
+   "a": "Club members send questions from the Ask Hinge Care form in their members' library (the link is in the Club welcome email). Anyone can also write to arthritis@myhingecare.com.",
+   "next": "How soon will I hear back? A person answers in writing."
   },
   {
    "id": "cure",
@@ -290,7 +496,9 @@
    "kind": "care",
    "q": "Can arthritis go away?",
    "keys": "cure cured go away reverse heal healed permanently get rid of",
-   "a": "Many people get their mornings back and move with far less pain once the right daily habits are in place. The Joint Reset explains what the research says about turning things around, and the Program helps you build those habits one small step at a time."
+   "wants": "hope that's real",
+   "a": "Many people get their mornings back and move with far less pain once the right daily habits are in place. The Joint Reset explains what helps, and the Program builds those habits one small step at a time. Never promise a cure in a reply, and never say it can't be cured.",
+   "next": "How long until I feel a difference? It varies; small changes usually come first."
   },
   {
    "id": "doctor",
@@ -298,7 +506,9 @@
    "kind": "care",
    "q": "Are you doctors?",
    "keys": "doctor are you doctors medical advice qualified nurse diagnosis diagnose",
-   "a": "No. Hinge Care shares general wellness information, not personal medical advice, and everything we make works alongside your doctor's care. For a diagnosis or changes to your treatment, your doctor is the right person."
+   "wants": "to know who's talking to them and when to see their own doctor",
+   "a": "No. Hinge Care shares general wellness information and everything works alongside their doctor's care. For a diagnosis or a change to treatment, their doctor is the right person.",
+   "next": "Can you tell me what I have? No, but their doctor can, and the free page on whether it sounds like arthritis may help them prepare."
   },
   {
    "id": "urgent",
@@ -312,8 +522,10 @@
     "fell"
    ],
    "q": "My joint is hot, red and swollen",
-   "keys": "hot red swollen fever sudden severe pain fall emergency can't walk infection worse quickly",
-   "a": "Please don't wait on this one. A hot, red, very swollen joint, a fever, sudden severe pain or pain after a fall needs a doctor today. Call your doctor or urgent care, or 911 if it's an emergency."
+   "keys": "hot red swollen fever sudden severe pain fall emergency can't walk infection worse quickly chest pain",
+   "wants": "to know right away whether to get help",
+   "a": "Don't wait on this one. A hot, red, very swollen joint, a fever, sudden severe pain, pain after a fall, or chest pain needs a doctor today: their doctor or urgent care, or 911 in an emergency.",
+   "next": "Can I use heat on it meanwhile? Not on a hot, swollen joint."
   }
  ]
 }
