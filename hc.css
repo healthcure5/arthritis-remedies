@@ -503,3 +503,10 @@ html a.b[href*="checkout"] ~ a.b[href*="checkout"]{background:transparent!import
 .hero.full .heroimg{bottom:auto!important;height:60%!important;object-position:55% 20%}
 .hero.full::before{background:linear-gradient(180deg,rgba(6,52,61,0) 30%,rgba(6,52,61,.78) 50%,#06343D 60%,#06343D 100%)}
 }
+
+/* Dec 2: small headings that wrap sit tight, like the big ones */
+h3{line-height:1.25}
+/* Dec 2: buy tab moves to the top as a clear glass pill, so the bottom of the screen stays free for reading */
+.stick{top:calc(72px + 8px);bottom:auto;left:10px;right:10px;border:1px solid rgba(255,255,255,.7);border-top:1px solid rgba(255,255,255,.7);border-radius:16px;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);box-shadow:0 10px 26px -16px rgba(20,40,44,.45);padding:8px 8px 8px 16px}
+.stick p{color:#12302f}.stick p small{color:#2f4a4a}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.stick{background:rgba(255,255,255,.94)}}
