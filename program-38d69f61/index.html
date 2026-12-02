@@ -852,10 +852,10 @@ function overview(){
   stop();document.querySelectorAll('.fabplay').forEach(e=>e.remove());document.body.dataset.view='ov';setDock(null);document.body.classList.remove('hide-foot');closeMenu();document.querySelector('header.top').classList.remove('hide');
   let h=`<div class="leafband"></div><div class="wrap fade ov"><p class="crumb">The Program</p>${sizer()}<h1>What's ahead, one small step at a time</h1>
   <p>Each part has one aim and three short lessons. Each day has one tiny step. That's the whole idea: small things, done often, at a pace that suits your body.</p>
-  <h2>How a lesson works</h2><ul><li>Read it, or press "Read this to me" and listen.</li><li>Try one small task, often in a chair.</li><li>Watch a short video from a trusted health group.</li><li>Answer one quick question, then press "I did it." The next lesson opens.</li></ul>
-  <h2>Your path, one part at a time</h2><ul class="ovweeks">`;
-  D.weeks.forEach(w=>{h+=`<li><img src="${PH[w.n]}" alt=""><div><b>Part ${w.n}: ${esc(w.name)}</b><span>${esc(w.aim)}</span></div></li>`});
-  h+=`</ul><h2>Made for you</h2><ul><li>A 2-minute starting check sets your level (Easy start, Steady or Stronger) and adds an extra lesson for your hands, knees, hips or back.</li><li>"Do it with me" routines: press start and a calm voice talks you through each move, with a countdown.</li><li>Progress checks at the start, halfway and at the end, and a one-page report for your doctor.</li><li>A short check-in at the end of each part.</li></ul><h2>Also inside</h2><ul><li>Your Toolkit: pain log, weekly planner, flare-up plan and doctor questions.</li><li>Printables: a wall calendar, a fridge card and your certificate at the end.</li><li>A guide for family members who want to help.</li><li>The Hinge App.</li></ul>
+  <h2>How a lesson works</h2><ul><li>Read it, or press "Read this to me" and listen.</li><li>Try one small task, often in a chair.</li><li>Watch a short video from a trusted health group.</li><li>Answer one quick question, then press "Mark as completed." The next lesson opens.</li></ul>
+  <h2>Your path, one section at a time</h2><ul class="ovweeks">`;
+  secsOf(kindNow()).forEach((sc,si)=>{h+=`<li><img src="${PH[(si%8)+1]}" alt=""><div><b>${esc(sc.name)}</b><span>${sc.ids.length} lesson${sc.ids.length>1?'s':''}</span></div></li>`});
+  h+=`</ul><h2>Made for you</h2><ul><li>A 2-minute starting check sets your level (Easy start, Steady or Stronger) and adds an extra lesson for your hands, knees, hips or back.</li><li>"Do it with me" routines: press start and a calm voice talks you through each move, with a countdown.</li><li>Progress checks at the start, halfway and at the end, and a one-page report for your doctor.</li><li>A short check-in along the way.</li></ul><h2>Also inside</h2><ul><li>Your Toolkit: pain log, weekly planner, flare-up plan and doctor questions.</li><li>Printables: a wall calendar, a fridge card and your certificate at the end.</li><li>A guide for family members who want to help.</li><li>The Hinge App.</li></ul>
   <div class="nav2"><button class="btn" id="ovgo" type="button">Start the Program</button></div><p class="disc">Be kind to yourself today.</p></div>`;
   app.innerHTML=h;window.scrollTo(0,0);bindSizer();
   document.getElementById('ovgo').onclick=()=>S.track?lesson('welcome'):startCheck();
@@ -943,7 +943,7 @@ function player(rid){
   document.getElementById('back').onclick=()=>{clearInterval(PT);home();};
 }
 
-function dueCheck(){const wk=D.weeks.filter(w=>w.lessons.every(l=>S.done[l.id])).length;const t=S.tests||{};
+function dueCheck(){const wk=Math.floor(8*doneCount()/Math.max(1,total()));const t=S.tests||{};
   if(!t.start||!Object.keys(t.start).length)return ['start','your starting check'];
   if(wk>=3&&(!t.w4||!Object.keys(t.w4).length))return ['w4','your halfway check'];
   if(wk>=8&&(!t.w8||!Object.keys(t.w8).length))return ['w8','your final check'];return null;}
@@ -1003,7 +1003,7 @@ function plus(el,txt){const r=el.getBoundingClientRect(),d=document.createElemen
 document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.opt,.lrow,.plink,.navbtn,.vplay,.day input');if(b)FX.tap();},{passive:true});
 /* ---------- garden: one leaf per step ---------- */
 function leafCount(){return doneCount()+Object.values(S.days).filter(Boolean).length}
-function leafMax(){return total()+D.weeks.length*7}
+function leafMax(){return total()+ALL.filter(a=>LS[a.id]&&LS[a.id].try).length}
 function stageOf(n,max){const f=n/max;return f<.12?1:f<.35?2:f<.6?3:f<.88?4:5}
 function garden(){
   const n=leafCount(),max=leafMax(),seen=S.seenLeaves||0,st=stageOf(n,max),prev=stageOf(seen,max);
@@ -1019,14 +1019,14 @@ function garden(){
 /* ---------- badges ---------- */
 const BADGES=[
  ['start','🌱','First leaf','You took your first step.',()=>leafCount()>=1],
- ['lesson1','📖','First lesson','You finished your first lesson.',()=>D.weeks.some(w=>w.lessons.some(l=>S.done[l.id]))],
+ ['lesson1','📖','First lesson','You finished your first lesson.',()=>ALL.some(a=>a.id!=='welcome'&&S.done[a.id])],
  ['plan','🧭','Made it yours','You set your own plan.',()=>!!S.track],
  ['days3','☀️','Three mornings','You showed up on 3 different days.',()=>daysShown()>=3],
  ['routine','🎵','Moved with me','You finished a follow-along routine.',()=>(S.routines||0)>=1],
- ['week1','🥇','Part 1 done','The first hour of the day, done.',()=>D.weeks[0].lessons.every(l=>S.done[l.id])],
+ ['week1','🥇','First section done','You finished a whole section.',()=>secsOf(kindNow()).some(s=>s.ids.every(i=>S.done[i]))],
  ['days7','🔥','Seven mornings','You showed up on 7 different days.',()=>daysShown()>=7],
  ['check','📏','Measured','You did a progress check.',()=>!!(S.tests&&S.tests.start&&Object.keys(S.tests.start).length)],
- ['half','⛰️','Halfway','Four parts done. Look back at Part 1.',()=>D.weeks.slice(0,4).every(w=>w.lessons.every(l=>S.done[l.id]))],
+ ['half','⛰️','Halfway','Half your lessons done. Look back at where you started.',()=>doneCount()*2>=total()],
  ['days21','🌳','Three weeks of showing up','21 different days. That\'s a habit.',()=>daysShown()>=21],
  ['all','🎓','Graduate','You finished The Hinge Care Program.',()=>ALL.every(a=>S.done[a.id])],
 ];
@@ -1134,7 +1134,7 @@ function lesson(id){
     c.opts.forEach((o,i)=>{let cls=ans!==undefined?(i===c.a?'right':(i===ans?'wrong':'')):'';h+=`<button class="opt ${cls}" data-o="${i}" type="button">${esc(o)}</button>`});
     h+=`<p class="why" id="why" aria-live="polite">${ans!==undefined?esc(ans===c.a?c.why:'Not quite. '+c.why.replace(/^(Right|Yes)\.\s*/,'')):''}</p></div>`;
   }
-  if(nxt&&nxt.id!=='welcome'){const nf=find(nxt.id);h+=`<h3 style="margin-top:26px">Up next</h3><button class="upnext" id="upn" type="button"><img src="${nf.w?PH[nf.w.n]:'images/leaf.jpg'}" alt=""><span><small>${nf.w?`Part ${nf.w.n} · ${esc(nf.w.name)}`:esc(nf.m?nf.m.name:'')}</small><b>${esc(nf.l.title)}</b></span></button>`;}
+  if(nxt&&nxt.id!=='welcome'){const nf=find(nxt.id);h+=`<h3 style="margin-top:26px">Up next</h3><button class="upnext" id="upn" type="button"><img src="${nf.w?PH[nf.w.n]:'images/leaf.jpg'}" alt=""><span><small>${esc(nf.m?nf.m.name:'')}</small><b>${esc(nf.l.title)}</b></span></button>`;}
   else if(!nxt&&ALL.some(a=>a.id===id)){h+=`<h3 style="margin-top:26px">Up next</h3><button class="upnext" id="upg" type="button"><img src="images/leaf.jpg" alt=""><span><small>The finish line</small><b>Your graduation</b></span></button>`;}
   h+=`<div class="nav2"><button class="btn" id="did" type="button">${S.done[id]?'✓ Done. Go to the next lesson':'I did it'}</button>
   <button class="btn ghost" id="back" type="button">Back to my Program</button></div>
@@ -1204,12 +1204,12 @@ function toolkit(which){
     <h2>${esc(nm||'My')} progress, The Hinge Care Program</h2><p>Level: ${S.track?esc(D.tracks[S.track].name):'not set'} · Focus: ${esc(S.focus||'not set')} · Lessons done: ${doneCount()} of ${total()}</p>
     <table class="tests"><thead><tr><th>Check</th><th>Start</th><th>Halfway</th><th>The end</th></tr></thead><tbody>${D.tests.map(x=>`<tr><td>${esc(x.label)} (${esc(x.unit)})</td><td>${(t.start||{})[x.id]??'–'}</td><td>${(t.w4||{})[x.id]??'–'}</td><td>${(t.w8||{})[x.id]??'–'}</td></tr>`).join('')}</tbody></table>
     <p style="margin-top:14px"><b>Pain log:</b> average ${avg(first)} in the first week of entries${last.length?`, ${avg(last)} in the most recent week`:''}.</p>
-    <h3>Weekly notes</h3>${Object.keys(S.ci||{}).length?Object.entries(S.ci).map(([n,c])=>`<p><b>Part ${n}:</b> ${esc(c[0]||'')} ${c[1]?' · Hard: '+esc(c[1]):''}</p>`).join(''):'<p>No check-ins yet.</p>'}
+    <h3>Weekly notes</h3>${Object.keys(S.ci||{}).length?Object.entries(S.ci).map(([n,c])=>`<p><b>Check-in ${n}:</b> ${esc(c[0]||'')} ${c[1]?' · Hard: '+esc(c[1]):''}</p>`).join(''):'<p>No check-ins yet.</p>'}
     <h3>Questions I want to ask</h3><ul>${D.toolkit.questions.filter((q,i)=>S.q[i]).map(q=>'<li>'+esc(q)+'</li>').join('')}${S.myq?'<li>'+esc(S.myq)+'</li>':''}</ul>
     <p class="under">Made with The Hinge Care Program. General wellness information, not a medical record.</p></div>`;
   }
   if(which==='calendar'){
-    h+=`<h1>My wall calendar</h1><p>Print this and put it somewhere you'll see it every morning. Tick each day's small step.</p><div class="card"><table class="cal"><thead><tr><th>Part</th>${[1,2,3,4,5,6,7].map(d=>'<th>Day '+d+'</th>').join('')}</tr></thead><tbody>${D.weeks.map(w=>`<tr><th>${w.n}<br>${esc(w.name)}</th>${w.days.map(d=>'<td>☐ '+esc(d)+'</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
+    h+=`<h1>My wall calendar</h1><p>Print this and put it somewhere you'll see it every morning. Tick each small step as you do it.</p><div class="card"><table class="cal"><thead><tr><th>Section</th><th>Small steps</th></tr></thead><tbody>${secsOf(kindNow()).map(sc=>{const t=sc.ids.filter(i=>LS[i]&&LS[i].try);return t.length?`<tr><th>${esc(sc.name)}</th><td>${t.map(i=>'☐ '+esc(LS[i].try)).join('<br>')}</td></tr>`:''}).join('')}</tbody></table></div>`;
   }
   if(which==='fridge'){
     h+=`<h1>Fridge card</h1><div class="fridge"><h2>My joint-care rules</h2><ul>${D.toolkit.safety.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><p><b>On a bad day:</b> half as much, heat or a wrapped cold pack, the 4-6 breath, then build back up.</p></div>`;
@@ -1325,7 +1325,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
   lesson=function(id){_l(id);const t=T[id];if(!t)return;const h=document.querySelector('#app>div.wrap h1');if(h)h.insertAdjacentHTML('beforebegin',`<span class="tech" title="${esc(t[1])}">Hinge Eight · <b>${esc(t[0])}</b></span>`);};
   const _o=overview;
   overview=function(){_o();const w=document.querySelector('#app .ov');if(!w)return;const hs=[...w.querySelectorAll('h2')];const at=hs[1]||hs[0];
-    const items=Object.entries(T).map(([id,[n,d]])=>{const f=find(id);return `<li><b>${esc(n)}</b>: ${esc(d)} <small style="color:var(--soft)">(Part ${f&&f.w?f.w.n:''})</small></li>`}).join('');
+    const items=Object.entries(T).map(([id,[n,d]])=>{const f=find(id);return `<li><b>${esc(n)}</b>: ${esc(d)} ${f&&f.m?`<small style="color:var(--soft)">(${esc(f.m.name)})</small>`:''}</li>`}).join('');
     const box=`<div class="eight"><h2 style="margin-top:0">The Hinge Eight</h2><p>Eight small moves, each with a name so it's easy to remember. Keep the ones that help you and let the rest go.</p><ol>${items}</ol></div>`;
     if(at)at.insertAdjacentHTML('beforebegin',box);else w.insertAdjacentHTML('beforeend',box);};
 })();
@@ -1355,7 +1355,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
     let html='';
     const f=find(id);const wk=f&&f.w?f.w.n:0;
     if(/^w\da$/.test(id)&&PIC[wk]){
-      html+=`<div class="coach noprint"><span class="tag">Picture it first</span><h3>Rehearse this week in your head</h3><p>Seeing yourself do something makes it easier to start. Press play, close your eyes and listen. It takes about a minute.</p><button class="btn ghost rb" type="button" id="picB">▶ Play it</button></div>`;
+      html+=`<div class="coach noprint"><span class="tag">Picture it first</span><h3>Rehearse it in your head</h3><p>Seeing yourself do something makes it easier to start. Press play, close your eyes and listen. It takes about a minute.</p><button class="btn ghost rb" type="button" id="picB">▶ Play it</button></div>`;
     }
     if(SAY[id]){const s2=SAY[id];html+=`<div class="coach"><span class="tag">Practice</span><h3>${esc(s2.h)}</h3><p>${esc(s2.p)}</p>${s2.lines.map(([a,b])=>`<div class="say"><b>${esc(a)}</b>${esc(b)}</div>`).join('')}</div>`;}
     const lw=LASTOFWEEK(id);
@@ -1365,7 +1365,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
     const pb=document.getElementById('picB');if(pb)pb.onclick=()=>say(PIC[wk],pb);
     if(lw){let tm;w.querySelectorAll('textarea[id^=win]').forEach(t=>t.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{S.wins[lw]=S.wins[lw]||[];S.wins[lw][+t.dataset.i]=t.value;save();const z=document.getElementById('winS');if(z)z.textContent='Saved';},400);});}
   };
-  const CI={3:'three weeks',6:'six weeks'};
+  const CI={3:'about a third of the way',6:'three quarters of the way'};
   const ANS={good:"That's what we hoped to hear. Keep the moves that are working, and don't add more just because you can. Steady beats fast.",
     hard:"That's normal, and it's not a sign you're doing it wrong. Pick the one move from the Hinge Eight you like most and do only that today. Add another one when it feels easy.",
     hurt:"Ease off the move that's bothering you and swap in its seated version. If a joint is hot, red or very swollen, or the pain is new and sharp, call your doctor before you carry on."};
@@ -1378,7 +1378,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
       html+=`<div class="coach qs"><span class="tag">Quick start</span><h3>Start here, today</h3><ol><li>Read "Before you start."</li><li>Take the 2-minute starting check.</li><li>Read your first lesson and press "Mark as completed."</li></ol></div>`;
     }
     for(const k of [3,6]){
-      const done=D.weeks.filter(w=>w.n<=k).every(w=>w.lessons.every(l=>S.done[l.id]));
+      const done=doneCount()>=Math.ceil(total()*k/8);
       if(done&&!S.ci2[k]){
         html+=`<div class="coach" id="ci${k}"><span class="tag">Check-in · ${CI[k]}</span><h3>How's it really going?</h3><p>You're ${CI[k]} in. Pick the answer that fits best.</p><div class="opts"><button type="button" data-a="good">Going well</button><button type="button" data-a="hard">Hard to keep up</button><button type="button" data-a="hurt">Something hurts</button></div><p class="ans" aria-live="polite"></p></div>`;
       }
@@ -1431,7 +1431,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
     const sec=document.querySelector('#app section .wrap');
     if(sec&&window.HINGE_EIGHT&&!sec.querySelector('.eight')){
       const T=window.HINGE_EIGHT;
-      const items=Object.entries(T).map(([id,[n,d]])=>{const f=find(id);return `<li><b>${esc(n)}</b>: ${esc(d)} <small style="color:var(--soft)">(Part ${f&&f.w?f.w.n:''})</small></li>`}).join('');
+      const items=Object.entries(T).map(([id,[n,d]])=>{const f=find(id);return `<li><b>${esc(n)}</b>: ${esc(d)} ${f&&f.m?`<small style="color:var(--soft)">(${esc(f.m.name)})</small>`:''}</li>`}).join('');
       sec.insertAdjacentHTML('beforeend',`<div class="eight" style="grid-column:1/-1"><h2 style="margin-top:0">The Hinge Eight</h2><p>Eight small moves, each with a name so it's easy to remember. Keep the ones that help you and let the rest go.</p><ol>${items}</ol></div>`);
     }
   };
@@ -1626,7 +1626,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
     }
     const anchor=wrap.querySelector('h3[style*="margin-top:26px"]')||wrap.querySelector('.nav2:last-of-type');
     
-    if(w&&w.lessons[2]&&w.lessons[2].id===id&&anchor){
+    if(false){
       const k=S.keep['w'+w.n];
       const box=document.createElement('div');box.className='wrapup';
       box.innerHTML=`<h3>Part ${w.n} wrap-up</h3><p>This part in three lines:</p><ul>${w.lessons.map(x=>`<li>${esc(REC[x.id]||x.title)}</li>`).join('')}</ul><p class="kq">Which one will you keep doing?</p>${w.lessons.map(x=>`<button class="kopt${k===x.id?' on':''}" data-k="${x.id}" type="button">${esc(x.title)}</button>`).join('')}<p class="kmsg" aria-live="polite">${k?'Saved. You\'ll see it on your weeks page.':''}</p>`;
@@ -1640,7 +1640,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
   const _h=home;
   home=function(){
     _h.apply(this,arguments);
-    document.querySelectorAll('details.week').forEach((d,i)=>{const w=D.weeks[i];if(!w)return;const k=S.keep['w'+w.n];const b=d.querySelector('.wbody');if(k&&b&&!b.querySelector('.keepline')){const f=find(k);b.querySelector('.aim').insertAdjacentHTML('afterend',`<p class="keepline">You're keeping: <b>${esc(f.l.title)}</b></p>`)}});
+    document.querySelectorAll('details.week').forEach((d,i)=>{return;const w=D.weeks[i];if(!w)return;const k=S.keep['w'+w.n];const b=d.querySelector('.wbody');if(k&&b&&!b.querySelector('.keepline')){const f=find(k);b.querySelector('.aim').insertAdjacentHTML('afterend',`<p class="keepline">You're keeping: <b>${esc(f.l.title)}</b></p>`)}});
   };
   // progress follows your account to any device
   let pushT=null,ready=false;
@@ -1697,7 +1697,7 @@ document.querySelector('header.top .brand').onclick=()=>home();
   const libFor=t=>LIB[t]||((D.mods.find(m=>m.for===t)||{lessons:[]}).lessons.map(l=>l.id).concat(['r1','r3','w2a','w3a','w7a','w8a','w8b','s1']));
   const NEED=[['Hurting right now',['r1','w3a','w3b','w8a']],['Stiff mornings',['w1a','w1b','w1c']],['Sore knees and hips',['oa2','w5b','w4b','w2b']],['Sore hands',['w1c','w3a','w4c','w6b']],['Tingling or numb fingers',['ct1','ct2','ct3']],['Back pain that eases with moving',['as1','as2','as3']],['Aches all over and poor sleep',['fb1','fb2','w7a']],['Skin and joints together',['psa1','lu1','lu2']],['Stiff shoulders and hips after 50',['pm1','pm2']],['A sore spot next to a joint',['bt1','bt2','bt3']],['Food and the acid question',['w4a','f1','f2','f3']],['Herbs and spices',['h1','h2','h3']],['Supplements',['s1','s2','s3','s4','s5','s6']],['Sleep and low days',['w7a','w7b','w7c']],['Flares',['w8a','ra3','g3']],['Talking to my doctor',['w8b','ot2']]];
   const go=id=>swap(()=>lesson(id));
-  const lrow=id=>{const f=find(id);if(!f)return '';const where=f.w?`Part ${f.w.n}`:(f.m?f.m.name:'');return `<button class="lrow" type="button" data-go="${id}"><span class="tk">${S.done[id]?'✓':''}</span><span>${esc(f.l.title)}<small>${esc(where)}</small></span></button>`;};
+  const lrow=id=>{const f=find(id);if(!f)return '';const where=f.m?f.m.name:'';return `<button class="lrow" type="button" data-go="${id}"><span class="tk">${S.done[id]?'✓':''}</span><span>${esc(f.l.title)}<small>${esc(where)}</small></span></button>`;};
   const shell=(inner)=>{document.body.dataset.view='tool';closeMenu();app.innerHTML=`<div class="leafband"></div><div class="wrap fade">${inner}<div class="nav2"><button class="btn ghost" id="back" type="button">Back to my Program</button></div><p class="disc">Be kind to yourself today.</p></div>`;window.scrollTo(0,0);
     app.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));const bk=document.getElementById('back');if(bk)bk.onclick=()=>home();};
   const setView=(v,id)=>{S.view={v,id:id||''};try{save()}catch(e){}};let userNav=false;const LOADED=Date.now();const nav=e=>{if(!(e.target&&e.target.closest&&e.target.closest('#gate')))userNav=true;};document.addEventListener('pointerdown',nav,true);document.addEventListener('keydown',nav,true);
