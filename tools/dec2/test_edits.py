@@ -126,3 +126,9 @@ def partners(h, p):
 def sample_og(h, p):
     return h.replace('</title>', '</title>\n<meta property="og:title" content="Free arthritis sample week | Hinge Care">\n'
                      '<meta property="og:description" content="A free sample week of simple morning moves for stiff joints, before you buy anything.">', 1)
+
+# ---------- after Dec 2 email review ----------
+@edit('club.html')
+def no_renewal_promise(h, p):
+    # Mardochee: no reminder email before yearly renewal, so the page shouldn't promise one.
+    return h.replace(' Yearly members get an email a week before renewal, and gifts are paid once and never renew.', ' Gifts are paid once and never renew.')

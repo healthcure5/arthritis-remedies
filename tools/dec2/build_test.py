@@ -109,6 +109,7 @@ def main():
         open(dst, 'w', encoding='utf-8').write(h)
         done.append(p)
     print(len(done), 'pages copied to t/')
+    exec(open('tools/dec2/email_previews.py', encoding='utf-8').read(), {'__file__': os.path.abspath('tools/dec2/email_previews.py'), '__name__': 'x'})
 
 if __name__ == '__main__':
     main()
