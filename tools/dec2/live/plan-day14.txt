@@ -1,0 +1,21 @@
+DAY 14 OF 30
+
+Halfway
+
+Good morning {$name|default('there')}. Halfway. Tell us what's easier.
+
+Your three things today:
+
+- Rate your morning stiffness from 0 to 10 and compare it with day 2.
+- Do your favorite move from the first two weeks.
+- Reply to our check-in email with what feels easier.
+
+Today's tip. Two weeks in. What feels a little easier than day 1? Reply to our check-in email and tell us. Your plan for the next two weeks changes to match.
+
+Today's video: Yoga for arthritis: seated postures, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=L8jJNk3WZTI
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,19 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+Last week of hands month. Get your tracker out, because we're counting.
+
+Four weeks ago you started with two minutes of warm water and five small moves. Since then you've added thumb presses and wrist turns, made one kitchen job easier and found a new way around your hardest hand task.
+
+The three studies this month point the same way. A short daily hand routine meant a stronger grip and less pain. Snug gloves did no better than loose ones. And in the thumb trial, the splint added nothing, because the habits did the work.
+
+None of what helped costs much, which is part of why so few people hear about it. Keep the routine going after this month, even on days you skip everything else. Next month we move to your legs, and your hands come along for the ride.
+
+Source: A look back at this month's letters
+
+THIS WEEK'S ROUTINE
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

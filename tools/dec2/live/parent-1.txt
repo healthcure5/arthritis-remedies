@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+Your copy of 7 Well-Meant Mistakes with a Parent Who Has Arthritis is at the bottom. Try to read it before your next call or visit.
+
+Fair warning: you'll recognize some of these. "You should really rest that." Doing the jar for them. Sending the miracle article. Most of us have done every one, out of love. Nobody hands you a plan when your mom or dad is told they have arthritis.
+
+The second half gives you better words, and small things you can do together that help more than advice.
+
+Andre
+
+P.S. If a brother or sister shares the worry, forward this. It helps when everyone says the same thing.
+
+Open your free book: https://myhingecare.com/guide-files/7-well-meant-mistakes-parent-with-arthritis.pdf
+
+Unsubscribe: {$unsubscribe}

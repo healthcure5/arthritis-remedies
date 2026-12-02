@@ -1,0 +1,21 @@
+DAY 12 OF 30
+
+Castor oil at night
+
+Good morning {$name|default('there')}. A warm one for tonight.
+
+Your three things today:
+
+- Warm your sorest joint this morning, same as always.
+- Five slow, gentle bends for that joint.
+- Tonight, the castor oil pack for 30 minutes to two hours. Patch test first.
+
+Today's tip. Soak soft cotton in castor oil, lay it over your sorest joint and cover it. Rest it there for 30 minutes to two hours, with a low heating pad on top if you like. Test a small patch of skin first, and use an old towel because it stains. It's warm, calming, and costs very little.
+
+Today's video: Castor oil for sore joints, from Barbara O'Neill.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=BDq0kej3C14
+
+Unsubscribe: {$unsubscribe}

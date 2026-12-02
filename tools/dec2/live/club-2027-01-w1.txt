@@ -1,0 +1,15 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+Happy New Year. When knees ache, the natural move is to move less. It feels like protecting them. This month is about why your legs need the opposite.
+
+A team led by Dr. Grace Lo at Baylor College of Medicine followed 1,212 people aged 50 and over who already had knee arthritis on X-ray. They compared people who walked for exercise with people who didn't, for about four years.
+
+The walkers were less likely to develop frequent knee pain, and the space inside the knee narrowed less often on their X-rays, a sign the cartilage was holding up better.
+
+It was an observational study, published in Arthritis & Rheumatology in 2022, so it shows a link, not proof. It matches what trials keep finding: moving and strengthening the legs helps arthritic knees, and resting them for good doesn't.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

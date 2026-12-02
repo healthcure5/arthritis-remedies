@@ -1,0 +1,20 @@
+YOUR PERSONAL JOINT PLAN
+
+Hi {$name|default('there')},
+
+Thank you for trusting us with this. Before we write your plan, we need to hear about you: which joints bother you, how your mornings go, and the one thing you want to get back to.
+
+What happens next:
+
+- Answer the questions. Short answers are fine.
+- Make a free Hinge Care account with this same email, so your plan has a home. The questions page shows you how.
+- Within 3 days your plan arrives, and your My Plan page opens with today's three things and a video for each.
+- The next morning, your first daily email arrives.
+
+Rather tell me in your own words? Just reply. A real person reads every one.
+
+Andre
+
+Answer your plan questions: https://myhingecare.com/personal-plan-start.html
+
+Unsubscribe: {$unsubscribe}

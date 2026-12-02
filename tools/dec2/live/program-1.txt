@@ -1,0 +1,23 @@
+THE HINGE CARE PROGRAM · MEMBER
+
+Hi {$name|default('there')},
+
+Welcome to the Hinge Care Program. Let's make today easy.
+
+Here's all I'd like you to do today:
+
+- Read the short welcome.
+- Do Day 1. It's easy on purpose, so you can do it on a stiff morning and still have energy left.
+- Write a line or two about how your mornings feel this week. In three weeks you'll want to read it.
+
+That's it. Don't read ahead. Slow and steady beats a big first week.
+
+You don't need to be flexible, fit or good with technology. If you can sit in a kitchen chair, you can do this.
+
+Open it from the button below, then save it to your home screen so it's one tap away. If anything won't load, reply and I'll sort it out.
+
+Andre
+
+Open the Program: https://myhingecare.com/program-38d69f61/
+
+Unsubscribe: {$unsubscribe}

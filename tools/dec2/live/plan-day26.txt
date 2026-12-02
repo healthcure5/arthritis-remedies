@@ -1,0 +1,21 @@
+DAY 26 OF 30
+
+Move with someone
+
+Good morning {$name|default('there')}. Move with someone today.
+
+Your three things today:
+
+- Ask someone to walk with you, or call a friend.
+- March in your chair while you talk.
+- Make a date to do it again next week.
+
+Today's tip. Walk with a friend, or call someone while you march in your chair. Moving is easier and more fun with company, and a plan you make with someone else is one you're more likely to keep.
+
+Today's video: Walk With Ease: week 1, from Arthritis Foundation.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=za3zWuq4WA0
+
+Unsubscribe: {$unsubscribe}

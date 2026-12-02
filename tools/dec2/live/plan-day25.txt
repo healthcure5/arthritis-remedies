@@ -1,0 +1,21 @@
+DAY 25 OF 30
+
+Bad days happen
+
+Good morning {$name|default('there')}. For the bad days.
+
+Your three things today:
+
+- Rate today from 0 to 10. If it's a bad day, plan to do half.
+- Cold on what's hot and swollen, warm on what's stiff.
+- One gentle move, then rest. Half still counts.
+
+Today's tip. A bad day doesn't undo the good ones. Do half, not nothing. Cold if hot, warm if stiff. Then build back up over a few days.
+
+Today's video: Yoga for arthritis: focused relaxation, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=k8F3yHgqAZ4
+
+Unsubscribe: {$unsubscribe}

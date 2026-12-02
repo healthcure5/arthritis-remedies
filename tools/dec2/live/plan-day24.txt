@@ -1,0 +1,21 @@
+DAY 24 OF 30
+
+Cut back the sugar
+
+Good morning {$name|default('there')}. One sweet swap.
+
+Your three things today:
+
+- Swap one sweet drink for water with lemon.
+- Walnuts or tart cherries instead of the afternoon cookie.
+- A ten-minute walk.
+
+Today's tip. Swap one sweet thing today: cookies for walnuts and tart cherries, soda for water with lemon. A lot of added sugar can stoke swelling in the body, so small swaps add up to calmer joints over time.
+
+Today's video: Fighting arthritis with food, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=oF32NlxH-R0
+
+Unsubscribe: {$unsubscribe}

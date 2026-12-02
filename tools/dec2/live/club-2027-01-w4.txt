@@ -1,0 +1,21 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+Last week of legs month. Tracker out, pen ready.
+
+Four weeks ago you started with a minute of marching and five slow chair stands. Since then you've added heel raises and a daily walk, and maybe a few minutes of tai chi.
+
+The month's three studies line up. People who walked had less knee pain over the years. Every pound your knees don't carry adds up over thousands of steps. And slow, steady movement did as well as a course of physical therapy.
+
+So the things that help are the ones you've been doing: using your legs every day, at your own pace, without waiting for a perfect day. Next month is better nights, because how you sleep shapes how your joints feel in the morning.
+
+Source: A look back at this month's letters
+
+THIS WEEK'S ROUTINE
+
+This week: your full routine every day. If it feels easy, add one more chair stand.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

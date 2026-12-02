@@ -1,0 +1,15 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+You can rest a sore knee for an afternoon. You can't rest your hands. They open the jar, button the coat and turn the key before the day has properly started.
+
+So this month in the Club is about your hands. And the first question is whether a few minutes of hand exercise does anything at all.
+
+A team in Norway tested it with 80 women who had hand osteoarthritis. Half got information only. Half did a short home routine: a warm-up, finger stretches and work for the thumb and grip, about 37 times over three months, around 24 minutes each time.
+
+The exercise group ended up with a stronger grip in both hands, less joint pain and an easier time with everyday jobs. Their fingers kept their movement while the other group's got a little stiffer.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,21 @@
+DAY 28 OF 30
+
+Look back
+
+Good morning {$name|default('there')}. Look back at four weeks.
+
+Your three things today:
+
+- Look over four weeks of ticks and pain numbers.
+- Mark what to keep, what to drop and what to work on next.
+- Reply to our check-in email with your list.
+
+Today's tip. Look at your tick sheet and your pain numbers. Reply to our check-in email and tell us what you'd like to keep, drop, and work on next.
+
+Today's video: Yoga for arthritis: 5 classic poses, made easier, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=Zlzh4azdGWg
+
+Unsubscribe: {$unsubscribe}

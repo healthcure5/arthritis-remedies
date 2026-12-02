@@ -1,0 +1,19 @@
+DAY 2 OF 5
+
+Hi {$name|default('there')},
+
+Some mornings your fingers won't close around the coffee mug the way they used to. Today is for them.
+
+Fill a bowl with comfortably warm water, about bath temperature (around 104°F), never hot enough to turn your skin red. Rest your hands in it for two or three minutes. While they soak, slowly open and close your fingers, then touch your thumb to each fingertip in turn.
+
+Warmth loosens stiffness, and moving while you're warm makes the most of it. Try it three mornings in a row and see whether the next hour comes easier.
+
+Want to go a step further? Fill a second bowl with cold water. Warm for three minutes, cold for 30 seconds, three times over, ending on cold.
+
+If your hands have numb patches, test the water with your elbow first, or skip this one and ask your doctor.
+
+Then pick up your mug, and notice how it sits in your hands.
+
+Andre
+
+Unsubscribe: {$unsubscribe}

@@ -390,10 +390,42 @@ add('plan-day0', 'When the plan is ready', 'Buyer waiting for the plan. Feeling:
  + p("Some days you'll do all three. Some days one. Both count.")
  + sign('Andre') + rule() + btn('Open My Plan', '#', BTN.replace('#1E6670', '#2B6FA8')), PJP, 'Shorter subject.')
 
-THREE = ('<p style="font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 8px">Your three things today:</p>'
+_T3 = {
+ 1: ["Before you get up, circle each ankle five times under the covers.", "Sit on the edge of the bed and roll your shoulders back five times.", "Walk to the kitchen and back, then tick today on your sheet."],
+ 2: ["A warm shower or heat pack on your stiffest joint for 15 minutes.", "While it's still warm, bend and straighten that joint five slow times.", "Write down how stiff this morning felt, from 0 to 10."],
+ 3: ["A glass of water before breakfast, lunch and dinner.", "While you drink the first one, sit and point your toes up and down ten times.", "Leave a full glass where you'll see it this afternoon."],
+ 4: ["Rate how sore you feel right now, from 0 to 10.", "Do yesterday's moves at half the count.", "Check again two hours later. Back to normal? You got the amount right."],
+ 5: ["Five slow breaths before you sit up: in for 4, out for 6.", "Seated, lift your arms as high as is comfortable as you breathe in, lower them as you breathe out. Five times.", "Five more slow breaths in bed tonight."],
+ 6: ["One minute with your hands in a bowl of warm water.", "Touch your thumb to each fingertip, then make a loose fist and open wide. Five rounds.", "Do the fiddly job of the day right after: the jar, the buttons, the keys."],
+ 7: ["Count your ticks from this week.", "Repeat the move that felt easiest.", "Reply to our check-in email and name that move."],
+ 8: ["Warm up with ten seated marches.", "Five chair stands, three counts up and three down. Use your hands if you need to.", "One more short walk after lunch."],
+ 9: ["Add a handful of something green or colorful to breakfast.", "Ten seated marches while the kettle boils.", "Before bed, pick tomorrow's extra plant."],
+ 10: ["Decide today's amount before you start: how many stands, how long a walk.", "Do exactly that much, then stop.", "Tonight, write one line about how your joints feel."],
+ 11: ["Warm up first with a shower or heat pack.", "A five-minute walk after a meal. The hallway counts.", "Five chair stands when you get back."],
+ 12: ["Warm your sorest joint this morning, same as always.", "Five slow, gentle bends for that joint.", "Tonight, the castor oil pack for 30 minutes to two hours. Patch test first."],
+ 13: ["A spoon of ground flaxseed on your breakfast.", "Six slow chair stands.", "Cook with olive oil at one meal today."],
+ 14: ["Rate your morning stiffness from 0 to 10 and compare it with day 2.", "Do your favorite move from the first two weeks.", "Reply to our check-in email with what feels easier."],
+ 15: ["Carry today's bags on your forearm, not your fingers.", "Use two hands for the kettle and the pans.", "Slide one heavy thing instead of lifting it."],
+ 16: ["Hold the counter, feet close together, for 20 seconds while the kettle boils.", "Six slow chair stands.", "A short walk, eyes ahead instead of on your feet."],
+ 17: ["Warm your sorest joint before you stand up.", "If you'd like to try it, a thin layer of capsaicin cream on that joint. Wash your hands after.", "A five-minute walk."],
+ 18: ["Get up at the time you picked, even after a rough night.", "Five slow breaths and one gentle stretch on the edge of the bed.", "Lights out at the same time tonight, screens off half an hour before."],
+ 19: ["A few slices of fresh ginger in hot water with breakfast.", "Twenty seated marches.", "A pinch of turmeric with black pepper in lunch or dinner."],
+ 20: ["Ten minutes of morning daylight, outside or by a bright window.", "While you're there, roll your shoulders and circle your wrists.", "Balance at the counter for 20 seconds."],
+ 21: ["Read your week-one notes or tick sheet.", "Take your longest walk so far, at an easy pace.", "Write down one thing that's easier now."],
+ 22: ["Pick one job this week that wears your joints out.", "Ask one person to help with it, in one clear sentence.", "Spend the energy you save on a walk or your moves."],
+ 23: ["Hands or feet: warm water for 3 minutes, cold for 30 seconds, three times, ending on cold.", "While they're loose, do finger touches or ankle circles.", "Eight slow chair stands."],
+ 24: ["Swap one sweet drink for water with lemon.", "Walnuts or tart cherries instead of the afternoon cookie.", "A ten-minute walk."],
+ 25: ["Rate today from 0 to 10. If it's a bad day, plan to do half.", "Cold on what's hot and swollen, warm on what's stiff.", "One gentle move, then rest. Half still counts."],
+ 26: ["Ask someone to walk with you, or call a friend.", "March in your chair while you talk.", "Make a date to do it again next week."],
+ 27: ["Print the doctor sheet from My Plan.", "Write your three biggest questions on it.", "Put it in your bag for your next visit."],
+ 28: ["Look over four weeks of ticks and pain numbers.", "Mark what to keep, what to drop and what to work on next.", "Reply to our check-in email with your list."],
+ 29: ["After coffee: your bed moves.", "After lunch: your chair stands.", "After dinner: a short walk. Write these hooks on a note for the fridge."],
+ 30: ["Do your three favorite moves from the month.", "Open My Plan to see your report and certificate.", "Reply and tell me what you can do now that was hard on day 1."],
+}
+def three(n):
+    return ('<p style="font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 8px">Your three things today:</p>'
          '<ul style="list-style:none;font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 22px;padding:0">'
-         + ''.join(f'<li style="margin:0 0 8px;padding:10px 14px;background:#EEF4F8;border-radius:10px">{t}</li>' for t in
-                   ['Warm your stiffest joint before you stand up', 'One move from your plan, seated is fine', 'A short walk, even just to the kitchen and back']) + '</ul>')
+         + ''.join(f'<li style="margin:0 0 8px;padding:10px 14px;background:#EEF4F8;border-radius:10px">{t}</li>' for t in _T3[n]) + '</ul>')
 _DAYS = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'personal-plan', 'days.json'), encoding='utf-8'))
 _OPEN = {1:"First morning. Keep it small on purpose.", 2:"Cold joints, first steps. Warm them first.", 3:"Something simple before breakfast.",
  4:"If you're a bit sore from yesterday, read this first.", 5:"A tool you can use lying in bed.", 6:"For the jar lids and buttons.",
@@ -411,11 +443,11 @@ _FIX = {3: "Drink a glass of water before each meal today. Warm water with lemon
 for d in _DAYS:
     n = d['d']; tip = _FIX.get(n, d['tip'])
     body = (label(f'DAY {n} OF 30', '#2B6FA8') + f'<p style="font:bold 25px/32px Arial,Helvetica,sans-serif;color:#000;margin:0 0 18px">{d["theme"]}</p>'
-            + p(f'Good morning Ana. {_OPEN[n]}') + THREE + p(f"<b>Today's tip.</b> {tip}")
+            + p(f'Good morning Ana. {_OPEN[n]}') + three(n) + p(f"<b>Today's tip.</b> {tip}")
             + p(f"<b>Today's video:</b> {d['video'][1]}, from {d['video'][2]}.")
             + sign('') + rule() + btn("Open today's plan", '#', BTN.replace('#1E6670', '#2B6FA8'))
             + small(f'<a href="#" style="color:#2B6FA8;font-weight:bold">&#9654; Watch today\'s video</a>'))
-    why = 'Three things as soft boxes. A short first line for each day, so 30 emails don\'t all open the same way. Links at the bottom.'
+    why = 'Three new things each day, matched to the day\'s topic, as soft boxes. A short first line for each day, so 30 emails don\'t all open the same way. Links at the bottom.'
     if n == 3: why += ' Tip reworded: the old line said water keeps cartilage "soft and springy," which goes further than the evidence.'
     if n == 12: why += ' Time matches the book: 30 minutes to two hours, not overnight. Video kept, as you chose.'
     if n == 13: why += ' Note: this video is also from Barbara O\'Neill ("Fantastic Fats"). Kept for now; tell me if you want it swapped.'

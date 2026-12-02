@@ -1,0 +1,21 @@
+DAY 11 OF 30
+
+A walk counts
+
+Good morning {$name|default('there')}. The hallway counts. Really.
+
+Your three things today:
+
+- Warm up first with a shower or heat pack.
+- A five-minute walk after a meal. The hallway counts.
+- Five chair stands when you get back.
+
+Today's tip. Five minutes of walking counts. So does the hallway on a rainy day. Every step moves fluid through your knees and hips, which is how those joints get fed. Walk after a meal or a warm shower, when joints are looser.
+
+Today's video: Walk With Ease: week 1, from Arthritis Foundation.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=za3zWuq4WA0
+
+Unsubscribe: {$unsubscribe}

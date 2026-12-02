@@ -1,0 +1,21 @@
+DAY 30 OF 30
+
+Day 30
+
+Good morning {$name|default('there')}. Day 30.
+
+Your three things today:
+
+- Do your three favorite moves from the month.
+- Open My Plan to see your report and certificate.
+- Reply and tell me what you can do now that was hard on day 1.
+
+Today's tip. You did it. Open My Plan to see your 30-day report and your certificate. Then one question: what can you do now that was hard on day 1? Hit reply and tell me. If you're happy for me to share it, add "OK to share" and how you'd like your name shown.
+
+Today's video: How to stay active with osteoarthritis, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=E42zVB-OCug
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,17 @@
+THE HINGE CARE PROGRAM · MEMBER
+
+Hi {$name|default('there')},
+
+Week one is easy to start and easy to quit.
+
+The newness wears off. A bad morning shows up. You miss a day, then two, and it starts to feel like one more thing you didn't finish. If that's where you are, you haven't fallen behind. Lots of people hit this week.
+
+So here's the only rule for this week: aim for not-zero. One move. One soak. One minute. On the worst mornings, not-zero counts, and it keeps the door open.
+
+If you've already drifted, don't start over. Open the next day and carry on from there.
+
+Andre
+
+Open my Program: https://myhingecare.com/program-38d69f61/
+
+Unsubscribe: {$unsubscribe}

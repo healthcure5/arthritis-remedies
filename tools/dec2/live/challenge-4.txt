@@ -1,0 +1,15 @@
+DAY 4 OF 5
+
+Hi {$name|default('there')},
+
+When your knees ache, the couch makes a very good argument for staying put. Today's answer is a walk.
+
+Down the hall and back. Around the block. Out to the mailbox. Whatever your body says yes to today counts.
+
+It warms your joints and steadies your balance, and you may come back in a better mood than you left. Take someone with you if you can. A walk with someone is a promise most of us keep.
+
+One question, with no wrong answer: of the four mornings so far, which was easiest? Hit reply and tell me the day.
+
+Andre
+
+Unsubscribe: {$unsubscribe}

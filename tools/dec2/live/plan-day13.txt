@@ -1,0 +1,21 @@
+DAY 13 OF 30
+
+Good fats
+
+Good morning {$name|default('there')}. A spoonful at breakfast.
+
+Your three things today:
+
+- A spoon of ground flaxseed on your breakfast.
+- Six slow chair stands.
+- Cook with olive oil at one meal today.
+
+Today's tip. Olive oil, walnuts, ground flaxseed and avocado bring the good fats your joints like. The omega-3 fats in flax and walnuts help your body keep swelling in check. Add a spoon of ground flaxseed to breakfast today.
+
+Today's video: Fantastic Fats, from Barbara O'Neill.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=slWOfJzWAf8
+
+Unsubscribe: {$unsubscribe}

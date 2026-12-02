@@ -1,0 +1,21 @@
+DAY 19 OF 30
+
+Turmeric and ginger
+
+Good morning {$name|default('there')}. Two spices worth a pinch.
+
+Your three things today:
+
+- A few slices of fresh ginger in hot water with breakfast.
+- Twenty seated marches.
+- A pinch of turmeric with black pepper in lunch or dinner.
+
+Today's tip. Add a pinch of turmeric with a little black pepper to soup or rice, or a few slices of fresh ginger to hot water. The pepper helps your body take in turmeric's main compound, and both spices have been studied for sore joints. If you take a blood thinner, use them only after speaking with your doctor.
+
+Today's video: What science says about turmeric, from Jeffrey Peng MD.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=B4Wf5-K5PmM
+
+Unsubscribe: {$unsubscribe}

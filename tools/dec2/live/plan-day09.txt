@@ -1,0 +1,21 @@
+DAY 9 OF 30
+
+More plants on the plate
+
+Good morning {$name|default('there')}. One extra handful today.
+
+Your three things today:
+
+- Add a handful of something green or colorful to breakfast.
+- Ten seated marches while the kettle boils.
+- Before bed, pick tomorrow's extra plant.
+
+Today's tip. Add one more plant to one meal today. Beans in your soup, spinach in your pasta, berries on your oats. Plant foods bring fiber and natural compounds that help your body calm swelling, and one extra handful a day adds up fast.
+
+Today's video: Fighting arthritis with food, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=oF32NlxH-R0
+
+Unsubscribe: {$unsubscribe}

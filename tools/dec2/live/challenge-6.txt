@@ -1,0 +1,13 @@
+Hi {$name|default('there')},
+
+You had a look at the Hinge Care Program a couple of days ago. If you're still deciding, here's the only question I'd ask: are your mornings still feeling those four small things?
+
+If they are and you'd like to keep it that way, the Program's here, with 30 days to change your mind.
+
+If you've decided it isn't for you, that's completely fine. I won't bring it up again, and you're always welcome to write.
+
+Andre
+
+See the Hinge Care Program: https://myhingecare.com/course-info.html
+
+Unsubscribe: {$unsubscribe}

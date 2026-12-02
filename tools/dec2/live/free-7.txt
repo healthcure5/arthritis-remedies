@@ -1,0 +1,16 @@
+Hi {$name|default('there')},
+
+You've picked up a lot about stiff joints over the last two weeks. Knowing what helps is the easy part.
+
+The hard part is a cold Tuesday after a bad night, when the warm-up feels like one more chore. A flare comes, the good habits slip, and getting back feels like starting over.
+
+That gap is what the Hinge Care Program is for. It turns what you've read into something you do, a day at a time, with a calm voice talking you through each move, until moving feels like yours again.
+
+- Mornings that start with moving instead of waiting for your body to catch up.
+- Help that fits your kind of arthritis, so you stop trying everything at once.
+- A bad day that stays one bad day, instead of undoing a good week.
+- Your own numbers showing it's getting easier.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

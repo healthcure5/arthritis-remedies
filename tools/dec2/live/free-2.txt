@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+Here's the check I promised. You need a clock and two glances.
+
+Tomorrow, note the time when you get out of bed. Note it again when moving stops feeling like work.
+
+If the gap is under about 30 minutes, it usually points to osteoarthritis, the kind that gets more common with age. Warmth and moving around tend to shorten it.
+
+If it runs longer, or a joint is warm and sore even while you're resting, that points to inflammation. Rheumatoid arthritis, psoriatic arthritis and gout can start this way, and they do much of their damage early. That kind needs a doctor, and soon.
+
+Write both times down for a few mornings. Doctors ask about morning stiffness, and most of us answer with a shrug. You'll walk in with real numbers.
+
+If it's your mom's or dad's mornings you worry about, forward this. "How long does the stiffness last?" is an easier question than "Are you okay?"
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

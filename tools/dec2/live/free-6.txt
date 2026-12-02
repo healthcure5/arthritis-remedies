@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
+
+I'm not going to argue with that feeling. It's earned.
+
+What I will say is this. Most people try ten things at once, so they never find out which one helped. The Joint Reset starts you on the few with the best evidence, one at a time, so you can actually tell.
+
+People also ask if they can use it instead of their medicine. No. Any change to a medicine goes through your doctor. The book sits alongside your doctor's care, and it'll help you walk into your next visit with better questions.
+
+If you try it and it doesn't earn its place, reply within 30 days and I'll refund you. Your free book is yours either way.
+
+Andre
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

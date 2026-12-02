@@ -1,0 +1,15 @@
+THE JOINT RESET · READER
+
+Hi {$name|default('there')},
+
+Two weeks with The Joint Reset. I'd like to know how it's really going.
+
+Maybe one morning started a little easier. Maybe nothing's moved yet. Both answers help, and honestly the second one helps me more.
+
+Hit reply and tell me in a sentence or two.
+
+If you're happy for me to share your words on the Hinge Care website, say so, and tell me how you'd like to be named. First name only is fine. If you'd rather keep it between us, that's fine too. Nothing gets shared without your yes.
+
+Thanks for reading it,
+
+Unsubscribe: {$unsubscribe}

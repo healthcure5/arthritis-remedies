@@ -1,0 +1,19 @@
+THE HINGE CARE CLUB
+
+Hi {$name|default('there')},
+
+Welcome to the Club. I'm glad you're here.
+
+Every Sunday morning you'll get one email with everything for the week: a short letter that explains one arthritis study or headline in plain words, a routine, a simple recipe and a small weekend challenge.
+
+You don't have to wait for Sunday. This month's plan and a tracker you can print are in your library now, along with every routine and recipe so far.
+
+Got a question about your own joints? Use Ask Andre at the bottom of the library page and you'll get your own answer by email. Morning Coffee, the members' chat, is open on Whop whenever you'd like company.
+
+Andre
+
+P.S. Save the library to your phone's home screen. One tap on a stiff morning beats hunting for an email.
+
+Open your library: https://myhingecare.com/club-members-11d834b9/
+
+Unsubscribe: {$unsubscribe}

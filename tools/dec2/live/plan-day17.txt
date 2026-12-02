@@ -1,0 +1,21 @@
+DAY 17 OF 30
+
+Cayenne cream
+
+Good morning {$name|default('there')}. A cream with a little sting.
+
+Your three things today:
+
+- Warm your sorest joint before you stand up.
+- If you'd like to try it, a thin layer of capsaicin cream on that joint. Wash your hands after.
+- A five-minute walk.
+
+Today's tip. Capsaicin cream comes from chili peppers. It calms the nerve signals that carry pain from the joint. A thin layer on a sore knee 3 or 4 times a day can ease pain after a week or two. Wash your hands after.
+
+Today's video: Finding relief for osteoarthritis pain, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=tva_EQrmOhw
+
+Unsubscribe: {$unsubscribe}

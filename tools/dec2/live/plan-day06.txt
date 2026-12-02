@@ -1,0 +1,21 @@
+DAY 6 OF 30
+
+Hands in warm water
+
+Good morning {$name|default('there')}. For the jar lids and buttons.
+
+Your three things today:
+
+- One minute with your hands in a bowl of warm water.
+- Touch your thumb to each fingertip, then make a loose fist and open wide. Five rounds.
+- Do the fiddly job of the day right after: the jar, the buttons, the keys.
+
+Today's tip. Rest your hands in warm water for one minute, then touch your thumb to each fingertip. Warmth loosens stiff fingers and the movement keeps the joints gliding, so jars, buttons and keys come easier. Do it before the fiddly jobs of the day.
+
+Today's video: Joint protection principles, from Melbourne Hand Rehab.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=MOBZADWSrUE
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,20 @@
+Hi {$name|default('there')},
+
+If you went through your shelf after reading, you may have a few bottles you're ready to stop buying. That's money back every month.
+
+Then the next question shows up: what goes in their place? What helps my kind of arthritis? What do I do on a morning when everything hurts?
+
+The Joint Reset answers those, so you never pay for a "maybe" again.
+
+- Which remedies are worth your money, which may help, and which to stop worrying about.
+- A flare-day plan, and when to call your doctor.
+- A short warm-up and chair moves for looser mornings.
+- Eight easy plant-based recipes that work with your joints.
+
+It's $17, less than a month of many joint supplements. Read it on your phone with the text as big as you like. If it isn't right, the 30-day promise gets you every cent back.
+
+Andre
+
+Get the book · $17: https://myhingecare.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

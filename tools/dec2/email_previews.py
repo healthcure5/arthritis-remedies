@@ -23,6 +23,20 @@ def email(subject, pre, body, why, changed):
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'email_copy.py'),encoding='utf-8').read())
 
+
+HERO = {  # banner per email group: (file, alt, edge color)
+ 'free': ('hero-free.jpg', 'A woman in a green fleece out on a morning walk', '#195760'),
+ 'notbuy': ('hero-notbuy.jpg', 'A smiling woman with long silver hair', '#914B31'),
+ 'parent': ('hero-parent.jpg', 'An older couple smiling together', '#3C5C48'),
+ 'challenge': ('hero-challenge.jpg', 'A man on a kitchen chair lifting one leg in a gentle stretch', '#223E69'),
+ 'club': ('hero-club.jpg', 'Two hands wrapped around a warm mug of ginger tea', '#8B714C'),
+ 'book': ('hero-book.jpg', 'A cozy armchair with a blanket, a lamp and an open notebook', '#D2CBBB'),
+ 'program': ('hero-program.jpg', 'An older couple on a leafy path, and walking shoes by an open door', '#4E2343'),
+ 'plan': ('hero-plan.jpg', 'A couple walking a country path, and morning light through a window', '#245281'),
+}
+def hero_for(k):
+    return HERO[k.split('-')[0]]
+
 NAMES = {'free':'Free book series','book':'Book buyers','program':'Program buyers','challenge':'Easier Mornings challenge','notbuy':'Not to Buy free book','parent':'Parent free book','club':'Club','plan':'Personal Joint Plan'}
 
 def page(k, e):
@@ -32,8 +46,8 @@ def page(k, e):
 <div style="max-width:640px;margin:0 auto;padding:16px 12px 40px">
 <p style="font:14px/1.4 Arial;color:#4A3800;background:#FFF3D6;padding:10px 12px;border-radius:8px;margin:0 0 12px">Test preview. Not sent. <a href="index.html" style="color:#4A3800">All test emails</a><br><b>Sends:</b> {e["when"]}<br><b>Written for:</b> {e["who"]}<br><b>What changed:</b> {e["changed"]}</p>
 <div style="background:#fff;border-radius:10px;padding:14px 16px;margin:0 0 10px;font:15px/1.45 Arial;color:#333"><b>From:</b> Hinge Care<br><b>Subject:</b> {html.escape(e["subject"])}<br><b>Preview line:</b> {html.escape(e["pre"])}</div>
-<div style="background:#fff;border-radius:10px;padding:28px 22px 34px">{e["body"]}
-<p style="font:13px/20px Arial,Helvetica,sans-serif;color:#555;margin:0;text-align:center">{FOOT.format(why=e["why"])}</p></div></div></body></html>'''
+<div style="background:#fff;border-radius:10px;overflow:hidden"><img src="{SITE}/images/email/{hero_for(k)[0]}" alt="{hero_for(k)[1]}" style="display:block;width:100%;height:auto"><div style="padding:24px 22px 34px">{e["body"]}
+<p style="font:13px/20px Arial,Helvetica,sans-serif;color:#555;margin:0;text-align:center">{FOOT.format(why=e["why"])}</p></div></div></div></body></html>'''
 
 def main():
     os.makedirs(OUT, exist_ok=True)

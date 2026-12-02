@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+A couple of years ago I was living with my grandmother while arthritis took more and more of her days.
+
+I wanted to help and had no idea how. The pharmacy shelf had an answer for everything, and nobody could tell us which of those answers were worth the money.
+
+So I started reading. Studies, old remedy books, and people in patient forums who had found their way back to easier mornings. The more I read, the clearer one thing got: a handful of remedies have real evidence behind them, and a lot of what's sold for joints doesn't.
+
+The Joint Reset is what I wish we'd had on her kitchen table. Which remedies deserve your time. Which ones you can stop paying for. And a plan you can start on a Monday.
+
+I'm telling you this so you know who's on the other end of these emails. It's me, and I read what you send back.
+
+Andre
+
+If you'd like to see what's in it:
+
+See which remedies earn your money: https://myhingecare.com/book.html
+
+Unsubscribe: {$unsubscribe}

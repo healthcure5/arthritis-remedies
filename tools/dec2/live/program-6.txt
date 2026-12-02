@@ -1,0 +1,17 @@
+THE HINGE CARE PROGRAM · MEMBER
+
+Hi {$name|default('there')},
+
+If you've reached the end of the Program, your certificate is on the last page. Print it and stick it next to that week-one note.
+
+Still working through it? Good. There's no deadline.
+
+Either way, one question: what can you do now that was hard when you started? A jar lid. The stairs. The walk to the mailbox. Hit reply and tell me. If you're happy for me to share it with people who are just starting, add "OK to share" and how you'd like your name shown.
+
+Andre
+
+P.S. If you'd like something new every Sunday after this, the Club is $9 a month and you can stop any time.
+
+Open my Program: https://myhingecare.com/program-38d69f61/
+
+Unsubscribe: {$unsubscribe}

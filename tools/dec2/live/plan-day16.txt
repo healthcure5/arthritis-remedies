@@ -1,0 +1,21 @@
+DAY 16 OF 30
+
+Balance
+
+Good morning {$name|default('there')}. Twenty seconds while the kettle boils.
+
+Your three things today:
+
+- Hold the counter, feet close together, for 20 seconds while the kettle boils.
+- Six slow chair stands.
+- A short walk, eyes ahead instead of on your feet.
+
+Today's tip. Hold the kitchen counter and stand with your feet close together for 20 seconds while the kettle boils. Balance gets better with practice at any age, and it means steadier steps on stairs and curbs.
+
+Today's video: Tai chi for sore joints, from Dr Paul Lam.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=tAOuEpa01j4
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,19 @@
+DAY 1 OF 5
+
+Hi {$name|default('there')},
+
+That first step out of bed can feel like walking on someone else's legs. Today's one thing comes before that step.
+
+- Sit on the edge of the bed, feet flat on the floor.
+- Open and close your hands slowly, ten times.
+- Circle each ankle ten times, one way, then the other.
+- Drink the glass of water you left out last night.
+- Then stand up.
+
+Why it helps: the cartilage at the ends of your bones has no blood supply of its own. It's fed by the fluid inside the joint, and that fluid only moves when the joint moves. After a night lying still, a minute of slow movement is its breakfast.
+
+Take that first step and notice whether it feels a little more like yours. If anything feels sharp, stop.
+
+Andre
+
+Unsubscribe: {$unsubscribe}

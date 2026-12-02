@@ -1,0 +1,21 @@
+DAY 3 OF 5
+
+Hi {$name|default('there')},
+
+Getting up from the sofa can turn into a small project. Rock forward, push on the armrests, hope the knees go along with it. Today's move makes that easier.
+
+- Sit near the front of a sturdy chair, feet flat and hip-width apart.
+- Cross your arms, or rest your hands on your thighs.
+- Lean forward a little and stand up slowly.
+- Sit back down just as slowly.
+- Do it three times.
+
+Use the arms of the chair if you need them. Hold the counter if that feels safer. Doing it counts. Doing it perfectly doesn't.
+
+Strong thighs take load off sore knees with every step. When three feels easy, work up to five, then ten. Stop if you feel unsteady, and if your balance is unsure, ask your doctor or a physical therapist what's right for you.
+
+Next time you get up from the sofa, notice who's doing the work: your arms, or your legs.
+
+Andre
+
+Unsubscribe: {$unsubscribe}

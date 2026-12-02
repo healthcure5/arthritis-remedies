@@ -1,0 +1,21 @@
+DAY 8 OF 30
+
+Strong legs, easier knees
+
+Good morning {$name|default('there')}. The muscle that does your knees a favor.
+
+Your three things today:
+
+- Warm up with ten seated marches.
+- Five chair stands, three counts up and three down. Use your hands if you need to.
+- One more short walk after lunch.
+
+Today's tip. Your thigh muscles carry weight your knees don't have to. Chair stands build them. Slow is better than fast: count three up and three down. The stronger they get, the easier the sofa, the car and the stairs become.
+
+Today's video: Yoga for arthritis: chair yoga for mobility, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=yUnZzpX2KMw
+
+Unsubscribe: {$unsubscribe}

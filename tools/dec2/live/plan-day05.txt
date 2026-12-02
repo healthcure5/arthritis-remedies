@@ -1,0 +1,21 @@
+DAY 5 OF 30
+
+The slow breath
+
+Good morning {$name|default('there')}. A tool you can use lying in bed.
+
+Your three things today:
+
+- Five slow breaths before you sit up: in for 4, out for 6.
+- Seated, lift your arms as high as is comfortable as you breathe in, lower them as you breathe out. Five times.
+- Five more slow breaths in bed tonight.
+
+Today's tip. Breathe in for 4, out for 6. Do it five times. A long breath out tells your body it's safe, and tight muscles around sore joints start to let go. Try it in bed tonight too, and notice whether you settle faster.
+
+Today's video: Yoga for arthritis: deep breathing, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=zunYIreTguU
+
+Unsubscribe: {$unsubscribe}

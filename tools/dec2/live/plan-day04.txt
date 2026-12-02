@@ -1,0 +1,21 @@
+DAY 4 OF 30
+
+Sore is not harm
+
+Good morning {$name|default('there')}. If you're a bit sore from yesterday, read this first.
+
+Your three things today:
+
+- Rate how sore you feel right now, from 0 to 10.
+- Do yesterday's moves at half the count.
+- Check again two hours later. Back to normal? You got the amount right.
+
+Today's tip. A little soreness after moving is normal. It's your muscles getting used to the work, not harm to the joint. If you're sorer than usual for more than two hours afterward, do a bit less next time. Less, not nothing.
+
+Today's video: How to stay active with osteoarthritis, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=E42zVB-OCug
+
+Unsubscribe: {$unsubscribe}

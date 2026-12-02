@@ -1,0 +1,21 @@
+DAY 27 OF 30
+
+Your doctor visit
+
+Good morning {$name|default('there')}. Take this to your next appointment.
+
+Your three things today:
+
+- Print the doctor sheet from My Plan.
+- Write your three biggest questions on it.
+- Put it in your bag for your next visit.
+
+Today's tip. Print the doctor sheet in your plan and take it to your next visit. Clear notes help your doctor help you faster.
+
+Today's video: Common myths about arthritis, from Mayo Clinic Health System.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=-fjRO08GREQ
+
+Unsubscribe: {$unsubscribe}

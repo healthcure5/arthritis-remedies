@@ -1,0 +1,21 @@
+DAY 29 OF 30
+
+Keep what works
+
+Good morning {$name|default('there')}. Hook your habits to something you already do.
+
+Your three things today:
+
+- After coffee: your bed moves.
+- After lunch: your chair stands.
+- After dinner: a short walk. Write these hooks on a note for the fridge.
+
+Today's tip. Tie each habit you want to keep to something you already do. After coffee, bed moves. After lunch, chair stands. Small hooks keep habits going.
+
+Today's video: Tai chi for sore joints, from Dr Paul Lam.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=tAOuEpa01j4
+
+Unsubscribe: {$unsubscribe}

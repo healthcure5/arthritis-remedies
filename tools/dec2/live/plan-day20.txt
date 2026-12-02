@@ -1,0 +1,21 @@
+DAY 20 OF 30
+
+A little sunshine
+
+Good morning {$name|default('there')}. Ten minutes by the window.
+
+Your three things today:
+
+- Ten minutes of morning daylight, outside or by a bright window.
+- While you're there, roll your shoulders and circle your wrists.
+- Balance at the counter for 20 seconds.
+
+Today's tip. Ten minutes of morning daylight lifts your mood and helps your body make vitamin D. Morning light also sets your body clock, which helps you sleep better at night. Sit by a bright window if it's cold out.
+
+Today's video: How to stay active with osteoarthritis, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=E42zVB-OCug
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,21 @@
+DAY 18 OF 30
+
+Sleep at the same time
+
+Good morning {$name|default('there')}. Same time tonight, same time tomorrow.
+
+Your three things today:
+
+- Get up at the time you picked, even after a rough night.
+- Five slow breaths and one gentle stretch on the edge of the bed.
+- Lights out at the same time tonight, screens off half an hour before.
+
+Today's tip. Go to bed and get up at the same time, even on weekends. A steady bedtime helps you sleep more deeply, and deeper sleep turns the pain alarm down.
+
+Today's video: Yoga for arthritis: focused relaxation, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=k8F3yHgqAZ4
+
+Unsubscribe: {$unsubscribe}

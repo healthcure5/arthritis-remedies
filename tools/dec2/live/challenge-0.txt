@@ -1,0 +1,17 @@
+THE EASIER MORNINGS CHALLENGE
+
+Hi {$name|default('there')},
+
+Mornings are where most of us feel it first. The first step out of bed. The jar lid. Hands that need a minute before they'll do what you ask.
+
+Starting tomorrow, I'll send you one small thing each morning for five days. Each takes a few minutes, and most you can do sitting on the edge of the bed while the kettle heats.
+
+I'd rather tell you now than surprise you later: on day five I'll tell you about the Hinge Care Program. It's $97, and it isn't for everyone. The first four mornings are yours either way.
+
+Tonight: put a glass of water by your bed. You'll want it in the morning.
+
+Andre
+
+P.S. If this is in Promotions, drag it to your main inbox so tomorrow's email finds you.
+
+Unsubscribe: {$unsubscribe}

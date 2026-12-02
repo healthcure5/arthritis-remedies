@@ -1,0 +1,21 @@
+DAY 21 OF 30
+
+Three weeks
+
+Good morning {$name|default('there')}. Three weeks. That's a habit now.
+
+Your three things today:
+
+- Read your week-one notes or tick sheet.
+- Take your longest walk so far, at an easy pace.
+- Write down one thing that's easier now.
+
+Today's tip. Three weeks of small steps. That's a habit now. Today, notice one thing your joints let you do that felt harder a month ago.
+
+Today's video: Yoga for arthritis: 5 classic poses, made easier, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=Zlzh4azdGWg
+
+Unsubscribe: {$unsubscribe}

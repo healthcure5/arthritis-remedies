@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+You can't be there every morning. On the hard ones, your mom or dad is on their own with the stiffness, and with questions you can't always answer.
+
+The Joint Reset gives them answers they can reach for with the lamp on: what to do on a hard morning, which remedies are worth trying, what to eat. It keeps them in charge of their own arthritis, which is the whole point of the free book.
+
+It gives you something too. Next time you call, you're both working from the same page.
+
+It's $17, theirs to keep, with a 30-day promise. Give it, or read it yourself first. No rush. Try one line from the free book on your next call before anything else.
+
+Andre
+
+See the gift options: https://myhingecare.com/gift.html
+
+Unsubscribe: {$unsubscribe}

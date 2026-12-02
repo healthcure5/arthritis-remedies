@@ -1,0 +1,15 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+Every step you take, your knees carry more than your body weight. Climbing a stair or getting out of a chair multiplies it.
+
+Researchers at Wake Forest University measured how much this changes. They followed 142 older adults with knee arthritis for 18 months and measured the force inside their knees as they walked. For every pound a person lost, the load on the knee dropped by about four pounds with each step.
+
+Four pounds sounds small until you remember you take thousands of steps a day. The study was published in Arthritis & Rheumatism in 2005.
+
+This isn't a diet letter, and there's no number to hit. Strong legs help in the same way, because muscle soaks up force before it reaches the joint. So this week adds heel raises, and the recipe fills you up on plants.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

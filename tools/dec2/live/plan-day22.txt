@@ -1,0 +1,21 @@
+DAY 22 OF 30
+
+Ask for one thing
+
+Good morning {$name|default('there')}. One thing to ask for this week.
+
+Your three things today:
+
+- Pick one job this week that wears your joints out.
+- Ask one person to help with it, in one clear sentence.
+- Spend the energy you save on a walk or your moves.
+
+Today's tip. Ask someone for one clear bit of help this week, like carrying the laundry upstairs. Most people want to help and just need to know how. Saving your energy for what matters to you is smart planning.
+
+Today's video: Yoga for arthritis: healthy sitting and standing, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=1sXewxHtAcE
+
+Unsubscribe: {$unsubscribe}

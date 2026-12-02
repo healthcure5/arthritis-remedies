@@ -1,0 +1,21 @@
+DAY 7 OF 30
+
+One week done
+
+Good morning {$name|default('there')}. One week. Look at your ticks.
+
+Your three things today:
+
+- Count your ticks from this week.
+- Repeat the move that felt easiest.
+- Reply to our check-in email and name that move.
+
+Today's tip. Look at your tick sheet. Every tick is a small win, and a week of them is proof you can do this. Today, reply to our check-in email and tell us which thing felt easiest, so we can build on it.
+
+Today's video: Yoga for arthritis: focused relaxation, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=k8F3yHgqAZ4
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,21 @@
+DAY 3 OF 30
+
+Water first
+
+Good morning {$name|default('there')}. Something simple before breakfast.
+
+Your three things today:
+
+- A glass of water before breakfast, lunch and dinner.
+- While you drink the first one, sit and point your toes up and down ten times.
+- Leave a full glass where you'll see it this afternoon.
+
+Today's tip. Drink a glass of water before each meal today. Warm water with lemon is a nice way to start the morning, and a glass in your hand is a good reminder to sit and stretch for a minute while you drink it.
+
+Today's video: Fighting arthritis with food, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=oF32NlxH-R0
+
+Unsubscribe: {$unsubscribe}

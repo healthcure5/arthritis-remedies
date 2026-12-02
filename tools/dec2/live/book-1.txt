@@ -1,0 +1,19 @@
+THE JOINT RESET · READER
+
+Hi {$name|default('there')},
+
+Thank you. Your book is ready, and the link is at the bottom.
+
+One piece of advice before you open it: don't read it front to back. Go straight to the morning routine and try it tomorrow before your feet touch the floor. A few minutes. By the end of the week you'll know whether the rest of the book is worth your evenings.
+
+Read it on your phone or computer and make the text as big as you like. There's a print-ready copy too, if you'd rather hold paper.
+
+If anything won't open, reply to this email. A real person answers, and it's me.
+
+Andre
+
+Read The Joint Reset: https://myhingecare.com/read/the-joint-reset.html
+
+Print-ready copy (PDF): https://myhingecare.com/read/the-joint-reset.pdf
+
+Unsubscribe: {$unsubscribe}

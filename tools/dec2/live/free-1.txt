@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+Your copy of 7 Bad Habits for Arthritis is at the bottom of this email. Before you scroll, one thing.
+
+Habit two fools almost everyone. You rest a sore joint for days because it feels like the sensible thing. Then a good day comes, you catch up on everything at once, and you spend the next two days paying for it.
+
+If you've ever given a good Saturday to the garden and spent Sunday on the couch, that one's yours.
+
+Read the book with a cup of tea, then hit reply and tell me which of the seven you caught yourself doing. Most people find two. I read every reply.
+
+Tomorrow I'll send you a check you can do with a clock. It takes ten seconds and tells you something about your mornings most people never notice.
+
+Andre
+
+P.S. If this landed in Promotions, drag it to your main inbox so tomorrow's note finds you.
+
+Open your free book: https://myhingecare.com/guide-files/7-bad-habits-that-keep-you-stuck.pdf
+
+Unsubscribe: {$unsubscribe}

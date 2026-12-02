@@ -1,0 +1,17 @@
+THE JOINT RESET · READER
+
+Hi {$name|default('there')},
+
+It's been a few days since you got The Joint Reset. Quick check-in.
+
+If you've done even one small thing, good. Stiff joints don't turn around in a week, and the people who feel a difference are almost always the ones who kept it small enough to do on a bad morning.
+
+Haven't opened it yet? That's normal. Start with the morning routine, a few quiet minutes on the edge of the bed, and you'll see why the rest is worth reading.
+
+Tell me which joint bothers you most and I'll point you to the right page. Just reply.
+
+Andre
+
+Open The Joint Reset: https://myhingecare.com/read/the-joint-reset.html
+
+Unsubscribe: {$unsubscribe}

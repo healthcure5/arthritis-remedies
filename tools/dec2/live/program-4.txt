@@ -1,0 +1,19 @@
+THE HINGE CARE PROGRAM · MEMBER
+
+Hi {$name|default('there')},
+
+Some people love going lesson by lesson. Others would rather wake up and be told: these three things, in this order, today.
+
+If you're the second kind, that's what the Personal Joint Plan is.
+
+You tell us which joints hurt and the one thing you want to do again. We build 30 mornings around it. Each morning your three things are in your inbox, with a short video for each, and the plan changes as your mornings do. Write to us any day of the 30 and a real person answers.
+
+It's one payment of $247, no subscription, with a full refund within 30 days if it isn't right.
+
+And if the Program suits you just as it is, ignore this and carry on. Everything in it stays yours.
+
+Andre
+
+See the Personal Joint Plan: https://myhingecare.com/personal-plan.html
+
+Unsubscribe: {$unsubscribe}

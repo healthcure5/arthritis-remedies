@@ -1,0 +1,13 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+You've seen them: snug, fingerless gloves sold to ease hand pain. They feel nice, and some people swear by them. A team at the University of Salford tested them properly.
+
+They gave 206 people with rheumatoid or similar inflammatory arthritis either snug compression gloves or loose gloves that looked the same but didn't squeeze. Nobody was told which was the 'real' one.
+
+After 12 weeks, both groups said their hands were a little better, about a point on a ten-point scale. The snug gloves did no better than the loose ones, for pain, stiffness or how well people used their hands. The study came out in BMC Musculoskeletal Disorders in 2021, and the researchers told the UK's health service to stop handing them out routinely.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

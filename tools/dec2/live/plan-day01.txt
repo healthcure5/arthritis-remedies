@@ -1,0 +1,21 @@
+DAY 1 OF 30
+
+Start small
+
+Good morning {$name|default('there')}. First morning. Keep it small on purpose.
+
+Your three things today:
+
+- Before you get up, circle each ankle five times under the covers.
+- Sit on the edge of the bed and roll your shoulders back five times.
+- Walk to the kitchen and back, then tick today on your sheet.
+
+Today's tip. Today, just do your three things and tick each one. That's all. Small and steady beats big and rare, because a habit you can keep on a bad morning is the one that changes how your mornings feel a month from now.
+
+Today's video: Yoga for arthritis: an introduction, from Johns Hopkins Arthritis Center.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=6LHsfixgaaA
+
+Unsubscribe: {$unsubscribe}

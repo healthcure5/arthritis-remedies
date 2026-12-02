@@ -1,0 +1,13 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+The joint at the base of the thumb is one of the most common places for hand arthritis. It's the one that complains when you turn a key or pinch something small.
+
+Thumb splints get handed out for it a lot, so a UK team tested whether they add anything. They enrolled 349 adults at 17 NHS hospitals. Everyone got a self-management program from a therapist: how to protect the joint, exercises, and easier ways to do daily jobs. Then one group also got a real splint, one a fake splint, and one no splint at all.
+
+All three groups got better, and the splint made no extra difference to hand pain. The study was published in Rheumatology in 2021.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

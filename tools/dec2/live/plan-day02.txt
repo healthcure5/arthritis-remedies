@@ -1,0 +1,21 @@
+DAY 2 OF 30
+
+Warm before you move
+
+Good morning {$name|default('there')}. Cold joints, first steps. Warm them first.
+
+Your three things today:
+
+- A warm shower or heat pack on your stiffest joint for 15 minutes.
+- While it's still warm, bend and straighten that joint five slow times.
+- Write down how stiff this morning felt, from 0 to 10.
+
+Today's tip. Stiff joints like warmth first. A warm shower or a heat pack for 15 minutes before you move loosens the muscles around the joint, so your first steps come easier. Warm what's stiff, cool what's swollen.
+
+Today's video: Finding relief for osteoarthritis pain, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=tva_EQrmOhw
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,21 @@
+DAY 23 OF 30
+
+Warm and cool water swap
+
+Good morning {$name|default('there')}. Warm, cool, warm, cool.
+
+Your three things today:
+
+- Hands or feet: warm water for 3 minutes, cold for 30 seconds, three times, ending on cold.
+- While they're loose, do finger touches or ankle circles.
+- Eight slow chair stands.
+
+Today's tip. Warm water for 3 minutes, cold for 30 seconds, three times, ending on cold. Switching gets the blood moving, so stiff hands and feet feel looser for a while. Move them while they're loose.
+
+Today's video: Finding relief for osteoarthritis pain, from Mayo Clinic.
+
+Open today's plan: https://myhingecare.com/my-plan/
+
+▶ Watch today's video: https://www.youtube.com/watch?v=tva_EQrmOhw
+
+Unsubscribe: {$unsubscribe}

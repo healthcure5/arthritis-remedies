@@ -1,0 +1,13 @@
+THE HINGE CARE CLUB
+
+Good morning {$name|default('there')},
+
+Tai chi looks too slow to do anything. Slow steps, weight shifting from foot to foot, arms moving like you're pushing through water. A team at Tufts Medical Center wanted to know how it stacks up against physical therapy for knee arthritis.
+
+They took 204 people with painful knee arthritis. Half did group tai chi twice a week for 12 weeks. Half had physical therapy twice a week for six weeks, then six weeks of exercises at home.
+
+Both groups improved by about the same amount in pain and getting around, and it lasted the full year. The tai chi group also felt less down and rated their quality of life higher. The trial was in the Annals of Internal Medicine in 2016.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}

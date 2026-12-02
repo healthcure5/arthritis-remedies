@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+Count the bottles in your cupboard that you bought for your joints. Now count the ones you'd swear are doing something.
+
+For most people the second number is smaller. That gap is money, every month, and the worse part is not knowing which ones to drop.
+
+The Joint Reset sorts it out. It goes through dozens of remedies, from food and herbs to supplements, warm packs and movement, and gives a plain verdict on each with the study behind it. Then it gives you something to do with what you've learned:
+
+- Know which bottles to stop buying, and which may be worth keeping.
+- Looser mornings, from a short warm-up and chair moves.
+- A plan for flare days, and a clear line on when to call your doctor.
+- A shopping list and eight recipes that go easy on sore hands.
+- Four weeks, one small layer at a time, so it sticks.
+
+Read the rest: {$url}
+
+Unsubscribe: {$unsubscribe}
