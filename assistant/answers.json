@@ -240,7 +240,7 @@
    "q": "How do I stop the emails?",
    "keys": "stop emails unsubscribe too many emails remove me mailing list opt out",
    "wants": "fewer emails, right away, with no back and forth",
-   "a": "Every email has an Unsubscribe link at the bottom. If they ask by email, the assistant removes them itself and confirms it's done (see instructions).",
+   "a": "Every Hinge Care email has an Unsubscribe link at the very bottom, and one tap takes them off the list. Show them where it is so they can do it themselves. If they ask by email, we also mark them unsubscribed so no more emails go out (see instructions).",
    "next": "Will I still get my purchases? Yes, anything they bought stays theirs."
   },
   {
@@ -249,8 +249,8 @@
    "kind": "simple",
    "q": "Please delete my details",
    "keys": "delete my details remove my data privacy information gdpr erase",
-   "wants": "their details gone and a clear yes that it's done",
-   "a": "The assistant deletes them from the email list itself and confirms (see instructions). Hinge Care never sells or shares details. https://myhingecare.com/privacy.html",
+   "wants": "no more emails, and to know their details are safe",
+   "a": "Show them the Unsubscribe link at the bottom of every Hinge Care email, and say we've also made sure no more emails go out to them. A request to erase their details completely goes to a person. Hinge Care never sells or shares details. https://myhingecare.com/privacy.html",
    "next": "Does this cancel my purchases? Deleting from emails doesn't refund or cancel anything; ask them if they want that too."
   },
   {
