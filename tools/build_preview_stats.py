@@ -29,7 +29,7 @@ SECTION = f'''<section class="hw" id="research" aria-labelledby="hw-h"><div clas
 <ol class="hw-steps" aria-label="The stretch, step by step">
 <li style="--d:2.3"><span class="hw-sbar"><i></i></span>Reach up</li>
 <li style="--d:3.1"><span class="hw-sbar"><i></i></span>Open wide</li>
-<li style="--d:1.2"><span class="hw-sbar"><i></i></span>Come back up</li>
+<li style="--d:1.2"><span class="hw-sbar"><i></i></span>Back up</li>
 </ol>
 <figcaption>A morning stretch you can do sitting on the edge of the bed. The light follows his hands. Video from Pexels.</figcaption>
 </figure>
