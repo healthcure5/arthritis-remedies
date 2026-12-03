@@ -157,8 +157,8 @@ var ang=Math.abs(a1-a2);if(ang>Math.PI)ang=2*Math.PI-ang;
 var x1=H[0]+rr*Math.cos(a1),y1=H[1]+rr*Math.sin(a1),x2=H[0]+rr*Math.cos(a2),y2=H[1]+rr*Math.sin(a2);
 wedge.setAttribute('d','M'+H[0].toFixed(1)+','+H[1].toFixed(1)+' L'+x1.toFixed(1)+','+y1.toFixed(1)+' A'+rr+','+rr+' 0 0 0 '+x2.toFixed(1)+','+y2.toFixed(1)+' Z');
 tagHv.textContent=Math.round(ang*180/Math.PI)+'\\u00b0';
-tagH.setAttribute('transform','translate('+(H[0]-290).toFixed(1)+','+(H[1]+30).toFixed(1)+')');
-tagS.setAttribute('transform','translate('+(S[0]+28).toFixed(1)+','+(S[1]-80).toFixed(1)+')');
+tagH.setAttribute('transform','translate('+Math.max(H[0]-290,crop[0]/100*VW+14).toFixed(1)+','+(H[1]+30).toFixed(1)+')');
+var mx=crop[1]/100*VW-214,sx=Math.min(S[0]+28,mx),sy=S[1]-80;if(sx<S[0]+28)sy=S[1]-92;tagS.setAttribute('transform','translate('+sx.toFixed(1)+','+sy.toFixed(1)+')');
 if(prog)prog.style.width=((t-T0)/(TEND-T0)*100).toFixed(1)+'%'}
 var crop=[18,92,8,100];
 function layout(){var small=innerWidth<=900,c=(frame.getAttribute(small?'data-crop-sm':'data-crop')).split(',').map(Number);crop=c;
