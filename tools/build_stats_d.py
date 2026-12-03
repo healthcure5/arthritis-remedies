@@ -1,0 +1,86 @@
+"""Builds preview-stats-d.html (hidden, noindex): version C's cream colours,
+the first version's video (the man with joint pinpoints), and the newest
+four stats as four cards in a row. Reuses the pieces from
+build_preview_stats_v1.py and build_stats_versions.py. Safe to re-run."""
+import re, pathlib
+
+root = pathlib.Path(__file__).resolve().parent.parent
+tools = root / "tools"
+
+
+def load(name):
+    code = (tools / name).read_text()
+    code = code.split('src = (root / "index.html")')[0].split('s = (root / "index.html")')[0]
+    ns = {"__file__": str(tools / name)}
+    exec(code, ns)
+    return ns
+
+
+v1 = load("build_preview_stats_v1.py")
+vs = load("build_stats_versions.py")
+
+figure = re.search(r'<figure class="hw-stage">.*?</figure>', v1["SECTION"], re.S).group(0)
+figure = figure.replace('data-crop="18,92,8,100"', 'data-crop="14,96,8,100"')
+figure = figure.replace("An example of one slow, gentle stretch.", "One slow, gentle stretch.")
+stats = vs["STATS"].replace("rs-count", "hw-count")
+
+SECTION = f'''<section class="hw rs rs-d" id="research" aria-labelledby="rs-h"><div class="w">
+<div class="rs-d-head">{vs["HEAD"]}</div>
+{figure}
+<div class="hw-stats rs-d-grid">{stats}</div>
+<div class="rs-d-foot">{vs["NOTE"]}</div>
+</div></section>
+'''
+
+# v1 CSS supplies the video frame and pinpoint overlay; drop its section
+# colours and layout, then add the cream palette and card row.
+v1css = v1["CSS"].replace("<style>", "").replace("</style>", "")
+keep = []
+for line in v1css.splitlines():
+    if re.match(r"\.(hw-frame|hw-vid|hw-ov|hw-bone|hw-arm|hw-wedge|hw-dots|hw-tag|hw-tl|hw-tv|hw-chip|hw-live|hw-prog|hw-pause|hw-frame|hw-stage figcaption)", line) or line.startswith("@keyframes") or ".hw-frame .hw-vid" in line:
+        keep.append(line)
+keep.append("@media (prefers-reduced-motion:reduce){.hw-dots .ring,.hw-live{animation:none}}")
+
+CSS = vs["BASE"] + "\n".join(keep) + '''
+.rs-d{--bg:#F5EFE6;--ink:#2B2620;--eye:#8A5A3C;--num:#1F4B50;--unit:#1F4B50;--muted:#7A6E62;--text:#4A4239;--acc:#2E7D80;--track:#E6DACB;--link:#1F6468;padding:110px 0}
+.rs-d::before{content:"";position:absolute;right:-200px;top:-220px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(242,196,140,.35),rgba(242,196,140,0) 65%);pointer-events:none}
+.rs-d .w{position:relative}
+.rs-d-head{max-width:820px}
+.rs-d h2{font-size:clamp(32px,4vw,52px)}
+.rs-d .hw-stage{margin:44px 0 0}
+.rs-d .hw-frame{aspect-ratio:1120/662;border-radius:28px;box-shadow:0 30px 70px rgba(90,60,30,.2)}
+.rs-d .hw-frame::after{background:linear-gradient(180deg,rgba(43,38,32,.18),rgba(43,38,32,0) 25%,rgba(43,38,32,0) 75%,rgba(43,38,32,.3))}
+.rs-d .hw-stage figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--muted)}
+.rs-d-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
+.rs-d .rs-stat{background:#FBF8F2;border:1px solid #E7DCCD;border-radius:22px;padding:26px 24px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 10px 30px rgba(90,60,30,.06);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.rs-d .rs-stat:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(90,60,30,.12)}
+.rs-d .rs-viz{width:104px;height:80px;display:flex;align-items:flex-end;margin-bottom:20px}
+.rs-d .rs-viz.rs-people,.rs-d .rs-viz.rs-dots{display:grid;align-content:end}
+.rs-d .rs-viz.rs-dots{height:auto;min-height:80px}
+.rs-d .rs-years{height:80px}
+.rs-d .rs-big{font-size:clamp(40px,3.6vw,54px)}
+.rs-d .rs-txt{font-size:16.5px}
+.rs-d-foot{max-width:760px;margin-top:44px}
+@media (max-width:1000px){.rs-d-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.rs-d .hw-frame{aspect-ratio:792/634;border-radius:20px}}
+@media (max-width:640px){
+.rs-d{padding:64px 0}
+.rs-d .hw-stage{margin-top:28px}
+.rs-d-grid{grid-template-columns:1fr;gap:14px;margin-top:28px}
+.rs-d .rs-stat{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:20px}
+.rs-d .rs-viz,.rs-d .rs-viz.rs-dots{width:auto;height:auto;min-height:0;margin:6px 0 0;align-self:start;align-content:start}
+.rs-d .rs-years{height:64px}
+}
+'''
+
+src = (root / "index.html").read_text()
+marker = '<section class="s sources">'
+assert src.count(marker) == 1
+p = src.replace(marker, SECTION + marker)
+p = p.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)
+p = p.replace("</body>", v1["JS"] + "</body>", 1)
+p = re.sub(r'<meta name="robots"[^>]*>', "", p)
+p = p.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
+p = re.sub(r'<link rel="canonical"[^>]*>', "", p)
+(root / "preview-stats-d.html").write_text(p)
+print("built d", len(p))
