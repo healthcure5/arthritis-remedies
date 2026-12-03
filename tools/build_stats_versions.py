@@ -56,7 +56,7 @@ def video(key, cls=""):
 
 # Shared chart + motion CSS, driven by per-version colour variables.
 BASE = '''
-.rs{background:var(--bg);color:var(--ink);position:relative;overflow:hidden}
+.rs{background:var(--bg);color:var(--ink);position:relative;overflow:hidden;overflow:clip}
 .rs h2{color:var(--ink)!important;margin:0;letter-spacing:-.02em;line-height:1.1}
 .rs-eye{color:var(--eye);font-weight:600;font-size:17px;margin:0 0 12px}
 .rs-big{margin:0;font:800 clamp(44px,4.4vw,58px)/1 "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--num)}
