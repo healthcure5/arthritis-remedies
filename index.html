@@ -123,6 +123,18 @@
 .rs-d .hw-live{background:#2E7D80;box-shadow:none;animation:none}
 .rs-d .hw-prog{background:#E6DACB}.rs-d .hw-prog i{background:#2E7D80}
 
+.rs-d .hw-tag{display:none}
+.rs-d .hw-frame::after{background:linear-gradient(180deg,rgba(20,18,15,.42),rgba(20,18,15,0) 30%,rgba(20,18,15,0) 62%,rgba(20,18,15,.5))}
+.rs-d .hw-chip{background:transparent!important;border:0!important;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff!important;padding:0;left:22px;top:20px;font-size:18px;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 16px rgba(0,0,0,.35)}
+.rs-d .hw-live{background:#fff!important;box-shadow:0 0 0 2px rgba(0,0,0,.15)}
+.rs-d .hw-prog{background:rgba(255,255,255,.35)!important}.rs-d .hw-prog i{background:#fff!important}
+.hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
+.hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
+.hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
+.hw-fix-sh{right:24px;top:18px;text-align:right}
+.hw-fix-hip{left:22px;bottom:18px}
+@media (max-width:640px){.rs-d .hw-chip{font-size:14px;left:14px;top:12px}.hw-fix span{font-size:13px}.hw-fix b{font-size:24px}.hw-fix-sh{right:14px;top:34px}.hw-fix-hip{left:14px;bottom:12px}}
+
 .rs-d{--bg:#F5EFE6;--ink:#2B2620;--eye:#8A5A3C;--num:#1F4B50;--unit:#1F4B50;--muted:#7A6E62;--text:#4A4239;--acc:#2E7D80;--track:#E6DACB;--link:#1F6468;padding:110px 0}
 .rs-d::before{content:"";position:absolute;right:-200px;top:-220px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(242,196,140,.35),rgba(242,196,140,0) 65%);pointer-events:none}
 .rs-d .w{position:relative}
@@ -189,7 +201,7 @@
 <g class="hw-tag hw-tag-hip"><rect rx="22" width="250" height="96"/><text class="hw-tl" x="24" y="38">Hip hinge</text><text class="hw-tv" x="24" y="80">62°</text></g>
 <g class="hw-tag hw-tag-sh"><rect rx="22" width="200" height="58"/><text class="hw-tl hw-tl2" x="24" y="39">Shoulder</text></g>
 </svg>
-<div class="hw-chip"><span class="hw-live" aria-hidden="true"></span>Seated forward reach<span class="hw-prog" aria-hidden="true"><i></i></span></div>
+<div class="hw-fix hw-fix-sh" aria-hidden="true"><span>Shoulder</span><b>0°</b></div><div class="hw-fix hw-fix-hip" aria-hidden="true"><span>Hip hinge</span><b>0°</b></div><div class="hw-chip"><span class="hw-live" aria-hidden="true"></span>Seated forward reach<span class="hw-prog" aria-hidden="true"><i></i></span></div>
 <button class="hw-pause" type="button" aria-label="Pause the video" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
 </div>
 <figcaption>One slow, gentle stretch. The dots follow the joints it works: shoulder, hip and knee. Video from Pexels.</figcaption>
@@ -288,7 +300,7 @@ var a1=Math.atan2(S[1]-H[1],S[0]-H[0]),a2=Math.atan2(K[1]-H[1],K[0]-H[0]),rr=70;
 var ang=Math.abs(a1-a2);if(ang>Math.PI)ang=2*Math.PI-ang;
 var x1=H[0]+rr*Math.cos(a1),y1=H[1]+rr*Math.sin(a1),x2=H[0]+rr*Math.cos(a2),y2=H[1]+rr*Math.sin(a2);
 wedge.setAttribute('d','M'+H[0].toFixed(1)+','+H[1].toFixed(1)+' L'+x1.toFixed(1)+','+y1.toFixed(1)+' A'+rr+','+rr+' 0 0 0 '+x2.toFixed(1)+','+y2.toFixed(1)+' Z');
-tagHv.textContent=Math.round(ang*180/Math.PI)+'\u00b0';
+if(FXH){FXH.textContent=Math.round(ang*180/Math.PI)+'\u00b0';var b1=Math.atan2(H[1]-S[1],H[0]-S[0]),b2=Math.atan2(W[1]-S[1],W[0]-S[0]),sa=Math.abs(b1-b2);if(sa>Math.PI)sa=2*Math.PI-sa;FXS.textContent=Math.round(sa*180/Math.PI)+'\u00b0'}tagHv.textContent=Math.round(ang*180/Math.PI)+'\u00b0';
 tagH.setAttribute('transform','translate('+Math.max(H[0]-40-250*TK,crop[0]/100*VW+14).toFixed(1)+','+(H[1]+30).toFixed(1)+') scale('+TK+')');
 var mx=crop[1]/100*VW-200*TK-14,sx=Math.min(S[0]+28,mx),sy=S[1]-22-58*TK;if(sx<S[0]+28)sy=S[1]-34-58*TK;tagS.setAttribute('transform','translate('+sx.toFixed(1)+','+sy.toFixed(1)+') scale('+TK+')');
 if(prog)prog.style.width=((t-T0)/(TEND-T0)*100).toFixed(1)+'%'}
@@ -296,7 +308,7 @@ var crop=[18,92,8,100],TK=1;
 function layout(){var small=innerWidth<=900,c=(frame.getAttribute(small?'data-crop-sm':'data-crop')).split(',').map(Number);crop=c;
 var w=frame.clientWidth;TK=w<520?1.55:1;var sc=w/((c[1]-c[0])/100*VW),bw=VW*sc,bh=VH*sc;
 [v,ov].forEach(function(el){el.style.width=bw+'px';el.style.height=bh+'px';el.style.left=(-c[0]/100*bw)+'px';el.style.top=(-c[2]/100*bh)+'px'})}
-layout();addEventListener('resize',layout);[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});J[1].style.display='none';J[5].style.display='none';
+layout();addEventListener('resize',layout);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});J[1].style.display='none';J[5].style.display='none';
 draw(T0);
 var userPaused=false,visible=false,loaded=false,raf=0;
 function tick(){if(v.currentTime>=TEND-0.04||v.currentTime<T0-0.2){v.currentTime=T0}draw(v.currentTime);raf=requestAnimationFrame(tick)}

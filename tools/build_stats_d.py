@@ -23,6 +23,9 @@ _js = _js.replace("layout();addEventListener('resize',layout);",
   "[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);"
   "pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});"
   "J[1].style.display='none';J[5].style.display='none';")
+_js = _js.replace("layout();addEventListener('resize',layout);", "layout();addEventListener('resize',layout);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');", 1)
+_js = _js.replace("tagHv.textContent=", "if(FXH){FXH.textContent=Math.round(ang*180/Math.PI)+'\\u00b0';var b1=Math.atan2(H[1]-S[1],H[0]-S[0]),b2=Math.atan2(W[1]-S[1],W[0]-S[0]),sa=Math.abs(b1-b2);if(sa>Math.PI)sa=2*Math.PI-sa;FXS.textContent=Math.round(sa*180/Math.PI)+'\\u00b0'}tagHv.textContent=", 1)
+assert "FXS.textContent" in _js
 assert "hw-path" in _js
 v1["JS"] = _js
 vs = load("build_stats_versions.py")
@@ -30,6 +33,8 @@ vs = load("build_stats_versions.py")
 figure = re.search(r'<figure class="hw-stage">.*?</figure>', v1["SECTION"], re.S).group(0)
 figure = figure.replace('data-crop="18,92,8,100"', 'data-crop="8,98,14,100"')
 figure = figure.replace("An example of one slow, gentle stretch.", "One slow, gentle stretch.")
+figure = figure.replace('<div class="hw-chip">', '<div class="hw-fix hw-fix-sh" aria-hidden="true"><span>Shoulder</span><b>0\u00b0</b></div><div class="hw-fix hw-fix-hip" aria-hidden="true"><span>Hip hinge</span><b>0\u00b0</b></div><div class="hw-chip">', 1)
+assert "hw-fix-hip" in figure
 stats = vs["STATS"].replace("rs-count", "hw-count")
 
 SECTION = f'''<section class="hw rs rs-d" id="research" aria-labelledby="rs-h"><div class="w">
@@ -63,6 +68,18 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .hw-chip{background:rgba(251,248,242,.92);border-color:transparent;color:#1F4B50}
 .rs-d .hw-live{background:#2E7D80;box-shadow:none;animation:none}
 .rs-d .hw-prog{background:#E6DACB}.rs-d .hw-prog i{background:#2E7D80}
+
+.rs-d .hw-tag{display:none}
+.rs-d .hw-frame::after{background:linear-gradient(180deg,rgba(20,18,15,.42),rgba(20,18,15,0) 30%,rgba(20,18,15,0) 62%,rgba(20,18,15,.5))}
+.rs-d .hw-chip{background:transparent!important;border:0!important;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff!important;padding:0;left:22px;top:20px;font-size:18px;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 16px rgba(0,0,0,.35)}
+.rs-d .hw-live{background:#fff!important;box-shadow:0 0 0 2px rgba(0,0,0,.15)}
+.rs-d .hw-prog{background:rgba(255,255,255,.35)!important}.rs-d .hw-prog i{background:#fff!important}
+.hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
+.hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
+.hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
+.hw-fix-sh{right:24px;top:18px;text-align:right}
+.hw-fix-hip{left:22px;bottom:18px}
+@media (max-width:640px){.rs-d .hw-chip{font-size:14px;left:14px;top:12px}.hw-fix span{font-size:13px}.hw-fix b{font-size:24px}.hw-fix-sh{right:14px;top:34px}.hw-fix-hip{left:14px;bottom:12px}}
 
 .rs-d{--bg:#F5EFE6;--ink:#2B2620;--eye:#8A5A3C;--num:#1F4B50;--unit:#1F4B50;--muted:#7A6E62;--text:#4A4239;--acc:#2E7D80;--track:#E6DACB;--link:#1F6468;padding:110px 0}
 .rs-d::before{content:"";position:absolute;right:-200px;top:-220px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(242,196,140,.35),rgba(242,196,140,0) 65%);pointer-events:none}
