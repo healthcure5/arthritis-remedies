@@ -164,7 +164,7 @@ VERSIONS["b"] = dict(
 .rs-b h2{font-size:clamp(34px,4.4vw,56px)}
 .rs-b .rs-band{margin-top:48px;aspect-ratio:21/9;border-radius:28px}
 .rs-b .rs-band .rs-vid{object-position:50% 45%}
-.rs-b-cap{text-align:center}
+.rs-b .rs-b-cap{text-align:center;max-width:none;margin-left:auto;margin-right:auto}
 .rs-b-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:56px}
 .rs-b .rs-viz{height:80px;display:flex;align-items:flex-end;margin-bottom:20px}
 .rs-b .rs-viz.rs-people,.rs-b .rs-viz.rs-dots{display:grid;width:110px}
@@ -181,6 +181,7 @@ VERSIONS["b"] = dict(
 .rs-b .rs-stat{display:grid;grid-template-columns:96px 1fr;gap:16px}
 .rs-b .rs-viz,.rs-b .rs-viz.rs-people,.rs-b .rs-viz.rs-dots,.rs-b .rs-viz.rs-bar,.rs-b .rs-years{width:auto;height:auto;min-height:0;margin:6px 0 0}
 .rs-b .rs-years{height:64px}
+.rs-b .rs-viz{align-self:start;align-content:start}
 .rs-b-foot{text-align:left}
 }
 ''')
