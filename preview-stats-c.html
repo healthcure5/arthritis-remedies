@@ -33,6 +33,8 @@
 .rs-pre{font-size:.36em;font-weight:600;letter-spacing:0;color:var(--muted);margin-right:4px;vertical-align:.5em}
 .rs-u{font-size:.5em;font-weight:700;color:var(--unit);margin-left:2px}
 .rs-txt{margin:10px 0 0;font-size:18px;line-height:1.55;color:var(--text)}
+.rs-viz{min-width:0;max-width:112px}
+.rs-dots i,.rs-people span{min-width:0}
 .rs-years{display:flex;align-items:flex-end;gap:7px;height:76px}
 .rs-years span{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
 .rs-years b{display:block;width:100%;height:var(--h);background:var(--acc);border-radius:5px 5px 2px 2px}
@@ -86,13 +88,13 @@
 .rs-c .rs-stat:last-child{border-bottom:1px solid #E2D6C6}
 .rs-c .rs-viz{padding-top:6px}
 .rs-c-fig{margin:0;position:sticky;top:110px}
-.rs-c .rs-tall{aspect-ratio:4/5;border-radius:220px 220px 28px 28px;box-shadow:0 30px 60px rgba(90,60,30,.18)}
-.rs-c .rs-tall .rs-vid{object-position:38% 50%}
+.rs-c .rs-tall{aspect-ratio:1/1;border-radius:999px 999px 28px 28px;box-shadow:0 30px 60px rgba(90,60,30,.18)}
+.rs-c .rs-tall .rs-vid{object-position:30% 0%}
 @media (max-width:900px){
 .rs-c{padding:64px 0}
 .rs-c-grid{grid-template-columns:1fr;gap:28px}
 .rs-c-fig{position:relative;top:0;order:-1;max-width:460px;width:100%;margin:0 auto}
-.rs-c .rs-tall{aspect-ratio:1/1;border-radius:180px 180px 24px 24px}
+.rs-c .rs-tall{border-radius:999px 999px 24px 24px}
 .rs-c .rs-stat{grid-template-columns:96px 1fr;gap:16px}
 .rs-c .rs-txt{font-size:17px}
 }
