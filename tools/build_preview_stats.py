@@ -63,6 +63,7 @@ CSS = '''<style>
 .hw-frame{position:relative;overflow:hidden;border-radius:22px;background:#08201f;aspect-ratio:1011/662;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .hw-vid,.hw-ov{position:absolute;left:0;top:0;width:100%;height:100%}
 .hw-vid{object-fit:fill}
+.hw-frame .hw-vid,.hw-frame .hw-ov{max-width:none!important;max-height:none!important;border-radius:0!important}
 .hw-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,43,48,.28),rgba(12,43,48,0) 26%,rgba(12,43,48,0) 70%,rgba(12,43,48,.45));pointer-events:none}
 .hw-ov{z-index:1;overflow:visible}
 .hw-bone{fill:none;stroke:rgba(255,255,255,.85);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
