@@ -19,8 +19,8 @@ SECTION = r'''<section class="hw" id="research" aria-labelledby="hw-h"><div clas
 <polyline class="hw-bone" points=""/>
 <polyline class="hw-bone hw-arm" points=""/>
 <g class="hw-dots"></g>
-<g class="hw-tag hw-tag-hip"><rect rx="16" width="190" height="62"/><text class="hw-tl" x="18" y="25">Hip hinge</text><text class="hw-tv" x="18" y="52">62°</text></g>
-<g class="hw-tag hw-tag-sh"><rect rx="16" width="150" height="40"/><text class="hw-tl hw-tl2" x="18" y="27">Shoulder</text></g>
+<g class="hw-tag hw-tag-hip"><rect rx="22" width="250" height="96"/><text class="hw-tl" x="24" y="38">Hip hinge</text><text class="hw-tv" x="24" y="80">62°</text></g>
+<g class="hw-tag hw-tag-sh"><rect rx="22" width="200" height="58"/><text class="hw-tl hw-tl2" x="24" y="39">Shoulder</text></g>
 </svg>
 <div class="hw-chip"><span class="hw-live" aria-hidden="true"></span>Seated forward reach<span class="hw-prog" aria-hidden="true"><i></i></span></div>
 <button class="hw-pause" type="button" aria-label="Pause the video" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
@@ -59,7 +59,7 @@ CSS = '''<style>
 .hw-head{grid-area:head;max-width:860px}
 .hw-eye{color:#9FDDE3;font-weight:600;font-size:17px;margin:0 0 12px}
 .hw h2{color:#fff!important;font-size:clamp(30px,3.8vw,48px);line-height:1.12;margin:0;letter-spacing:-.02em}
-.hw-stage{grid-area:stage;margin:0}
+.hw-stage{grid-area:stage;margin:0;position:sticky;top:96px}
 .hw-frame{position:relative;overflow:hidden;border-radius:22px;background:#08201f;aspect-ratio:1011/662;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .hw-vid,.hw-ov{position:absolute;left:0;top:0;width:100%;height:100%}
 .hw-vid{object-fit:fill}
@@ -74,9 +74,9 @@ CSS = '''<style>
 .hw-dots .ring.d2{animation-delay:1.2s}
 @keyframes hwpulse{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(3.2)}}
 .hw-tag rect{fill:rgba(8,32,35,.78);stroke:rgba(159,224,230,.5);stroke-width:1;vector-effect:non-scaling-stroke}
-.hw-tl{fill:#BFE6EA;font:600 17px "Plus Jakarta Sans",Inter,sans-serif}
-.hw-tl2{fill:#fff;font-size:18px}
-.hw-tv{fill:#fff;font:800 25px "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.hw-tl{fill:#BFE6EA;font:600 26px "Plus Jakarta Sans",Inter,sans-serif}
+.hw-tl2{fill:#fff;font-size:28px}
+.hw-tv{fill:#fff;font:800 40px "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums}
 .hw-chip{position:absolute;z-index:2;left:18px;top:18px;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 14px;border-radius:999px;background:rgba(8,32,35,.72);border:1px solid rgba(159,224,230,.35);font:600 16px "Plus Jakarta Sans",Inter,sans-serif;color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .hw-live{width:9px;height:9px;border-radius:50%;background:#7FE0E8;box-shadow:0 0 0 0 rgba(127,224,232,.7);animation:hwlive 2s infinite}
 @keyframes hwlive{70%{box-shadow:0 0 0 9px rgba(127,224,232,0)}100%{box-shadow:0 0 0 0 rgba(127,224,232,0)}}
@@ -117,6 +117,7 @@ CSS = '''<style>
 .js .hw.on .hw-cup .st{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease .5s}
 @media (max-width:900px){
 .hw{padding:64px 0}
+.hw-stage{position:relative;top:0}
 .hw-grid{grid-template-columns:1fr;grid-template-areas:"head" "stage" "stats";row-gap:28px}
 .hw-frame{aspect-ratio:792/634;border-radius:18px}
 .hw-chip{font-size:14px;left:12px;top:12px;padding:8px 12px}
@@ -156,8 +157,8 @@ var ang=Math.abs(a1-a2);if(ang>Math.PI)ang=2*Math.PI-ang;
 var x1=H[0]+rr*Math.cos(a1),y1=H[1]+rr*Math.sin(a1),x2=H[0]+rr*Math.cos(a2),y2=H[1]+rr*Math.sin(a2);
 wedge.setAttribute('d','M'+H[0].toFixed(1)+','+H[1].toFixed(1)+' L'+x1.toFixed(1)+','+y1.toFixed(1)+' A'+rr+','+rr+' 0 0 0 '+x2.toFixed(1)+','+y2.toFixed(1)+' Z');
 tagHv.textContent=Math.round(ang*180/Math.PI)+'\\u00b0';
-tagH.setAttribute('transform','translate('+(H[0]-230).toFixed(1)+','+(H[1]+34).toFixed(1)+')');
-tagS.setAttribute('transform','translate('+(S[0]+26).toFixed(1)+','+(S[1]-62).toFixed(1)+')');
+tagH.setAttribute('transform','translate('+(H[0]-290).toFixed(1)+','+(H[1]+30).toFixed(1)+')');
+tagS.setAttribute('transform','translate('+(S[0]+28).toFixed(1)+','+(S[1]-80).toFixed(1)+')');
 if(prog)prog.style.width=((t-T0)/(TEND-T0)*100).toFixed(1)+'%'}
 var crop=[18,92,8,100];
 function layout(){var small=innerWidth<=900,c=(frame.getAttribute(small?'data-crop-sm':'data-crop')).split(',').map(Number);crop=c;
