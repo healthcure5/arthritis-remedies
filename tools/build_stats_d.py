@@ -100,7 +100,7 @@ LIVE = "--live" in sys.argv
 if LIVE:
     SECTION = SECTION.replace('<div class="rs-d-head">' + vs["HEAD"] + '</div>\n', "")
     SECTION = SECTION.replace('aria-labelledby="rs-h"', 'aria-label="Arthritis research in numbers"')
-    CSS = CSS + ".rs-d .hw-stage{margin-top:0}"
+    CSS = CSS + ".rs-d .hw-stage{margin-top:0}.rs-d{padding-top:72px}@media (max-width:640px){.rs-d{padding-top:40px}}"
 src = (root / "index.html").read_text()
 src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=re.S)
 src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
