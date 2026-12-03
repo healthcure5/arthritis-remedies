@@ -102,10 +102,10 @@ if LIVE:
     SECTION = SECTION.replace('aria-labelledby="rs-h"', 'aria-label="Arthritis research in numbers"')
     CSS = CSS + ".rs-d .hw-stage{margin-top:0}"
 src = (root / "index.html").read_text()
-if True:
-    src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=re.S)
-    src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
-    src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
+src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=re.S)
+src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
+src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
+if LIVE:
     marker = '<section class="s sources">'
     assert src.count(marker) == 1
     js = v1["JS"]
