@@ -20,7 +20,7 @@ v1 = load("build_preview_stats_v1.py")
 vs = load("build_stats_versions.py")
 
 figure = re.search(r'<figure class="hw-stage">.*?</figure>', v1["SECTION"], re.S).group(0)
-figure = figure.replace('data-crop="18,92,8,100"', 'data-crop="14,96,8,100"')
+figure = figure.replace('data-crop="18,92,8,100"', 'data-crop="8,98,14,100"')
 figure = figure.replace("An example of one slow, gentle stretch.", "One slow, gentle stretch.")
 stats = vs["STATS"].replace("rs-count", "hw-count")
 
@@ -48,15 +48,15 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d-head{max-width:820px}
 .rs-d h2{font-size:clamp(32px,4vw,52px)}
 .rs-d .hw-stage{margin:44px 0 0}
-.rs-d .hw-frame{aspect-ratio:1120/662;border-radius:28px;box-shadow:0 30px 70px rgba(90,60,30,.2)}
+.rs-d .hw-frame{aspect-ratio:1229/619;border-radius:28px;box-shadow:0 30px 70px rgba(90,60,30,.2)}
 .rs-d .hw-frame::after{background:linear-gradient(180deg,rgba(43,38,32,.18),rgba(43,38,32,0) 25%,rgba(43,38,32,0) 75%,rgba(43,38,32,.3))}
 .rs-d .hw-stage figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--muted)}
 .rs-d-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
 .rs-d .rs-stat{background:#FBF8F2;border:1px solid #E7DCCD;border-radius:22px;padding:26px 24px;box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 10px 30px rgba(90,60,30,.06);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
 .rs-d .rs-stat:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(90,60,30,.12)}
-.rs-d .rs-viz{width:104px;height:80px;display:flex;align-items:flex-end;margin-bottom:20px}
+.rs-d .rs-viz{width:104px;height:104px;display:flex;align-items:flex-end;margin-bottom:20px}
 .rs-d .rs-viz.rs-people,.rs-d .rs-viz.rs-dots{display:grid;align-content:end}
-.rs-d .rs-viz.rs-dots{height:auto;min-height:80px}
+.rs-d .rs-viz.rs-dots{height:104px;min-height:0}
 .rs-d .rs-years{height:80px}
 .rs-d .rs-big{font-size:clamp(40px,3.6vw,54px)}
 .rs-d .rs-txt{font-size:16.5px}
@@ -78,7 +78,7 @@ marker = '<section class="s sources">'
 assert src.count(marker) == 1
 p = src.replace(marker, SECTION + marker)
 p = p.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)
-p = p.replace("</body>", v1["JS"] + "</body>", 1)
+p = p.replace("</body>", v1["JS"].replace("TK=w<520?1.55:1;", "TK=w<520?1.55:(w>900?.72:1);") + "</body>", 1)
 p = re.sub(r'<meta name="robots"[^>]*>', "", p)
 p = p.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
 p = re.sub(r'<link rel="canonical"[^>]*>', "", p)
