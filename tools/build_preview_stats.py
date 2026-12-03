@@ -13,7 +13,7 @@ SECTION = r'''<section class="hw" id="research" aria-labelledby="hw-h"><div clas
 </div>
 <figure class="hw-stage">
 <div class="hw-frame" data-crop="18,92,8,100" data-crop-sm="30,90,10,98">
-<video class="hw-vid" muted playsinline preload="none" aria-hidden="true" tabindex="-1" data-hd="https://videos.pexels.com/video-files/6974977/6974977-hd_1366_720_25fps.mp4" data-sd="https://videos.pexels.com/video-files/6974977/6974977-sd_960_506_25fps.mp4"></video>
+<video class="hw-vid" muted playsinline preload="none" poster="/images/stretch-reach-poster.webp" aria-hidden="true" tabindex="-1" data-hd="https://videos.pexels.com/video-files/6974977/6974977-hd_1366_720_25fps.mp4" data-sd="https://videos.pexels.com/video-files/6974977/6974977-sd_960_506_25fps.mp4"></video>
 <svg class="hw-ov" viewBox="0 0 1366 720" aria-hidden="true">
 <path class="hw-wedge" d=""/>
 <polyline class="hw-bone" points=""/>
@@ -168,7 +168,7 @@ layout();addEventListener('resize',layout);
 draw(T0);
 var userPaused=false,visible=false,loaded=false,raf=0;
 function tick(){if(v.currentTime>=TEND-0.04||v.currentTime<T0-0.2){v.currentTime=T0}draw(v.currentTime);raf=requestAnimationFrame(tick)}
-function load(){if(loaded)return;loaded=true;v.src=(innerWidth>700&&(!navigator.connection||!navigator.connection.saveData))?v.dataset.hd:v.dataset.sd;v.preload='auto';v.addEventListener('loadedmetadata',function(){v.currentTime=T0},{once:true});}
+function load(){if(loaded)return;loaded=true;v.src=(innerWidth>1200&&devicePixelRatio>1.5&&!(navigator.connection&&navigator.connection.saveData))?v.dataset.hd:v.dataset.sd;v.preload='auto';v.addEventListener('loadedmetadata',function(){v.currentTime=T0},{once:true});}
 function play(){if(R||userPaused||!visible)return;load();var p=v.play();if(p&&p.catch)p.catch(function(){});cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)}
 function stop(){v.pause();cancelAnimationFrame(raf)}
 btn.addEventListener('click',function(){userPaused=!userPaused;btn.setAttribute('aria-pressed',userPaused);btn.setAttribute('aria-label',userPaused?'Play the video':'Pause the video');if(userPaused){stop();sec.classList.add('paused')}else{sec.classList.remove('paused');play()}});
@@ -177,6 +177,7 @@ var nums=sec.querySelectorAll('.hw-count');
 function count(){sec.classList.add('on');if(R)return;nums.forEach(function(el,i){var to=parseFloat(el.dataset.to),d=+(el.dataset.dec||0),dur=1900,t0=null;el.textContent=(0).toFixed(d);function st(t){if(!t0)t0=t+i*160;var k=Math.min(Math.max((t-t0)/dur,0),1),e=1-Math.pow(1-k,4);el.textContent=(to*e).toFixed(d);if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)})}
 if(!('IntersectionObserver' in window)){visible=true;count();play();return}
 var counted=false;
+if(!R)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){load();o.disconnect()}},{rootMargin:'800px 0px'}).observe(frame);
 new IntersectionObserver(function(es){es.forEach(function(e){if(e.target===frame){visible=e.isIntersecting;visible?play():stop()}else if(e.isIntersecting&&!counted){counted=true;count()}})},{threshold:.25}).observe(frame);
 var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!counted){counted=true;count();io2.disconnect()}},{threshold:.3});io2.observe(sec.querySelector('.hw-stats'));
 })();</script>
