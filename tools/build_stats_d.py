@@ -73,7 +73,26 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 }
 '''
 
+import sys
+LIVE = "--live" in sys.argv
+if LIVE:
+    SECTION = SECTION.replace('<div class="rs-d-head">' + vs["HEAD"] + '</div>\n', "")
+    SECTION = SECTION.replace('aria-labelledby="rs-h"', 'aria-label="Arthritis research in numbers"')
+    CSS = CSS + ".rs-d .hw-stage{margin-top:0}"
 src = (root / "index.html").read_text()
+if LIVE:
+    src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=re.S)
+    src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
+    src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
+    marker = '<section class="s sources">'
+    assert src.count(marker) == 1
+    js = v1["JS"].replace("TK=w<520?1.55:1;", "TK=w<520?1.55:(w>900?.72:1);")
+    out = src.replace(marker, "<!--research-start-->" + SECTION + "<!--research-end-->\n" + marker)
+    out = out.replace("</head>", "<!--research-css--><style>" + CSS + "</style><!--/research-css-->\n</head>", 1)
+    out = out.replace("</body>", "<!--research-js-->" + js + "<!--/research-js-->\n</body>", 1)
+    (root / "index.html").write_text(out)
+    print("live section added", len(out))
+    raise SystemExit
 marker = '<section class="s sources">'
 assert src.count(marker) == 1
 p = src.replace(marker, SECTION + marker)
