@@ -17,6 +17,14 @@ def load(name):
 
 
 v1 = load("build_preview_stats_v1.py")
+_js = v1["JS"]
+_js = _js.replace("layout();addEventListener('resize',layout);",
+  "layout();addEventListener('resize',layout);"
+  "[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);"
+  "pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});"
+  "J[1].style.display='none';J[5].style.display='none';")
+assert "hw-path" in _js
+v1["JS"] = _js
 vs = load("build_stats_versions.py")
 
 figure = re.search(r'<figure class="hw-stage">.*?</figure>', v1["SECTION"], re.S).group(0)
@@ -42,6 +50,20 @@ for line in v1css.splitlines():
 keep.append("@media (prefers-reduced-motion:reduce){.hw-dots .ring,.hw-live{animation:none}}")
 
 CSS = vs["BASE"] + "\n".join(keep) + '''
+.rs-d .hw-bone{display:none}
+.rs-d .hw-path{fill:none;stroke:#F6DDB4;stroke-width:3;stroke-dasharray:1 10;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.95}
+.rs-d .hw-path.wr{stroke:#BFEDEF}
+.rs-d .hw-dots circle{fill:#F5EFE6;stroke:#2E7D80;stroke-width:4}
+.rs-d .hw-dots .ring{fill:none;stroke:#F6DDB4;stroke-width:2.5}
+.rs-d .hw-wedge{fill:rgba(246,221,180,.38);stroke:#F6DDB4;stroke-width:2.5}
+.rs-d .hw-tag rect{fill:#FBF8F2;stroke:none}
+.rs-d .hw-tl{fill:#7A6E62}
+.rs-d .hw-tl2{fill:#1F4B50}
+.rs-d .hw-tv{fill:#1F4B50}
+.rs-d .hw-chip{background:rgba(251,248,242,.92);border-color:transparent;color:#1F4B50}
+.rs-d .hw-live{background:#2E7D80;box-shadow:none;animation:none}
+.rs-d .hw-prog{background:#E6DACB}.rs-d .hw-prog i{background:#2E7D80}
+
 .rs-d{--bg:#F5EFE6;--ink:#2B2620;--eye:#8A5A3C;--num:#1F4B50;--unit:#1F4B50;--muted:#7A6E62;--text:#4A4239;--acc:#2E7D80;--track:#E6DACB;--link:#1F6468;padding:110px 0}
 .rs-d::before{content:"";position:absolute;right:-200px;top:-220px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(242,196,140,.35),rgba(242,196,140,0) 65%);pointer-events:none}
 .rs-d .w{position:relative}
@@ -80,13 +102,13 @@ if LIVE:
     SECTION = SECTION.replace('aria-labelledby="rs-h"', 'aria-label="Arthritis research in numbers"')
     CSS = CSS + ".rs-d .hw-stage{margin-top:0}"
 src = (root / "index.html").read_text()
-if LIVE:
+if True:
     src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=re.S)
     src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
     src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
     marker = '<section class="s sources">'
     assert src.count(marker) == 1
-    js = v1["JS"].replace("TK=w<520?1.55:1;", "TK=w<520?1.55:(w>900?.72:1);")
+    js = v1["JS"]
     out = src.replace(marker, "<!--research-start-->" + SECTION + "<!--research-end-->\n" + marker)
     out = out.replace("</head>", "<!--research-css--><style>" + CSS + "</style><!--/research-css-->\n</head>", 1)
     out = out.replace("</body>", "<!--research-js-->" + js + "<!--/research-js-->\n</body>", 1)
@@ -97,7 +119,7 @@ marker = '<section class="s sources">'
 assert src.count(marker) == 1
 p = src.replace(marker, SECTION + marker)
 p = p.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)
-p = p.replace("</body>", v1["JS"].replace("TK=w<520?1.55:1;", "TK=w<520?1.55:(w>900?.72:1);") + "</body>", 1)
+p = p.replace("</body>", v1["JS"] + "</body>", 1)
 p = re.sub(r'<meta name="robots"[^>]*>', "", p)
 p = p.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
 p = re.sub(r'<link rel="canonical"[^>]*>', "", p)
