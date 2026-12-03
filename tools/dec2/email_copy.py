@@ -291,7 +291,7 @@ add('club-welcome', 'Right after joining', 'New member. Social. Feeling: belongi
  label('THE HINGE CARE CLUB') + HI + p("Welcome to the Club. I'm glad you're here.")
  + p("Every Sunday morning you'll get one email with everything for the week: a short letter that explains one arthritis study or headline in plain words, a routine, a simple recipe and a small weekend challenge.")
  + p("You don't have to wait for Sunday. This month's plan and a tracker you can print are in your library now, along with every routine and recipe so far.")
- + p("Got a question about your own joints? Use Ask Andre at the bottom of the library page and you'll get your own answer by email. Morning Coffee, the members' chat, is open on Whop whenever you'd like company.")
+ + p("Got a question about your own joints? Use Ask Hinge Care at the bottom of the library page and you'll get your own answer by email. Morning Coffee, the members' chat, is open on Whop whenever you'd like company.")
  + sign('Andre') + ps("Save the library to your phone's home screen. One tap on a stiff morning beats hunting for an email.") + rule() + btn('Open your library', '#'), CLUB,
  'Shorter subject. No repeated lines. PAUSE line no longer promises something Whop may not do.')
 
