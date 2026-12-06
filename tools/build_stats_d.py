@@ -52,6 +52,7 @@ assert "9001922-sd_960_540" in figure and "9001922-hd" in figure
 figure = figure.replace("An example of one slow, gentle stretch.", "One slow, gentle stretch.")
 figure = figure.replace('<div class="hw-chip">', '<div class="hw-fix hw-fix-sh" aria-hidden="true"><span>Shoulder</span><b>0\u00b0</b></div><div class="hw-fix hw-fix-hip" aria-hidden="true"><span>Hip hinge</span><b>0\u00b0</b></div><div class="hw-chip">', 1)
 assert "hw-fix-hip" in figure
+figure = re.sub(r"<figcaption>.*?</figcaption>", "", figure, flags=re.S)  # Dec 6: caption removed on request
 stats = vs["STATS"].replace("rs-count", "hw-count")
 
 SECTION = f'''<section class="hw rs rs-d" id="research" aria-labelledby="rs-h"><div class="w">
