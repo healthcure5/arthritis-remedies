@@ -68,7 +68,7 @@ assert not missing, missing
 old = PdfReader(str(OUT)); new = PdfReader("/tmp/jr3.pdf")
 w = PdfWriter(); w.add_page(old.pages[0])
 for q in new.pages[1:]: w.add_page(q)
-w.add_metadata({"/Title": "The Joint Reset", "/Author": "Hinge Care"})
+w.add_metadata({"/Title": "The Joint Reset", "/Author": "Hingewell"})
 w.write("/tmp/jr-final.pdf")
 print(len(new.pages), "pages;", pages2)
 if "--write" in sys.argv:

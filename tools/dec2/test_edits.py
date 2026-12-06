@@ -64,11 +64,11 @@ def read7_class(h, p):
 @edit('does-this-sound-like-arthritis.html')
 def title1(h, p):
     # sales-page research R8: titles under 60 characters.
-    return sub(h, '<title>Does This Sound Like Arthritis? Everyday Stories | Hinge Care', '<title>Does This Sound Like Arthritis? Real Stories | Hinge Care', p)
+    return sub(h, '<title>Does This Sound Like Arthritis? Everyday Stories | Hingewell', '<title>Does This Sound Like Arthritis? Real Stories | Hingewell', p)
 
 @edit('will-exercise-make-arthritis-worse.html')
 def title2(h, p):
-    return sub(h, '<title>Will Exercise Make Arthritis Worse? What to Know | Hinge Care', '<title>Will Exercise Make Arthritis Worse? | Hinge Care', p)
+    return sub(h, '<title>Will Exercise Make Arthritis Worse? What to Know | Hingewell', '<title>Will Exercise Make Arthritis Worse? | Hingewell', p)
 
 @edit('*')
 def no_fraunces(h, p):
@@ -78,9 +78,9 @@ def no_fraunces(h, p):
     h = h.replace('family=Fraunces:opsz,wght@9..144,500;9..144,600&', '')
     if p.startswith('shop/') and 'checkout' in p:
         h = h.replace('#2f5d50', '#1E6670').replace('color:#1F2A24', 'color:#1E2A2C')
-        h = h.replace('<div class="top"><a href="/">Hinge Care</a></div>',
+        h = h.replace('<div class="top"><a href="/">Hingewell</a></div>',
                       '<div class="top"><a href="/t/index.html" style="display:inline-flex;align-items:center;gap:10px;color:#0B3B44">'
-                      '<img src="/t/brand/hinge-care-logo-teal.svg" alt="" width="40" height="31">Hinge Care</a></div>')
+                      '<img src="/t/brand/hinge-care-logo-teal.svg" alt="" width="40" height="31">Hingewell</a></div>')
     return h
 
 # ---------- pass 2 ----------
@@ -118,13 +118,13 @@ def partners(h, p):
     # business-shared-rules and Mardochee's page rule: don't repeat the same line twice on a page.
     h = sub(h, '<p class="hc-small">For general wellness, not medical advice. Check with your doctor before starting new exercises.</p>', '', p)
     # Missing share tags (sales-page research R6).
-    h = h.replace('</title>', '</title>\n<meta property="og:title" content="Partner with Hinge Care">\n'
-                  '<meta property="og:description" content="Earn 30% when the people you help join the Hinge Care Club or get The Joint Reset.">', 1)
+    h = h.replace('</title>', '</title>\n<meta property="og:title" content="Partner with Hingewell">\n'
+                  '<meta property="og:description" content="Earn 30% when the people you help join the Hingewell Club or get The Joint Reset.">', 1)
     return h
 
 @edit('shop/sample-week.html')
 def sample_og(h, p):
-    return h.replace('</title>', '</title>\n<meta property="og:title" content="Free arthritis sample week | Hinge Care">\n'
+    return h.replace('</title>', '</title>\n<meta property="og:title" content="Free arthritis sample week | Hingewell">\n'
                      '<meta property="og:description" content="A free sample week of simple morning moves for stiff joints, before you buy anything.">', 1)
 
 # ---------- after Dec 2 email review ----------

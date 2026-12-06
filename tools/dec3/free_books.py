@@ -76,13 +76,13 @@ html, body { margin: 0; height: 100%; -webkit-print-color-adjust: exact; print-c
 
 def cover(title_lines, subtitle):
     t = '<br>'.join(html.escape(x) for x in title_lines)
-    return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><style>{COVER_CSS}</style></head><body><div class="cv"><div class="brand">{SVG}<span>HINGE CARE</span></div><div class="t"><h1>{t}</h1><div class="s">{html.escape(subtitle)}</div><div class="rule"></div></div><div class="foot">Hinge Care</div></div></body></html>'
+    return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><style>{COVER_CSS}</style></head><body><div class="cv"><div class="brand">{SVG}<span>HINGEWELL</span></div><div class="t"><h1>{t}</h1><div class="s">{html.escape(subtitle)}</div><div class="rule"></div></div><div class="foot">Hingewell</div></div></body></html>'
 
 def footer(short):
     return ('<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:8pt;color:#777;padding:0 0.85in;display:flex;justify-content:space-between;">'
-            f'<span>Hinge Care · {html.escape(short)} · myhingecare.com</span><span class="pageNumber"></span></div>')
+            f'<span>Hingewell · {html.escape(short)} · myhingecare.com</span><span class="pageNumber"></span></div>')
 
-DISCLAIMER = 'General wellness information, to use alongside your doctor’s care. © 2026 Hinge Care · myhingecare.com'
+DISCLAIMER = 'General wellness information, to use alongside your doctor’s care. © 2026 Hingewell · myhingecare.com'
 
 GETS = """<div class="gets"><p class="eye">Inside The Joint Reset</p><h2>What you get</h2><dl class="gl">
 <dt>Relief for today</dt><dd>What to do on a bad arthritis morning, right at the front, so you’re not left waiting.</dd>
@@ -246,7 +246,7 @@ def build(only=None, outdir=None):
             w = PdfWriter()
             for src in (cv, bd):
                 for p in PdfReader(io.BytesIO(src)).pages: w.add_page(p)
-            w.add_metadata({'/Title': title, '/Author': 'Hinge Care', '/Subject': 'A free book from Hinge Care'})
+            w.add_metadata({'/Title': title, '/Author': 'Hingewell', '/Subject': 'A free book from Hingewell'})
             out = os.path.join(outdir, fname + '.pdf')
             with open(out, 'wb') as f: w.write(f)
             print(out, len(w.pages), 'pages')

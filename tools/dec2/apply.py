@@ -16,8 +16,8 @@ def disclaim(h,f):
     for old in ["No. It's general wellness information, to use alongside your own doctor's care. We never claim to treat or cure anything.",
                 "No. It\\u2019s general wellness information, to use alongside your own doctor\\u2019s care. We never claim to treat or cure anything."]:
         h=sub(h,old,SOFT,f,must=False)
-    h=sub(h,"Hinge Care makes no cure claims, and the book works alongside your doctor's care.","General wellness information, to use alongside your doctor's care.",f,must=False)
-    h=sub(h,"Hinge Care makes no cure claims, and everything here works alongside your doctor's care.","General wellness information, to use alongside your doctor's care.",f,must=False)
+    h=sub(h,"Hingewell makes no cure claims, and the book works alongside your doctor's care.","General wellness information, to use alongside your doctor's care.",f,must=False)
+    h=sub(h,"Hingewell makes no cure claims, and everything here works alongside your doctor's care.","General wellness information, to use alongside your doctor's care.",f,must=False)
     return h
 def giftbtn(h,f):
     return re.sub(r'(<a [^>]*href="[^"]*item=gift(?:6|12)?"[^>]*>)(.*?)(</a>)',lambda m:m.group(1)+'Tell me when gifts open'+m.group(3),h)
@@ -25,7 +25,7 @@ def giftbtn(h,f):
 def index(h,f):
     h=sub(h,"<p>Join for yourself, or give it to Mom or Dad. The first 50 members","<p>One part of your body each month, with a small step every Sunday. And a real person to ask when you're stuck. Join for yourself, or give it to Mom or Dad. The first 50 members",f)
     h=sub(h,"We read the studies so you don't have to, and we say where each answer comes from. These are some of the places we look.","We say where each answer comes from. These are some of the places we look.",f)
-    h=sub(h,"Hinge Care lists every price on this page, and nothing is added at checkout.","Every price is shown up front, with no hidden fees.",f)
+    h=sub(h,"Hingewell lists every price on this page, and nothing is added at checkout.","Every price is shown up front, with no hidden fees.",f)
     h=sub(h,"<b>The engine that keeps you going</b>","<b>Stronger, at your own pace</b>",f)
     h=sub(h,"Gifts: 3, 6 or 12 months, paid once. No renewals.","Gifts open soon: 3, 6 or 12 months, paid once. No renewals.",f)
     n=len(h); h=re.sub(r'<div class="stats reveal">.*?</div>\n</div>\n(?=</div></section>)','',h,flags=re.S)
@@ -48,7 +48,7 @@ def circle(h,f):
         h=sub(h,a,b,f)
     return h
 def gift(h,f):
-    h=sub(h,"The Joint Reset is $17, paid once. The Hinge Care Program is $97, paid once. Both are yours to keep, and either can be given the same way.","Give them a book that says which home remedies are worth trying, with a daily routine to start on. The Joint Reset is $17, paid once, and theirs to keep. The Hinge Care Program is $97 and can be given the same way.",f)
+    h=sub(h,"The Joint Reset is $17, paid once. The Hingewell Program is $97, paid once. Both are yours to keep, and either can be given the same way.","Give them a book that says which home remedies are worth trying, with a daily routine to start on. The Joint Reset is $17, paid once, and theirs to keep. The Hingewell Program is $97 and can be given the same way.",f)
     h=sub(h,'<p>To make it feel like a gift, <a href="shop/gift-card.pdf">print the free gift card</a>, write a few words on it, and tuck it in with the book.</p>','',f)
     return h
 def refund(h,f):
@@ -58,33 +58,33 @@ def refund(h,f):
 def about(h,f):
     c=open('contact.html').read(); a=c.find('<main'); b=c.find('</main>')+7
     head=c[:a]; tail=c[b:]
-    head=sub(head,"<title>Contact | Hinge Care</title>","<title>About Hinge Care: Plain Help for Arthritis</title>",f)
+    head=sub(head,"<title>Contact | Hingewell</title>","<title>About Hingewell: Plain Help for Arthritis</title>",f)
     head=sub(head,'https://myhingecare.com/contact.html','https://myhingecare.com/about-hinge-care.html',f)
-    d="About Hinge Care, a small US wellness company: short routines and straight answers for arthritis, free books, a book, a Program and a Club."
-    head=sub(head,"Write to Hinge Care. A real person replies to every note.",d,f)
-    head=sub(head,'<meta property="og:title" content="Contact">','<meta property="og:title" content="About Hinge Care">',f)
+    d="About Hingewell, a small US wellness company: short routines and straight answers for arthritis, free books, a book, a Program and a Club."
+    head=sub(head,"Write to Hingewell. A real person replies to every note.",d,f)
+    head=sub(head,'<meta property="og:title" content="Contact">','<meta property="og:title" content="About Hingewell">',f)
     ld=re.search(r'<script type="application/ld\+json">.*?</script>',h,re.S)
     if ld: head=head.replace('</head>',ld.group(0)+'\n</head>',1)
     main='''<main id="main">
 <section class="hero"><div class="w">
-<div><p class="eye">About Hinge Care</p><h1>About Hinge Care</h1>
-<p class="lede">Most people with arthritis start the day stiff and sore. Hinge Care gives you short routines and straight answers, so your mornings feel like yours again.</p></div>
+<div><p class="eye">About Hingewell</p><h1>About Hingewell</h1>
+<p class="lede">Most people with arthritis start the day stiff and sore. Hingewell gives you short routines and straight answers, so your mornings feel like yours again.</p></div>
 </div></section>
 <section class="s"><div class="w">
 <h2>Who we are</h2>
-<p>Hinge Care is a small, independent wellness company in the US. We write for people living with arthritis, and for the grown children who worry about them. We're not doctors, and we don't sell pills, creams or braces.</p>
+<p>Hingewell is a small, independent wellness company in the US. We write for people living with arthritis, and for the grown children who worry about them. We're not doctors, and we don't sell pills, creams or braces.</p>
 <h2>Where our answers come from</h2>
 <p>We read what the NIH, the CDC, the Mayo Clinic and the Arthritis Foundation say, and put it in words you can use at the kitchen table. Every journal page links its sources. If a fact on a page looks wrong, tell us and we'll check the source.</p>
 <h2>Start here, free</h2>
 <ul class="ticks">
 <li><a href="guide.html"><b>7 Bad Habits for Arthritis That Keep You Stuck</b></a>: a free book on seven everyday habits and the fix for each.</li>
 <li><a href="challenge.html"><b>Easier Mornings</b></a>: a free five-day email challenge to start building easier mornings.</li>
-<li><a href="articles.html"><b>The Hinge Care Journal</b></a> and the <a href="arthritis-questions.html">full list of questions answered</a>.</li>
+<li><a href="articles.html"><b>The Hingewell Journal</b></a> and the <a href="arthritis-questions.html">full list of questions answered</a>.</li>
 </ul>
 <h2>If you want more</h2>
 <ul class="ticks">
 <li><a href="book.html"><b>The Joint Reset</b></a>: know which home remedies are worth your money, in large print. <s class="was" aria-label="regular price $30">$30</s> $17.</li>
-<li><a href="course-info.html"><b>The Hinge Care Program</b></a>: move through your day without bracing for it, with lessons for your kind of arthritis and the Hinge App. <s class="was" aria-label="regular price $155">$155</s> $97, paid once.</li>
+<li><a href="course-info.html"><b>The Hingewell Program</b></a>: move through your day without bracing for it, with lessons for your kind of arthritis and the Hingewell App. <s class="was" aria-label="regular price $155">$155</s> $97, paid once.</li>
 <li><a href="club.html"><b>The Club</b></a>: a little more ease each month, one part of your body at a time, with a Sunday email, a members' library and your own questions answered. $9 a month for founding members.</li>
 <li><a href="circle.html"><b>The Circle</b></a>: a small live group of twenty. The founding round starts as soon as all 20 seats are filled.</li>
 </ul>

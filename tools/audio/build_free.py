@@ -33,7 +33,7 @@ for k,(title,parts) in TITLES.items():
     ded=[]
     for x in res:
         if not ded or ded[-1]!=x: ded.append(x)
-    intro=f"{title}. A free book from Hinge Care, read aloud. This is general information, not personal medical advice. Check with your doctor before you try anything new."
+    intro=f"{title}. A free book from Hingewell, read aloud. This is general information, not personal medical advice. Check with your doctor before you try anything new."
     outro="That's the end of this book. Thank you for listening. Your printed copy, with every source listed, is in your email."
     out[k]=[intro]+ded+[outro]
     print(k,sum(len(x)+1 for x in out[k]))

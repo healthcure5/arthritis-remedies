@@ -389,7 +389,7 @@ details.q p,.faqbook details.q p{padding:0 54px 24px 2px!important;margin:0;font
 .hero .btns .b3:hover{background:#14474E!important}
 .hero .btns .b3:focus-visible{outline:3px solid #1E6670;outline-offset:3px}
 /* ===== Nov 27: modern pass ===== */
-/* 1. Clean sans-serif headings (Plus Jakarta Sans, Google Fonts, weights 600-800 confirmed). The Hinge Care wordmark and the signature keep their own fonts. */
+/* 1. Clean sans-serif headings (Plus Jakarta Sans, Google Fonts, weights 600-800 confirmed). The Hingewell wordmark and the signature keep their own fonts. */
 h1,h2,h3,h4,.num,.price,.vids figcaption b,details.q summary,.faqbook details.q summary,.mnav .mlinks a,.stat b,.stats .n,.quote h3,.wide h3,.finale h2,.timeline b{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif!important}
 h1{font-weight:800!important;letter-spacing:-.025em;line-height:1.08}
 h2{font-weight:800!important;letter-spacing:-.02em;line-height:1.15}

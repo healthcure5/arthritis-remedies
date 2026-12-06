@@ -1,4 +1,4 @@
-/* Hinge Care: smooth, calm reveals on every page. JS-gated so no-JS still sees everything. */
+/* Hingewell: smooth, calm reveals on every page. JS-gated so no-JS still sees everything. */
 (function(){
   var de=document.documentElement;
   de.classList.add('js');

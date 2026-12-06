@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Hinge Care journal pages from _build/content/*.txt.
+"""Build Hingewell journal pages from _build/content/*.txt.
 Run from anywhere: python3 _build/build_journal.py
 Format notes are in _build/README.md"""
 import os, re, json, html, glob, datetime
@@ -85,7 +85,7 @@ def render_body(lines):
 NAV = open(f'{B}/parts/nav.html', encoding='utf-8').read().strip() if os.path.exists(f'{B}/parts/nav.html') else None
 def build(path, registry):
     d = parse(path); slug = os.path.splitext(os.path.basename(path))[0]
-    title = d['title'] + ' | Hinge Care'
+    title = d['title'] + ' | Hingewell'
     assert len(title) <= 62, (slug, len(title))
     _, alt, cap = PHOTOS[slug]; img = px(slug)
     body, toc = render_body(d['body'])
@@ -103,10 +103,10 @@ def build(path, registry):
     url = f'{SITE}/{slug}.html'
     plain = lambda t: re.sub(r'<[^>]+>', '', re.sub(r'\[\^\d+\]', '', re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', t))).replace('**', '')
     art = {"@context": "https://schema.org", "@type": "Article", "headline": d['h1'], "description": d['desc'], "image": img, "datePublished": upd, "dateModified": upd,
-           "author": {"@type": "Organization", "name": "Hinge Care", "url": SITE + "/"}, "publisher": {"@type": "Organization", "name": "Hinge Care", "logo": {"@type": "ImageObject", "url": SITE + "/brand/icon-512.png"}}, "mainEntityOfPage": url}
+           "author": {"@type": "Organization", "name": "Hingewell", "url": SITE + "/"}, "publisher": {"@type": "Organization", "name": "Hingewell", "logo": {"@type": "ImageObject", "url": SITE + "/brand/icon-512.png"}}, "mainEntityOfPage": url}
     faqld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in d['faq']]}
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Hinge Care Journal", "item": SITE + "/articles.html"},
+        {"@type": "ListItem", "position": 1, "name": "Hingewell Journal", "item": SITE + "/articles.html"},
         {"@type": "ListItem", "position": 2, "name": d['cat'], "item": url}]}
     ld = ''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>\n' for x in (art, faqld, bc))
     hdr = header
@@ -121,12 +121,12 @@ def build(path, registry):
 <link rel="icon" href="/favicon.ico?v=5" sizes="any"><link rel="icon" href="/brand/hinge-care-icon-green.svg?v=5" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Hinge Care"><meta property="og:title" content="{e(d['title'])}"><meta property="og:description" content="{e(d['desc'])}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Hingewell"><meta property="og:title" content="{e(d['title'])}"><meta property="og:description" content="{e(d['desc'])}"><meta property="og:image" content="{img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="journal.css?v=22">
-{ld}</head><body><a class="skip" href="#main">Skip to content</a><div id="prog"></div>{hdr}<main id="main"><header class="head"><div><div class="kick"><a href="articles.html">Journal</a> / {e(d['cat'])}</div><h1 class="t">{e(d['h1'], quote=False)}</h1><p class="dek">{inline(d['dek'])}</p><div class="by">{avatar}<div><b>The Hinge Care team</b><br>Updated {nice}. <a class="chk" href="#refs">Every fact linked to its source</a></div></div><details class="mtoc"><summary>In this article</summary>{tocs}</details></div><figure class="hero"><img src="{img}" srcset="{px(slug, 800)} 800w, {img} 1200w, {px(slug, 1800)} 1800w" sizes="(max-width:1240px) 100vw, 1160px" alt="{e(alt)}" width="1200" height="600" fetchpriority="high"><figcaption>{e(cap)} <small>Photo: Pexels</small></figcaption></figure></header><div class="wrap"><article class="body"><section class="take"><h2>The short answer</h2><ul>{take}</ul></section><p class="lead">{inline(d['lead'])}</p>
+{ld}</head><body><a class="skip" href="#main">Skip to content</a><div id="prog"></div>{hdr}<main id="main"><header class="head"><div><div class="kick"><a href="articles.html">Journal</a> / {e(d['cat'])}</div><h1 class="t">{e(d['h1'], quote=False)}</h1><p class="dek">{inline(d['dek'])}</p><div class="by">{avatar}<div><b>The Hingewell team</b><br>Updated {nice}. <a class="chk" href="#refs">Every fact linked to its source</a></div></div><details class="mtoc"><summary>In this article</summary>{tocs}</details></div><figure class="hero"><img src="{img}" srcset="{px(slug, 800)} 800w, {img} 1200w, {px(slug, 1800)} 1800w" sizes="(max-width:1240px) 100vw, 1160px" alt="{e(alt)}" width="1200" height="600" fetchpriority="high"><figcaption>{e(cap)} <small>Photo: Pexels</small></figcaption></figure></header><div class="wrap"><article class="body"><section class="take"><h2>The short answer</h2><ul>{take}</ul></section><p class="lead">{inline(d['lead'])}</p>
 {body}
 <aside class="signup"><img src="images/cover-habits-rust.jpg?v=9" alt="Cover of the free book 7 Bad Habits for Arthritis That Keep You Stuck" loading="lazy"><div><div class="lab">Free book</div><h3>One small swap for each habit that keeps you stiff</h3><p>Most of us have at least one of these seven habits without knowing it. The free book shows each one next to an easy swap, and most of the swaps cost nothing. Large print, sent by email.</p><a href="guide.html">Get the free book</a></div></aside>
-<h2 id="faq">Questions people ask</h2><div class="faq">{faq_html}</div><section class="refs" id="refs"><h2>Sources</h2><ol>{refs}</ol></section><section class="author"><h2>About this article</h2><p>Written by the Hinge Care team from the public health sources listed above. We update a page when the guidance changes. If something looks wrong, <a href="contact.html">tell us</a> and we'll check the source.</p></section></article><aside class="side"><nav class="toc" aria-label="In this article"><p>In this article</p>{tocs}</nav>{sidecta}</aside></div><section class="rel"><h2>Keep reading</h2><div class="cards">{cards}</div></section></main>{footer}<script src="/menu.js?v=4" defer></script></body></html>
+<h2 id="faq">Questions people ask</h2><div class="faq">{faq_html}</div><section class="refs" id="refs"><h2>Sources</h2><ol>{refs}</ol></section><section class="author"><h2>About this article</h2><p>Written by the Hingewell team from the public health sources listed above. We update a page when the guidance changes. If something looks wrong, <a href="contact.html">tell us</a> and we'll check the source.</p></section></article><aside class="side"><nav class="toc" aria-label="In this article"><p>In this article</p>{tocs}</nav>{sidecta}</aside></div><section class="rel"><h2>Keep reading</h2><div class="cards">{cards}</div></section></main>{footer}<script src="/menu.js?v=4" defer></script></body></html>
 '''
     open(f'{ROOT}/{slug}.html', 'w', encoding='utf-8').write(page)
     return slug

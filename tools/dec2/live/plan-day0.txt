@@ -2,7 +2,7 @@ YOUR PERSONAL JOINT PLAN
 
 Hi {$name|default('there')},
 
-Your plan is written, and your My Plan page is open. Sign in with your Hinge Care account and you'll see day 1: your three things, a video for each, and a box to tick.
+Your plan is written, and your My Plan page is open. Sign in with your Hingewell account and you'll see day 1: your three things, a video for each, and a box to tick.
 
 Starting tomorrow, I'll send a short note each morning with that day's three things, one tip and one video. Your full plan, ready to print, comes by email too.
 

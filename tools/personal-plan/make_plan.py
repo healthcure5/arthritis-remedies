@@ -67,16 +67,16 @@ def build(P):
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
-<section class="page cover"><p class="eye">Hinge Care · Your Personal Joint Plan</p><h1>{e(name)}'s 30-day plan</h1>
+<section class="page cover"><p class="eye">Hingewell · Your Personal Joint Plan</p><h1>{e(name)}'s 30-day plan</h1>
 <p class="meta">Written for: <b>{e(P['made_for'])}</b><br>Your goal: <b>{e(P['goal'])}</b><br>Plan date: <b>{e(P['date'])}</b>{('<br>Version: <b>'+e(P['version'])+'</b>') if P.get('version') else ''}</p>{sample}</section>
 
 <section class="page">{changes_box}<h2>A note before you start</h2>{''.join('<p>%s</p>' % e(x) for x in P['note'])}
-<p class="sig">Hinge Care</p>
+<p class="sig">Hingewell</p>
 <div class="box gold"><h3 style="margin-top:0">How to use this plan</h3>{ul(P['how_to_use'])}</div><div class="box"><h3 style="margin-top:0">Your plan online</h3><p style="margin:0">Open myhingecare.com/my-plan each morning for today\'s three things and a video for each.</p></div></section>
 
 <section class="page"><h2>Your three daily anchors</h2><p>If you only do three things a day, do these. Everything else in this plan is extra.</p>
 <div class="anchors">{anchors}</div>
-<h2 style="margin-top:22px">Lessons to open first</h2><p>In the Hinge Care Program, start with these.</p><ul>{lessons}</ul></section>
+<h2 style="margin-top:22px">Lessons to open first</h2><p>In the Hingewell Program, start with these.</p><ul>{lessons}</ul></section>
 <section class="page"><h2>Your day, start to finish</h2>{routine}</section>
 
 <section class="page"><h2>Your 30 days, week by week</h2>{days_html}

@@ -7,7 +7,7 @@ P = 'font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 20px'
 BTN = 'display:inline-block;background:#1E6670;color:#fff;font:bold 18px Arial,Helvetica,sans-serif;text-decoration:none;padding:15px 28px;border-radius:999px'
 BTN_P = 'display:inline-block;background:#5B2A4E;color:#fff;font:bold 18px Arial,Helvetica,sans-serif;text-decoration:none;padding:15px 28px;border-radius:999px'
 FOOT = ('This is general information, not personal medical advice. Check with your doctor before you try anything new.'
-        '<br><br>{why}<br>Hinge Care · [NEED ADDRESS: virtual mailbox]<br><a href="#" style="color:#555">Unsubscribe</a>')
+        '<br><br>{why}<br>Hingewell · [NEED ADDRESS: virtual mailbox]<br><a href="#" style="color:#555">Unsubscribe</a>')
 
 def p(t): return f'<p style="{P}">{t}</p>'
 def ul(items): return '<ul style="font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 20px;padding-left:24px">' + ''.join(f'<li style="margin:0 0 10px">{i}</li>' for i in items) + '</ul>'
@@ -45,7 +45,7 @@ def page(k, e):
 <body style="margin:0;background:#F2F2F2;font-family:Arial,Helvetica,sans-serif">
 <div style="max-width:640px;margin:0 auto;padding:16px 12px 40px">
 <p style="font:14px/1.4 Arial;color:#4A3800;background:#FFF3D6;padding:10px 12px;border-radius:8px;margin:0 0 12px">Test preview. Not sent. <a href="index.html" style="color:#4A3800">All test emails</a><br><b>Sends:</b> {e["when"]}<br><b>Written for:</b> {e["who"]}<br><b>What changed:</b> {e["changed"]}</p>
-<div style="background:#fff;border-radius:10px;padding:14px 16px;margin:0 0 10px;font:15px/1.45 Arial;color:#333"><b>From:</b> Hinge Care<br><b>Subject:</b> {html.escape(e["subject"])}<br><b>Preview line:</b> {html.escape(e["pre"])}</div>
+<div style="background:#fff;border-radius:10px;padding:14px 16px;margin:0 0 10px;font:15px/1.45 Arial;color:#333"><b>From:</b> Hingewell<br><b>Subject:</b> {html.escape(e["subject"])}<br><b>Preview line:</b> {html.escape(e["pre"])}</div>
 <div style="background:#fff;border-radius:10px;overflow:hidden"><img src="{SITE}/images/email/{hero_for(k)[0]}" alt="{hero_for(k)[1]}" style="display:block;width:100%;height:auto"><div style="padding:24px 22px 34px">{e["body"]}
 <p style="font:13px/20px Arial,Helvetica,sans-serif;color:#555;margin:0;text-align:center">{FOOT.format(why=e["why"])}</p></div></div></div></body></html>'''
 
@@ -57,7 +57,7 @@ def main():
         g = k.split('-')[0]
         if g != last: rows += f'<h2 style="font:700 20px Arial;color:#0B3B44;margin:26px 0 8px">{NAMES[g]}</h2>'; last = g
         rows += f'<p style="margin:6px 0"><a href="{k}.html" style="color:#1E6670;font:17px Arial">{html.escape(e["subject"])}</a> <span style="color:#666;font-size:15px">· {html.escape(e["when"])}</span></p>'
-    idx = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Test emails | Hinge Care</title></head>
+    idx = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Test emails | Hingewell</title></head>
 <body style="margin:0;background:#FAFAF7;font:17px/1.5 Arial,Helvetica,sans-serif;color:#1E2A2C"><div style="max-width:720px;margin:0 auto;padding:28px 18px 50px">
 <h1 style="font:800 30px Arial;color:#0B3B44;margin:0 0 8px">Test emails</h1>
 <p>Every email, rewritten with the skills: who each one is for, when it sends, and what changed. Books and links sit at the bottom. Nothing has been sent, and MailerLite hasn't changed.</p><p style="color:#555;font-size:15px">Not here: the Christmas email (already sent today). The buyer-sorting automation sends no emails.</p>{rows}

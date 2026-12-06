@@ -1,4 +1,4 @@
-THE HINGE CARE CLUB
+THE HINGEWELL CLUB
 
 Good morning {$name|default('there')},
 

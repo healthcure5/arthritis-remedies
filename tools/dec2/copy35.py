@@ -20,10 +20,10 @@ def move(f,start,end_marker,before_marker):
 
 # ---------- home
 ed('index.html',[
- ("Hinge Care gives you short routines you can do sitting down, plus straight answers about what eases stiff, sore joints and what doesn't, so you can loosen up before the day asks anything of you.",
-  "Hinge Care gives you short routines and straight answers about what eases stiff, sore joints. So you can loosen up before the day asks anything of you."),
+ ("Hingewell gives you short routines you can do sitting down, plus straight answers about what eases stiff, sore joints and what doesn't, so you can loosen up before the day asks anything of you.",
+  "Hingewell gives you short routines and straight answers about what eases stiff, sore joints. So you can loosen up before the day asks anything of you."),
  ("So that's where we start: slow, easy moves","We start with that first hour: slow, easy moves"),
- ("The Hinge Care Program is built to help you open up and loosen up, so the stiff start to the day gets shorter and your morning is yours again.",
+ ("The Hingewell Program is built to help you open up and loosen up, so the stiff start to the day gets shorter and your morning is yours again.",
   "The stiff start to the day gets shorter, and the morning is yours again."),
  ("The Program is meant to bring your hands back into your day, so holding a mug, turning a key and opening a jar get easier again.",
   "Holding a mug, turning a key, opening a jar. Built to bring your hands back into your day."),
@@ -36,7 +36,7 @@ ed('index.html',[
 ])
 # About box: out of the story, down beside the sources
 h=open('index.html').read()
-m=re.search(r'<div class="quote"><p class="eye">About Hinge Care</p>.*?</div>\n',h,re.S)
+m=re.search(r'<div class="quote"><p class="eye">About Hingewell</p>.*?</div>\n',h,re.S)
 if m and '<section class="s sources"><div class="w">' in h:
     blk=m.group(0); h=h.replace(blk,'',1)
     h=h.replace('<section class="s sources"><div class="w">','<section class="s"><div class="w">\n'+blk+'</div></section>\n<section class="s sources"><div class="w">',1)
@@ -75,7 +75,7 @@ h=open('course-info.html').read()
 m=re.search(r"(<h2>What's included</h2><ul class=\"ticks\">)(.*?)(</ul>)",h,re.S)
 items=re.findall(r'<li>.*?</li>',m.group(2),re.S)
 def pick(k): return next(i for i in items if k in i)
-order=[pick('The Hinge App'),pick('fit your kind of arthritis'),pick('Short lessons'),pick('Straight answers'),pick('Free videos'),pick('pain tracker'),pick('flare-up plan'),pick('Questions to take'),pick('certificate')]
+order=[pick('The Hingewell App'),pick('fit your kind of arthritis'),pick('Short lessons'),pick('Straight answers'),pick('Free videos'),pick('pain tracker'),pick('flare-up plan'),pick('Questions to take'),pick('certificate')]
 assert len(order)==len(items)==9
 h=h.replace(m.group(0),m.group(1)+''.join(order)+m.group(3)); open('course-info.html','w').write(h); done+=1
 
@@ -83,7 +83,7 @@ h=h.replace(m.group(0),m.group(1)+''.join(order)+m.group(3)); open('course-info.
 ed('club.html',[
  ("<small>a month for the first 50 members (about 30 cents a day), then $19</small>","<small>a month for as long as you stay, if you're among the first 50. Later members pay $19.</small>"),
  ("small steps. One email every Sunday, a members' library","small steps. You get one email every Sunday, a members' library"),
- ("is built to open you up and loosen you down, with the Hinge App.","is built to loosen stiff joints a little more each morning, with the Hinge App."),
+ ("is built to open you up and loosen you down, with the Hingewell App.","is built to loosen stiff joints a little more each morning, with the Hingewell App."),
 ])
 move('club.html','<section class="s"><div class="w"><h2>Want a daily routine too?</h2>','<section class="s alt" id="gift">','</main>')
 
@@ -103,7 +103,7 @@ ed('thanks-order.html',[("You just took a real step toward easier days","You jus
 ed('404.html',[("or a letter may have slipped.","or the address may have a typo.")])
 ed('shop/sample-week.html',[("<h1>Arthritis Morning Stiffness</h1>","<h1>A sample week: easier arthritis mornings</h1>")])
 ed('program-offer.html',[("turn it into habits that open you up and loosen you down.","turn it into habits that loosen stiff joints a little more each morning.")])
-ed('shop/index.html',[("Built to open you up and loosen you down, with the Hinge App.","Built to loosen stiff joints a little more each morning, with the Hinge App.")])
+ed('shop/index.html',[("Built to open you up and loosen you down, with the Hingewell App.","Built to loosen stiff joints a little more each morning, with the Hingewell App.")])
 # ---------- one spelling of "Cancel any time"
 for f in glob.glob('*.html')+glob.glob('shop/*.html'):
     h=open(f).read()

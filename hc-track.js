@@ -1,4 +1,4 @@
-/* Hinge Care click and button tracking. Sends events to Google Analytics (the tag already on every page).
+/* Hingewell click and button tracking. Sends events to Google Analytics (the tag already on every page).
    It records which button or link was clicked and on which page. It never reads form fields, so no names
    or email addresses are sent. */
 (function () {

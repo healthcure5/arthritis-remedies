@@ -12,11 +12,11 @@ INLINE = {'morning-joint-stiffness': (4581377, 'A woman holding a hot drink in b
  'castor-oil-pack-for-joints': (6633422, 'A woman wrapped in a knitted blanket on the sofa in the evening'),
  'help-parent-with-arthritis': (7262450, 'Hands lifting a wooden lid off a glass jar on the counter')}
 def common(s):
-    s = LOGO.sub('Hinge Care <small>Journal</small>', s)
+    s = LOGO.sub('Hingewell <small>Journal</small>', s)
     s = FONTS.sub(NEWF, s)
     s = re.sub(r'journal\.css\?v=\d+', 'journal.css?v=22', s)
     s = s.replace('Free to read · Every claim sourced', 'Free to read. Every claim sourced.')
-    s = s.replace('Illustrations made for Hinge Care with AI. ', 'Article photos from Pexels. ')
+    s = s.replace('Illustrations made for Hingewell with AI. ', 'Article photos from Pexels. ')
     s = re.sub(r'<div class="av"><svg class="sun"[^>]*>(?:(?!</div>).)*?</svg></div>', '<div class="av" aria-hidden="true"></div>', s, flags=re.S)
     # cards and featured links: photo of the linked article
     s = re.sub(r'(<a class="(?:card|feat)" href="([a-z-]+)\.html"><img src=")[^"]+(")',

@@ -1,4 +1,4 @@
-/* Hinge Care: the menu drops down smoothly from the top, and closes the same way. */
+/* Hingewell: the menu drops down smoothly from the top, and closes the same way. */
 (function(){
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function setup(d){

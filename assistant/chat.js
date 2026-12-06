@@ -1,4 +1,4 @@
-/* Hinge Care help box: instant answers from /assistant/answers.json, hand-off to a person by email. No AI cost. */
+/* Hingewell help box: instant answers from /assistant/answers.json, hand-off to a person by email. No AI cost. */
 (function () {
   if (window.__hcChat) return; window.__hcChat = 1;
   var TO = 'https://hinge-forms.cgmandre.workers.dev';
@@ -30,11 +30,11 @@
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   var btn = document.createElement('button');
-  btn.id = 'hcc-btn'; btn.type = 'button'; btn.setAttribute('aria-label', 'Open the Hinge Care help box');
+  btn.id = 'hcc-btn'; btn.type = 'button'; btn.setAttribute('aria-label', 'Open the Hingewell help box');
   btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Questions?';
   var box = document.createElement('div');
-  box.id = 'hcc'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Hinge Care help');
-  box.innerHTML = '<header><div><b>Hinge Care help</b><small>Instant answers, or a person within one day</small></div><button class="x" type="button" aria-label="Close">&times;</button></header>' +
+  box.id = 'hcc'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Hingewell help');
+  box.innerHTML = '<header><div><b>Hingewell help</b><small>Instant answers, or a person within one day</small></div><button class="x" type="button" aria-label="Close">&times;</button></header>' +
     '<div class="log" aria-live="polite"></div>' +
     '<form class="row"><input type="text" placeholder="Type your question" aria-label="Your question" maxlength="400"><button class="send" type="submit">Ask</button></form>' +
     '<div class="fine">General wellness, not medical advice.</div>';
@@ -102,7 +102,7 @@
     f.querySelector('textarea').value = q || last || '';
     f.action = 'https://hinge-forms.cgmandre.workers.dev'; f.method = 'POST'; f.target = 'hcc-ifr';
     var hid = { _subject: '[Website chat] ' + (q || last || 'Question').slice(0, 60), source: 'Website chat', page: location.href, _template: 'box', _captcha: 'false', _next: location.origin + '/assistant/sent.html',
-      _autoresponse: 'Thank you for writing to Hinge Care. Your message reached us, and a real person will reply within one day. Hinge Care support' };
+      _autoresponse: 'Thank you for writing to Hingewell. Your message reached us, and a real person will reply within one day. Hingewell support' };
     Object.keys(hid).forEach(function (k) { var i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.value = hid[k]; f.appendChild(i); });
     var ifr = document.getElementById('hcc-ifr');
     if (!ifr) { ifr = document.createElement('iframe'); ifr.id = 'hcc-ifr'; ifr.name = 'hcc-ifr'; ifr.title = 'Message sender'; ifr.style.display = 'none'; document.body.appendChild(ifr); }

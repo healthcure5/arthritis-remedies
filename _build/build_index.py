@@ -19,7 +19,7 @@ def shell(slug, title, desc, h1, dek, body, extra_ld=''):
 <link rel="icon" href="/favicon.ico?v=5" sizes="any"><link rel="icon" href="/brand/hinge-care-icon-green.svg?v=5" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Hinge Care"><meta property="og:title" content="{e(h1)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Hingewell"><meta property="og:title" content="{e(h1)}"><meta property="og:description" content="{e(desc)}">
 <link rel="stylesheet" href="journal.css?v=12">{extra_ld}</head><body><a class="skip" href="#main">Skip to content</a><div id="prog"></div>{hdr}<main id="main"><header class="ihead"><div class="kick"><a href="articles.html">Journal</a></div><h1>{e(h1)}</h1><p class="dek" style="margin:0;max-width:720px">{dek}</p></header>{body}</main>{bj.footer}<script src="/menu.js?v=4" defer></script></body></html>
 '''
 # --- questions index
@@ -31,17 +31,17 @@ for c in order + [c for c in groups if c not in order]:
     if c not in groups: continue
     items = ''.join(f'<li><a href="{s}.html"><b>{e(m["h1"])}</b></a><br>{e(m["blurb"])}</li>' for s, m in sorted(groups[c]))
     sec += f'<section class="body" style="max-width:760px;margin:0 auto 28px;padding:0 16px"><h2>{e(c)}</h2><ul>{items}</ul></section>'
-ld = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Arthritis questions answered | Hinge Care","url":SITE+"/arthritis-questions.html","isPartOf":{"@type":"WebSite","name":"Hinge Care","url":SITE+"/"}}) + '</script>'
-open(f'{ROOT}/arthritis-questions.html','w',encoding='utf-8').write(shell('arthritis-questions','Arthritis Questions Answered in Plain Words | Hinge Care','Every Hinge Care page in one place: types of arthritis, symptoms, mornings, movement, remedies, caregiving and a plain glossary. Each answer links its sources.','Arthritis questions, answered in plain words','Pick the question closest to yours. Every page links its sources,.',sec,ld))
+ld = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Arthritis questions answered | Hingewell","url":SITE+"/arthritis-questions.html","isPartOf":{"@type":"WebSite","name":"Hingewell","url":SITE+"/"}}) + '</script>'
+open(f'{ROOT}/arthritis-questions.html','w',encoding='utf-8').write(shell('arthritis-questions','Arthritis Questions Answered in Plain Words | Hingewell','Every Hingewell page in one place: types of arthritis, symptoms, mornings, movement, remedies, caregiving and a plain glossary. Each answer links its sources.','Arthritis questions, answered in plain words','Pick the question closest to yours. Every page links its sources,.',sec,ld))
 # --- about
 about = '''<section class="body" style="max-width:760px;margin:0 auto 40px;padding:0 16px">
-<h2>What Hinge Care is</h2>
-<p>Hinge Care is a small team that writes plain-spoken help for people living with arthritis and for the grown children who worry about them. We read what the NIH, the CDC, the Mayo Clinic and the Arthritis Foundation say, and put it in words you can use at the kitchen table. Every journal page links its sources.</p>
+<h2>What Hingewell is</h2>
+<p>Hingewell is a small team that writes plain-spoken help for people living with arthritis and for the grown children who worry about them. We read what the NIH, the CDC, the Mayo Clinic and the Arthritis Foundation say, and put it in words you can use at the kitchen table. Every journal page links its sources.</p>
 <h2>Start here, free</h2>
 <ul>
 <li><a href="guide.html"><b>7 Bad Habits for Arthritis That Keep You Stuck</b></a>: a free guide to seven everyday habits and the fix for each.</li>
 <li><a href="challenge.html"><b>Easier Mornings</b></a>: a free five-day email challenge, one small thing to try each morning.</li>
-<li><a href="articles.html"><b>The Hinge Care Journal</b></a> and the <a href="arthritis-questions.html">full list of questions answered</a>.</li>
+<li><a href="articles.html"><b>The Hingewell Journal</b></a> and the <a href="arthritis-questions.html">full list of questions answered</a>.</li>
 </ul>
 <h2>If you want more</h2>
 <ul>
@@ -52,8 +52,8 @@ about = '''<section class="body" style="max-width:760px;margin:0 auto 40px;paddi
 <h2>Talk to us</h2>
 <p>Questions or corrections are welcome at <a href="contact.html">our contact page</a>. If a fact on a page looks wrong, tell us and we will check the source.</p>
 </section>'''
-ld2 = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"Organization","name":"Hinge Care","url":SITE+"/","email":"arthritis@myhingecare.com","logo":SITE+"/brand/icon-512.png"}) + '</script>'
-open(f'{ROOT}/about-hinge-care.html','w',encoding='utf-8').write(shell('about-hinge-care','About Hinge Care: Plain Help for Arthritis','About Hinge Care, a plain-spoken arthritis help site: free guides, a free 5-day challenge, a large-print book, a membership and a small live group.','About Hinge Care','Plain-spoken, sourced help for people with arthritis and the families who care about them.',about,ld2))
+ld2 = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"Organization","name":"Hingewell","url":SITE+"/","email":"arthritis@myhingecare.com","logo":SITE+"/brand/icon-512.png"}) + '</script>'
+open(f'{ROOT}/about-hinge-care.html','w',encoding='utf-8').write(shell('about-hinge-care','About Hingewell: Plain Help for Arthritis','About Hingewell, a plain-spoken arthritis help site: free guides, a free 5-day challenge, a large-print book, a membership and a small live group.','About Hingewell','Plain-spoken, sourced help for people with arthritis and the families who care about them.',about,ld2))
 # --- articles.html list
 t = open(f'{ROOT}/articles.html',encoding='utf-8').read()
 cards = ''.join(f'<a class="card" href="{s}.html"><img src="journal-img/{m["img"]}" alt="" loading="lazy"><span>{e(m["cat"])}</span><h3>{e(m["h1"])}</h3><p>{e(m["blurb"])}</p></a>' for s, m in sorted(pages.items(), key=lambda x:(order.index(x[1]['cat']) if x[1]['cat'] in order else 99, x[0])) if s != 'morning-joint-stiffness')

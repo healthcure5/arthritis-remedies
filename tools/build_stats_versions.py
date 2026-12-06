@@ -39,7 +39,7 @@ STATS = f'''<div class="rs-stat">
 <p class="rs-txt">less pain and better movement. That's what the CDC says adults with arthritis can get from staying physically active.</p></div>
 </div>'''
 
-NOTE = '''<p class="rs-note">Hinge Care turns that research into gentle moves you can do sitting down, each morning, at your own pace. <a href="/course-info.html">See how the Program works</a></p>
+NOTE = '''<p class="rs-note">Hingewell turns that research into gentle moves you can do sitting down, each morning, at your own pace. <a href="/course-info.html">See how the Program works</a></p>
 <p class="rs-src">Sources: GBD 2021 Osteoarthritis Collaborators, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10477960/" rel="noopener" target="_blank">The Lancet Rheumatology, 2023</a>. CDC <a href="https://www.cdc.gov/nchs/fastats/arthritis.htm" rel="noopener" target="_blank">FastStats, 2024</a>. GLA:D registry study, <a href="https://www.mdpi.com/2077-0383/14/10/3406" rel="noopener" target="_blank">Journal of Clinical Medicine, 2025</a>. CDC <a href="https://www.cdc.gov/arthritis/communications/features/arthritis-exercise.html" rel="noopener" target="_blank">Exercise to ease arthritis pain</a>.</p>'''
 
 HEAD = '''<p class="rs-eye">What the research says</p>

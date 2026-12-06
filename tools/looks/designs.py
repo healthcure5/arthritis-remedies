@@ -81,7 +81,7 @@ section.s{padding:84px 0}
 <div class="hgrid"><div><p class="lede">{LEDE}</p>{trust_ul()}</div>{form()}</div></div></section>
 <div class="w"><div class="pics">{pics}</div></div>
 <section class="stats"><div class="w">{stats}</div></section>
-<section class="s"><div class="w two"><div><h2>{HOUR_H}</h2><p>{HOUR_P1}</p><p>{HOUR_P2}</p></div><div class="quote"><p class="eye">About Hinge Care</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div></div></section>
+<section class="s"><div class="w two"><div><h2>{HOUR_H}</h2><p>{HOUR_P1}</p><p>{HOUR_P2}</p></div><div class="quote"><p class="eye">About Hingewell</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div></div></section>
 {value_block()}<section class="s" id="shop" style="background:#fff"><div class="w"><h2>{SHOP_H}</h2><p class="sub">{SHOP_SUB}</p><div class="rows">{rows}</div>
 <div class="club"><div><p class="eye">{CLUB["eye"]}</p><h3>{CLUB["h"]}</h3><p>{CLUB["p"]}</p></div><div class="opts">{club_btns()}<p class="fine">{CLUB["pay"]} {CLUB["gift"]}</p></div></div></div></section>
 <section class="s"><div class="w"><h2>{STEPS_H}</h2><p class="sub">{STEPS_SUB}</p><ol class="steps">{steps}</ol></div></section>
@@ -159,7 +159,7 @@ section.s{padding:100px 0}
 <div class="btns"><a class="btn" href="#free">Get the free book</a><a class="ghost" href="#shop">See prices</a></div>{trust_ul()}</div></div>
 <div class="pic"><img src="/images/px-couple-6962202.jpg" alt="A smiling couple outdoors in the morning" fetchpriority="high"></div></section>
 <div class="letter"><h2>{HOUR_H}</h2><p>{HOUR_P1}</p><p>{HOUR_P2}</p></div>
-<div class="about"><p class="eye">About Hinge Care</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div>
+<div class="about"><p class="eye">About Hingewell</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div>
 <div class="w"><div class="pics">{pics}</div></div>
 <section class="stats"><div class="w">{stats}</div></section>
 {value_block()}<section class="s" id="shop"><div class="w"><h2>{SHOP_H}</h2><p class="sub">{SHOP_SUB}</p><div class="menu">{items}</div>
@@ -237,7 +237,7 @@ section.s{padding:96px 0}.s h2{font-weight:800;font-size:clamp(34px,4.6vw,56px);
 <div class="polas">{polas}</div></div></section>
 <div class="w"><div class="stickers">{stk}</div></div>
 <section class="navyband"><div class="w"><h2>{HOUR_H}</h2><p>{HOUR_P1}</p><p>{HOUR_P2}</p></div></section>
-<div class="about"><p class="eye">About Hinge Care</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div>
+<div class="about"><p class="eye">About Hingewell</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div>
 {value_block()}<section class="s" id="shop"><div class="w"><h2>{SHOP_H}</h2><p class="sub">{SHOP_SUB}</p><div class="cards">{cards}</div>
 <div class="club"><div><p class="eye">{CLUB["eye"]}</p><h3>{CLUB["h"]}</h3><p>{CLUB["p"]}</p></div><div class="opts">{club_btns()}<p class="fine">{CLUB["pay"]} {CLUB["gift"]}</p></div></div></div></section>
 <section class="s" style="background:#F6FAFD"><div class="w"><h2>{STEPS_H}</h2><p class="sub">{STEPS_SUB}</p><ol class="path">{path}</ol></div></section>
@@ -319,7 +319,7 @@ table.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:30px;f
 <main id="main"><div class="w hero"><div><h1>{H1}</h1><p class="lede">{LEDE}</p><div class="btns"><a class="btn" href="#free">Get the free book</a><a class="ghost" href="#shop">See prices</a></div>{trust_ul()}</div>
 <div class="circle"><img src="/images/px-woman-823560.jpg" alt="A smiling woman with long gray hair" fetchpriority="high"></div></div></div>
 <div class="w layout"><nav class="index" aria-label="On this page"><p>On this page</p><a href="#hour">The first hour</a><a href="#help">What changes</a><a href="#shop">Prices side by side</a><a href="#how">How it works</a><a href="#src">Our sources</a></nav><div>
-<section class="s" id="hour"><h2>{HOUR_H}</h2><p>{HOUR_P1}</p><p>{HOUR_P2}</p><div class="about"><p class="eye">About Hinge Care</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div></section>
+<section class="s" id="hour"><h2>{HOUR_H}</h2><p>{HOUR_P1}</p><p>{HOUR_P2}</p><div class="about"><p class="eye">About Hingewell</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div></section>
 <section class="s" id="help">{alts}<div class="stats">{stats}</div></section>
 {value_block()}<section class="s" id="shop"><h2>{SHOP_H}</h2><p class="sub">{SHOP_SUB}</p><table class="cmp"><thead>{head}</thead><tbody>{rows}</tbody></table><p class="sub" style="margin-top:14px;font-size:16px">{CLUB["pay"]} {CLUB["gift"]}</p></section>
 <section class="s" id="how"><h2>{STEPS_H}</h2><p class="sub">{STEPS_SUB}</p><ol class="steps">{steps}</ol><div class="signband" id="free"><h3>{STEPS[0][0]}</h3>{form()}</div></section>
@@ -394,7 +394,7 @@ section.s{padding:90px 0;border-bottom:6px solid var(--ink)}
 <div class="hgrid"><div class="l"><p class="lede">{LEDE}</p>{trust_ul()}</div><div class="r">{form()}</div></div></div></section>
 <figure class="bleed" style="margin:0"><img src="{s0}" alt="{a0}" loading="lazy"><figcaption><b>{t0}</b><span>{c0}</span></figcaption></figure>
 <div class="w"><div class="stats">{stats}</div></div>
-<section class="s"><div class="w split"><h2>{HOUR_H}</h2><div><p>{HOUR_P1}</p><p>{HOUR_P2}</p><div class="about"><p class="eye">About Hinge Care</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div></div></div><div class="w"><div class="duo">{duo}</div></div></section>
+<section class="s"><div class="w split"><h2>{HOUR_H}</h2><div><p>{HOUR_P1}</p><p>{HOUR_P2}</p><div class="about"><p class="eye">About Hingewell</p><h3>{ABOUT_H}</h3><p>{ABOUT_P}</p><p>{ABOUT_P2}</p></div></div></div><div class="w"><div class="duo">{duo}</div></div></section>
 {value_block()}<section class="s" id="shop"><div class="w"><div class="split"><h2>{SHOP_H}</h2><div><p class="sub" style="font-size:20px">{SHOP_SUB}</p></div></div><div class="cols">{cols}</div>
 <div class="club"><div><p class="eye">{CLUB["eye"]}</p><h3>{CLUB["h"]}</h3><p>{CLUB["p"]}</p></div><div class="opts">{club_btns()}<p class="fine">{CLUB["pay"]} {CLUB["gift"]}</p></div></div></div></section>
 <section class="s"><div class="w"><div class="split"><h2>{STEPS_H}</h2><div><p class="sub" style="font-size:20px">{STEPS_SUB}</p></div></div><ol class="steps">{steps}</ol></div></section>

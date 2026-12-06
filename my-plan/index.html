@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="color-scheme" content="light only">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>My Plan | Hinge Care</title>
+<title>My Plan | Hingewell</title>
 <link rel="icon" href="/favicon.ico?v=5" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -69,7 +69,7 @@ form.sign input{width:100%;min-height:54px;border-radius:12px;border:1.5px solid
 </head>
 <body>
 <div id="demobar" class="demo" hidden>Sample plan for a made-up reader. Your own My Plan page is written from your answers.</div>
-<header><div class="hb"><a class="brand" href="/program-38d69f61/"><i>🌿</i>Hinge Care</a><span class="sp"></span><a class="hbtn" href="/program-38d69f61/">Course</a></div></header>
+<header><div class="hb"><a class="brand" href="/program-38d69f61/"><i>🌿</i>Hingewell</a><span class="sp"></span><a class="hbtn" href="/program-38d69f61/">Course</a></div></header>
 <main id="app"><p>Loading your plan…</p></main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
@@ -121,10 +121,10 @@ function render(){
 function report(){
   const ks=Object.keys(G.pain).map(Number).sort((a,b)=>a-b);if(ks.length<2)return `<div class="report"><h2>Your 30-day report</h2><p style="margin:0">Tap your pain number each day, and your report fills in here at the end of your 30 days.</p></div>`;
   const first=G.pain[ks[0]],last=G.pain[ks[ks.length-1]];const days=Object.keys(G.ticks).filter(k=>dayState(+k)).length;const ticks=Object.values(G.ticks).reduce((n,t)=>n+Object.values(t).filter(Boolean).length,0);
-  return `<div class="report"><p class="eye" style="color:#bff0d2">Your 30-day report</p><h2>Look how far you've come, ${esc(P.name)}</h2><p>Your pain on day ${ks[0]}: <span class="big">${first}</span> &nbsp; Most recent: <span class="big">${last}</span></p><p>You showed up on <b>${days}</b> days and ticked off <b>${ticks}</b> small things.</p><div class="cert"><p style="margin:0">This certifies that</p><div class="nm">${esc(P.name)}</div><h2>completed a 30-day Personal Joint Plan</h2><p style="margin:0;color:#555">${new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})} · Hinge Care</p></div></div>`;
+  return `<div class="report"><p class="eye" style="color:#bff0d2">Your 30-day report</p><h2>Look how far you've come, ${esc(P.name)}</h2><p>Your pain on day ${ks[0]}: <span class="big">${first}</span> &nbsp; Most recent: <span class="big">${last}</span></p><p>You showed up on <b>${days}</b> days and ticked off <b>${ticks}</b> small things.</p><div class="cert"><p style="margin:0">This certifies that</p><div class="nm">${esc(P.name)}</div><h2>completed a 30-day Personal Joint Plan</h2><p style="margin:0;color:#555">${new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})} · Hingewell</p></div></div>`;
 }
 function signIn(msg){
-  app.innerHTML=`<form class="sign" id="sf"><h1>Open My Plan</h1><p style="color:var(--soft)">${msg||'Sign in with the same username or email and password you use for the Hinge Care Program. New here? Make your account on the Program page with the email you used to buy, then come back.'}</p><label for="u">Username or email</label><input id="u" autocomplete="username" required><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" required><p style="margin-top:18px"><button class="btn" type="submit">Open my plan</button></p><p class="err" id="er" role="alert"></p><p><a href="/program-38d69f61/">Make an account or reset your password</a></p></form>`;
+  app.innerHTML=`<form class="sign" id="sf"><h1>Open My Plan</h1><p style="color:var(--soft)">${msg||'Sign in with the same username or email and password you use for the Hingewell Program. New here? Make your account on the Program page with the email you used to buy, then come back.'}</p><label for="u">Username or email</label><input id="u" autocomplete="username" required><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" required><p style="margin-top:18px"><button class="btn" type="submit">Open my plan</button></p><p class="err" id="er" role="alert"></p><p><a href="/program-38d69f61/">Make an account or reset your password</a></p></form>`;
   document.getElementById('sf').onsubmit=async e=>{e.preventDefault();const u=document.getElementById('u').value.trim(),p=document.getElementById('p').value,er=document.getElementById('er');er.textContent='Opening…';
     try{let email=u.includes('@')?u:null;if(!email){const r=await sb.rpc('login_email',{u,p});email=r.data||null;}if(!email){er.textContent="That username and password don't match.";return;}const {data,error}=await sb.auth.signInWithPassword({email,password:p});if(error){er.textContent="That username and password don't match.";return;}USER=data.user;fetchPlan();}catch(x){er.textContent='Something went wrong. Please try again in a minute.';}};
 }

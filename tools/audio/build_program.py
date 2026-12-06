@@ -1,4 +1,4 @@
-"""Build a spoken transcript of the Hinge Care Program from program-38d69f61/index.html.
+"""Build a spoken transcript of the Hingewell Program from program-38d69f61/index.html.
 
 Order: welcome, then each section once (all lessons used by any arthritis type,
 each lesson read once), then the closing. Video links are left out.
@@ -55,7 +55,7 @@ for secs in CN['tracks'].values():
 
 used, parts, chapters = set(), [], []
 w = CN['welcome']
-parts.append('The Hinge Care Program. Read by Andre.\n\n' + w['title'] + '.\n\n'
+parts.append('The Hingewell Program. Read by Andre.\n\n' + w['title'] + '.\n\n'
              + spoken(w.get('open', '')) + '\n\n' + spoken(w.get('body', '')))
 chapters.append({'title': w['title'], 'text': parts[-1]})
 

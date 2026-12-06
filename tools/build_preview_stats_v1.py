@@ -43,7 +43,7 @@ SECTION = r'''<section class="hw" id="research" aria-labelledby="hw-h"><div clas
 <div><p class="hw-big"><span class="hw-pre">nearly </span><span class="hw-count" data-to="26">26</span><span class="hw-u"> million</span></p>
 <p class="hw-txt">US adults have trouble with everyday things because of arthritis, like holding a cup or lifting a grocery bag.</p></div>
 </div>
-<p class="hw-note">Hinge Care turns that research into gentle moves you can do sitting down, each morning, at your own pace. <a href="/course-info.html">See how the Program works</a></p>
+<p class="hw-note">Hingewell turns that research into gentle moves you can do sitting down, each morning, at your own pace. <a href="/course-info.html">See how the Program works</a></p>
 <p class="hw-src">Sources: CDC <a href="https://www.cdc.gov/nchs/fastats/arthritis.htm" rel="noopener" target="_blank">FastStats, 2024</a>, CDC <a href="https://www.cdc.gov/arthritis/communications/features/arthritis-exercise.html" rel="noopener" target="_blank">Exercise to ease arthritis pain</a>, CDC <a href="https://www.cdc.gov/arthritis/communications/features/arthritis-awareness.html" rel="noopener" target="_blank">Arthritis awareness</a>.</p>
 </div>
 </div></section>

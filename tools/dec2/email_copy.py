@@ -16,13 +16,13 @@ def add(key, when, who, subject, pre, body, why, changed):
     E[key] = dict(when=when, who=who, subject=subject, pre=pre, body=body, why=why, changed=changed)
 
 JR = f'{SITE}/images/cover-joint-reset-green.png'
-FREE = "You're receiving this because you asked for the free book at Hinge Care."
-BOOK = "You're receiving this because you bought The Joint Reset from Hinge Care."
-PROG = "You're receiving this because you joined the Hinge Care Program."
-CH = "You're receiving this because you joined the free Easier Mornings challenge at Hinge Care."
-GUIDE = "You're receiving this because you asked for a free book at Hinge Care."
-CLUB = "You're receiving this because you're a member of the Hinge Care Club. Need a break? Reply and tell me, and I'll help you pause or cancel."
-PJP = "You're receiving this because you started your Personal Joint Plan at Hinge Care."
+FREE = "You're receiving this because you asked for the free book at Hingewell."
+BOOK = "You're receiving this because you bought The Joint Reset from Hingewell."
+PROG = "You're receiving this because you joined the Hingewell Program."
+CH = "You're receiving this because you joined the free Easier Mornings challenge at Hingewell."
+GUIDE = "You're receiving this because you asked for a free book at Hingewell."
+CLUB = "You're receiving this because you're a member of the Hingewell Club. Need a break? Reply and tell me, and I'll help you pause or cancel."
+PJP = "You're receiving this because you started your Personal Joint Plan at Hingewell."
 
 # ---------------- Free book series ----------------
 add('free-1', 'Right after sign-up', 'New reader, a little skeptical, curious. Feeling: curiosity.',
@@ -96,7 +96,7 @@ add('free-7', 'Day 12', 'Reader who knows what helps but struggles to keep doing
  'Knowing what helps is the easy part', 'The hard part is a cold morning after a bad night.',
  HI + p("You've picked up a lot about stiff joints over the last two weeks. Knowing what helps is the easy part.")
  + p("The hard part is a cold Tuesday after a bad night, when the warm-up feels like one more chore. A flare comes, the good habits slip, and getting back feels like starting over.")
- + p("That gap is what the Hinge Care Program is for. It turns what you've read into something you do, a day at a time, with a calm voice talking you through each move, until moving feels like yours again.")
+ + p("That gap is what the Hingewell Program is for. It turns what you've read into something you do, a day at a time, with a calm voice talking you through each move, until moving feels like yours again.")
  + ul(["Mornings that start with moving instead of waiting for your body to catch up.", "Help that fits your kind of arthritis, so you stop trying everything at once.",
        "A bad day that stays one bad day, instead of undoing a good week.", "Your own numbers showing it's getting easier."])
  + p("It's $97, paid once, or $77 if you have the book. That's about $4 a lesson, and it's yours to keep. Try it for 30 days, and if it isn't right, you get your money back. Nothing renews.")
@@ -126,23 +126,23 @@ add('book-3', 'Day 14', 'Buyer two weeks in. Feeling: being listened to. Plain, 
  label('THE JOINT RESET &middot; READER') + HI + p("Two weeks with The Joint Reset. I'd like to know how it's really going.")
  + p("Maybe one morning started a little easier. Maybe nothing's moved yet. Both answers help, and honestly the second one helps me more.")
  + p("Hit reply and tell me in a sentence or two.")
- + p("If you're happy for me to share your words on the Hinge Care website, say so, and tell me how you'd like to be named. First name only is fine. If you'd rather keep it between us, that's fine too. Nothing gets shared without your yes.")
+ + p("If you're happy for me to share your words on the Hingewell website, say so, and tell me how you'd like to be named. First name only is fine. If you'd rather keep it between us, that's fine too. Nothing gets shared without your yes.")
  + sign('Thanks for reading it,'), BOOK, 'Same ask, warmer last line, standard 18px text.')
 
 add('book-4', 'Day 17', 'Buyer who knows what helps. Driver/practical. Feeling: relief. Offer at $77.',
  "For the mornings the book can't reach", 'Your reader price is inside.',
  label('THE JOINT RESET &middot; READER') + HI + p("By now you probably know what helps. The question is whether you're still doing it on the mornings you'd rather stay in bed.")
- + p('If the honest answer is "some days," that\'s where the Hinge Care Program comes in. It takes what\'s in your book and turns it into a daily routine you don\'t have to plan.')
+ + p('If the honest answer is "some days," that\'s where the Hingewell Program comes in. It takes what\'s in your book and turns it into a daily routine you don\'t have to plan.')
  + ul(["A morning plan that's already worked out. Open it and the next step is there.", "The parts of your book that matter most for <i>your</i> kind of arthritis, put into practice.",
        "A calm voice talking you through each move, so you never wonder if you're doing it right.", "A flare-day plan, written in your own words before the bad day comes."])
  + p("Because you own the book, it's $77 instead of $97. Paid once, yours to keep, with 30 days to change your mind.")
  + sign('Andre') + rule() + btn('See the Program · $77', '#'), BOOK, 'Opens on the honest question instead of a recap. New bullets.')
 
 # ---------------- Program buyers ----------------
-PL = label('THE HINGE CARE PROGRAM &middot; MEMBER', '#5B2A4E')
+PL = label('THE HINGEWELL PROGRAM &middot; MEMBER', '#5B2A4E')
 add('program-1', 'Right after purchase', 'New member, eager or nervous. Feeling: ease. Coach voice.',
  "You're in. Here's day one", 'Do this one thing today.',
- PL + HI + p("Welcome to the Hinge Care Program. Let's make today easy.")
+ PL + HI + p("Welcome to the Hingewell Program. Let's make today easy.")
  + p("Here's all I'd like you to do today:")
  + ul(["Read the short welcome.", "Do Day 1. It's easy on purpose, so you can do it on a stiff morning and still have energy left.",
        "Write a line or two about how your mornings feel this week. In three weeks you'll want to read it."])
@@ -199,7 +199,7 @@ add('challenge-0', 'Right after sign-up', 'Curious, low commitment. Feeling: eas
  'Five mornings, one small thing each', 'Starts tomorrow. One thing to do tonight.',
  CL('THE EASIER MORNINGS CHALLENGE') + HI + p("Mornings are where most of us feel it first. The first step out of bed. The jar lid. Hands that need a minute before they'll do what you ask.")
  + p("Starting tomorrow, I'll send you one small thing each morning for five days. Each takes a few minutes, and most you can do sitting on the edge of the bed while the kettle heats.")
- + p("I'd rather tell you now than surprise you later: on day five I'll tell you about the Hinge Care Program. It's $97, and it isn't for everyone. The first four mornings are yours either way.")
+ + p("I'd rather tell you now than surprise you later: on day five I'll tell you about the Hingewell Program. It's $97, and it isn't for everyone. The first four mornings are yours either way.")
  + p("<b>Tonight:</b> put a glass of water by your bed. You'll want it in the morning.")
  + sign('Andre') + ps("If this is in Promotions, drag it to your main inbox so tomorrow's email finds you."), CH, 'Tighter. Promotions tip moved to a P.S.')
 add('challenge-1', 'Day 1, morning', 'Same reader. Feeling: small relief. How-to stays plain.',
@@ -236,17 +236,17 @@ add('challenge-5', 'Day 5, morning', 'Reader who did the week. Feeling: pride, t
  'Four mornings done. The honest offer.', 'As promised, plainly.',
  CL('DAY 5 OF 5') + HI + p("Four small things this week. You gave your joints a minute's notice before standing. You warmed your hands. You stood up without pushing. You took a walk.")
  + p("Think about the first morning, before the glass of water. Then think about this one. Only you know the difference, and whatever it is, you made it.")
- + p("Here's what usually happens next. The week ends, nobody checks in, and by an ordinary Tuesday the four mornings have slipped away. The Hinge Care Program is there for that Tuesday, and the mornings after it.")
+ + p("Here's what usually happens next. The week ends, nobody checks in, and by an ordinary Tuesday the four mornings have slipped away. The Hingewell Program is there for that Tuesday, and the mornings after it.")
  + ul(["Mornings that start with moving instead of waiting.", "Help for your kind of arthritis, so you can stop trying everything.", "A bad day that stays one day.", "Your own numbers showing things getting easier."])
  + p("It's $97, paid once, or $77 if you own The Joint Reset. About $4 a lesson, and yours to keep. Try it for 30 days, and if it isn't right, write to arthritis@myhingecare.com for a refund. Nothing renews.")
  + p("It's for you if you'd like someone walking with you each morning. If this week gave you what you needed, that's a good answer too. Keep the four mornings either way.")
- + sign('Andre') + rule() + btn('See the Hinge Care Program', '#'), CH, 'New subject. New bullets. Button at the bottom.')
+ + sign('Andre') + rule() + btn('See the Hingewell Program', '#'), CH, 'New subject. New bullets. Button at the bottom.')
 add('challenge-6', 'Day 7, only to people who clicked', 'Reader still deciding. Feeling: no pressure.',
  'Still thinking it over?', "No pressure. I won't ask again.",
- HI + p("You had a look at the Hinge Care Program a couple of days ago. If you're still deciding, here's the only question I'd ask: are your mornings still feeling those four small things?")
+ HI + p("You had a look at the Hingewell Program a couple of days ago. If you're still deciding, here's the only question I'd ask: are your mornings still feeling those four small things?")
  + p("If they are and you'd like to keep it that way, the Program's here, with 30 days to change your mind.")
  + p("If you've decided it isn't for you, that's completely fine. I won't bring it up again, and you're always welcome to write.")
- + sign('Andre') + rule() + btn('See the Hinge Care Program', '#'), CH, 'Shorter subject.')
+ + sign('Andre') + rule() + btn('See the Hingewell Program', '#'), CH, 'Shorter subject.')
 
 # ---------------- Not to Buy ----------------
 add('notbuy-1', 'Right after sign-up', 'Money-careful reader. Analytical. Feeling: curiosity.',
@@ -288,10 +288,10 @@ add('parent-2', 'Day 3', 'Same caregiver. Feeling: relief. Gift offer, no guilt.
 # ---------------- Club ----------------
 add('club-welcome', 'Right after joining', 'New member. Social. Feeling: belonging.',
  'Your library is open', 'Start today. Your first Sunday email comes this weekend.',
- label('THE HINGE CARE CLUB') + HI + p("Welcome to the Club. I'm glad you're here.")
+ label('THE HINGEWELL CLUB') + HI + p("Welcome to the Club. I'm glad you're here.")
  + p("Every Sunday morning you'll get one email with everything for the week: a short letter that explains one arthritis study or headline in plain words, a routine, a simple recipe and a small weekend challenge.")
  + p("You don't have to wait for Sunday. This month's plan and a tracker you can print are in your library now, along with every routine and recipe so far.")
- + p("Got a question about your own joints? Use Ask Hinge Care at the bottom of the library page and you'll get your own answer by email. Morning Coffee, the members' chat, is open on Whop whenever you'd like company.")
+ + p("Got a question about your own joints? Use Ask Hingewell at the bottom of the library page and you'll get your own answer by email. Morning Coffee, the members' chat, is open on Whop whenever you'd like company.")
  + sign('Andre') + ps("Save the library to your phone's home screen. One tap on a stiff morning beats hunting for an email.") + rule() + btn('Open your library', '#'), CLUB,
  'Shorter subject. No repeated lines. PAUSE line no longer promises something Whop may not do.')
 
@@ -366,7 +366,7 @@ def _club_rest(slug):
     return rest
 
 for slug, (subj, pre, paras, source) in CLUB_OPEN.items():
-    body = (label('THE HINGE CARE CLUB') + p('Good morning Ana,') + ''.join(p(x) for x in paras)
+    body = (label('THE HINGEWELL CLUB') + p('Good morning Ana,') + ''.join(p(x) for x in paras)
             + f'<p style="font:14px/22px Arial,Helvetica,sans-serif;color:#666;margin:0 0 24px">{source}</p>'
             + _club_rest(slug))
     add(f'club-{slug}', CLUB_DATES[slug] + ', 8 am', 'Club member, settled in. Social and curious. Feeling: curiosity, then usefulness.',
@@ -378,14 +378,14 @@ add('plan-delivery', 'Right after purchase', 'New $247 buyer, wants it done righ
  label('YOUR PERSONAL JOINT PLAN', '#2B6FA8') + HI + p("Thank you for trusting us with this. Before we write your plan, we need to hear about you: which joints bother you, how your mornings go, and the one thing you want to get back to.")
  + p("What happens next:")
  + '<ol style="font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 20px;padding-left:24px">'
- + ''.join(f'<li style="margin:0 0 10px">{x}</li>' for x in ["Answer the questions. Short answers are fine.", "Make a free Hinge Care account with this same email, so your plan has a home. The questions page shows you how.",
+ + ''.join(f'<li style="margin:0 0 10px">{x}</li>' for x in ["Answer the questions. Short answers are fine.", "Make a free Hingewell account with this same email, so your plan has a home. The questions page shows you how.",
    "Within 3 days your plan arrives, and your My Plan page opens with today's three things and a video for each.", "The next morning, your first daily email arrives."]) + '</ol>'
  + p("Rather tell me in your own words? Just reply. A real person reads every one.")
  + sign('Andre') + rule() + btn('Answer your plan questions', '#', BTN.replace('#1E6670', '#2B6FA8')), PJP,
  'Subject says what to do. Numbered steps kept here, since order matters.')
 add('plan-day0', 'When the plan is ready', 'Buyer waiting for the plan. Feeling: anticipation.',
  'Your plan is ready', 'Day 1 starts tomorrow morning.',
- label('YOUR PERSONAL JOINT PLAN', '#2B6FA8') + HI + p("Your plan is written, and your My Plan page is open. Sign in with your Hinge Care account and you'll see day 1: your three things, a video for each, and a box to tick.")
+ label('YOUR PERSONAL JOINT PLAN', '#2B6FA8') + HI + p("Your plan is written, and your My Plan page is open. Sign in with your Hingewell account and you'll see day 1: your three things, a video for each, and a box to tick.")
  + p("Starting tomorrow, I'll send a short note each morning with that day's three things, one tip and one video. Your full plan, ready to print, comes by email too.")
  + p("Some days you'll do all three. Some days one. Both count.")
  + sign('Andre') + rule() + btn('Open My Plan', '#', BTN.replace('#1E6670', '#2B6FA8')), PJP, 'Shorter subject.')

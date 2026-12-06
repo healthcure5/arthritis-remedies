@@ -35,5 +35,5 @@ a.wd-sec:hover,button.wd-sec:hover{background:#F2EEE4!important}
 /* card corners: one size everywhere */
 section:not(#top):not(.open) .rv[style*="border-radius: 4"],section:not(#top):not(.open) .rv[style*="border-radius: 3"]{border-radius:20px!important}
 
-/* Hinge Care green + cream (matches the leaf-and-hinge logo) */
+/* Hingewell green + cream (matches the leaf-and-hinge logo) */
 html,body{background:#FAF6EF}

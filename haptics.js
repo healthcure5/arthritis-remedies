@@ -1,4 +1,4 @@
-/* Hinge Care: light haptic taps on phones.
+/* Hingewell: light haptic taps on phones.
    Android phones use the Vibration API. iPhones (iOS 18 and later) get a tap through a hidden switch,
    which only fires during a real touch. Computers and older phones simply ignore all of this. */
 (function () {

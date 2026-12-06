@@ -1,8 +1,8 @@
-THE HINGE CARE PROGRAM · MEMBER
+THE HINGEWELL PROGRAM · MEMBER
 
 Hi {$name|default('there')},
 
-Welcome to the Hinge Care Program. Let's make today easy.
+Welcome to the Hingewell Program. Let's make today easy.
 
 Here's all I'd like you to do today:
 

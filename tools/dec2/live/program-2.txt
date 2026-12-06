@@ -1,4 +1,4 @@
-THE HINGE CARE PROGRAM · MEMBER
+THE HINGEWELL PROGRAM · MEMBER
 
 Hi {$name|default('there')},
 
