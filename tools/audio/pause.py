@@ -13,7 +13,8 @@ def run(name,mp3):
             sw=norm(segs[j][2])
             # heading words appear at start of segment, or segment begins mid and contains them
             txt=' '.join(sw); key=' '.join(hw)
-            if txt.startswith(key) or difflib.SequenceMatcher(None,txt[:len(key)+2],key).ratio()>=0.8:
+            def tok(a,b): return a==b or (not a.isdigit() and not b.isdigit() and difflib.SequenceMatcher(None,a,b).ratio()>=0.7)
+            if len(sw)>=len(hw) and all(tok(a,b) for a,b in zip(sw,hw)):
                 found=j;break
         if found is None: print('MISS',name,h); continue
         si=found+1
