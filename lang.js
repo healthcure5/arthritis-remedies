@@ -85,13 +85,13 @@
     /* keep the name "Hinge Care" in English everywhere on the page */
     var KRE=/Hinge Care|The Joint Reset|Hinge App|7 Bad Habits for Arthritis/;var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return KRE.test(n.nodeValue)&&!(n.parentNode.closest&&n.parentNode.closest('script,style,.notranslate'))?1:3}}),list=[],n;
     while(n=tw.nextNode())list.push(n);
-    list.forEach(function(t){var parts=t.nodeValue.split(/(Hinge Care|The Joint Reset|Hinge App|7 Bad Habits for Arthritis)/),f=document.createDocumentFragment();for(var i=0;i<parts.length;i++){var p=parts[i];if(i%2){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');var nx=parts[i+1]||'',tail=/^\s/.test(nx)?' ':'';sp.textContent=p+tail;if(tail)parts[i+1]=nx.replace(/^\s/,'');f.appendChild(sp)}else if(p)f.appendChild(document.createTextNode(p))}t.parentNode.replaceChild(f,t)});
+    list.forEach(function(t){var parts=t.nodeValue.split(/(Hinge Care|The Joint Reset|Hinge App|7 Bad Habits for Arthritis)/),f=document.createDocumentFragment();for(var i=0;i<parts.length;i++){var p=parts[i];if(i%2){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');var nx=parts[i+1]||'',tail=/^\s/.test(nx)?' ':'',lead=(i>0&&/\s$/.test(parts[i-1]))?' ':'';sp.textContent=lead+p+tail;if(tail)parts[i+1]=nx.replace(/^\s/,'');f.appendChild(sp)}else{if(i+1<parts.length&&/\s$/.test(p))p=p.replace(/\s$/,'');if(p)f.appendChild(document.createTextNode(p))}}t.parentNode.replaceChild(f,t)});
     var d=document.createElement('div');d.id='google_translate_element';document.body.appendChild(d);
     window.hcGT=function(){try{new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element')}catch(e){}};
     var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=hcGT';s.async=true;document.body.appendChild(s);
     if(cur()==='ar')document.documentElement.setAttribute('lang','ar');
     }
-    fetch('/lang/'+encodeURIComponent(code)+'.json?v=1').then(function(r){return r.ok?r.json():null}).then(function(m){if(m)lockLabels(m,code);startGoogle()}).catch(startGoogle);
+    fetch('/lang/'+encodeURIComponent(code)+'.json?v=2').then(function(r){return r.ok?r.json():null}).then(function(m){if(m)lockLabels(m,code);startGoogle()}).catch(startGoogle);
     setTimeout(startGoogle,2500);
   }
   function go(){build();translate()}
