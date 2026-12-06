@@ -171,7 +171,7 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d>*{position:relative}
 .rs-d .hw-frame{border-radius:14px!important;box-shadow:0 30px 70px -30px rgba(6,52,61,.45)!important}
 .rs-d .hw-stats.rs-d-grid{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;margin-top:40px;gap:18px!important}
-.rs-d .sx{border-radius:12px!important;background:rgba(255,255,255,.82)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(46,125,128,.2)!important;position:relative;overflow:hidden;box-shadow:0 14px 34px -24px rgba(6,52,61,.5)!important;transition:transform .3s ease,box-shadow .3s ease}
+.rs-d .sx{border-radius:12px!important;background:rgba(255,255,255,.94)!important;border:1px solid rgba(46,125,128,.2)!important;position:relative;overflow:hidden;box-shadow:0 14px 34px -24px rgba(6,52,61,.5)!important;transition:transform .3s ease,box-shadow .3s ease}
 .rs-d .sx::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1E6670,#5FD3C9)}
 .rs-d .sx:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(6,52,61,.55)!important}
 .rs-d .sx-big{background:linear-gradient(120deg,#0F3A40 10%,#2E7D80 70%,#3FB6AC 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;font-size:clamp(42px,4vw,58px)!important}
