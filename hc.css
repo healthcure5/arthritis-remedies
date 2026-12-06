@@ -604,3 +604,13 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .hero.full .w>div{padding:0 0 40px!important}
 }
 @media (min-width:600px) and (max-width:860px){.hero.full .heroimg{aspect-ratio:16/10!important}}
+/* closing band v6 (Dec 6): every wave gets its turn to rise, one after another, starting together; wider svg so no edge ever shows */
+.finale .rush .wv svg{width:210%;overflow:visible;will-change:transform;backface-visibility:hidden}
+@media (max-width:1100px){.finale .rush .wv svg{width:max(210%,3600px)}}
+@media (max-width:760px){.finale .rush .wv svg{width:3000px}}
+.js .finale.in .rush .w1 svg{animation:hcflow 20s linear 1.7s infinite,hcrise 18s ease-in-out 1.7s infinite}
+.js .finale.in .rush .w2 svg{animation:hcflow 26s linear 1.75s infinite reverse,hcrise 18s ease-in-out 6.2s infinite}
+.js .finale.in .rush .w3 svg{animation:hcflow 32s linear 1.8s infinite,hcrise 18s ease-in-out 10.7s infinite}
+.js .finale.in .rush .w4 svg{animation:hcflow 40s linear 1.85s infinite reverse,hcrise 18s ease-in-out 15.2s infinite}
+.finale .rush .w1{--up:-10%}.finale .rush .w2{--up:-18%}.finale .rush .w3{--up:-28%}.finale .rush .w4{--up:-36%}
+@keyframes hcrise{0%,50%,100%{translate:0 0}25%{translate:0 var(--up)}}

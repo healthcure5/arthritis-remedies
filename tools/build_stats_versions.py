@@ -250,5 +250,6 @@ for key, ver in VERSIONS.items():
     p = re.sub(r'<meta name="robots"[^>]*>', "", p)
     p = p.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
     p = re.sub(r'<link rel="canonical"[^>]*>', "", p)
-    (root / f"preview-stats-{key}.html").write_text(p)
-    print("built", key, len(p))
+    if __name__ == "__main__":
+        (root / f"preview-stats-{key}.html").write_text(p)
+        print("built", key, len(p))
