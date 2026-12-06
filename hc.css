@@ -534,9 +534,9 @@ main .hero .btns .b3,main .hero .btns .b3:hover{background:transparent!important
 .finale .rush svg .crest{fill:none;stroke:rgba(230,248,250,.38);stroke-width:2;vector-effect:non-scaling-stroke}
 .finale .rush .w2 .crest{stroke:rgba(230,248,250,.26)}.finale .rush .w3 .crest{stroke:rgba(230,248,250,.2)}.finale .rush .w4 .crest{stroke:rgba(230,248,250,.14)}
 .finale .rush .r1,.finale .rush .r2,.finale .rush .r3{display:none}
-.finale .rush .sun{position:absolute;left:50%;bottom:-38%;width:min(760px,120%);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,150,.30),rgba(255,214,150,.10) 38%,rgba(255,214,150,0) 66%);pointer-events:none}
-.js .finale .rush .sun{opacity:0;transform:translate(-50%,40px)}
-.js .finale.in .rush .sun{animation:hcsunup 2.4s cubic-bezier(.16,.84,.3,1) .3s forwards,hcsunbreathe 7s ease-in-out 2.8s infinite}
+.finale .sun{position:absolute;z-index:0;left:50%;bottom:-70%;width:min(900px,140%);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,150,.30),rgba(255,214,150,.10) 38%,rgba(255,214,150,0) 66%);pointer-events:none}
+.js .finale .sun{opacity:0;transform:translate(-50%,40px)}
+.js .finale.in .sun{animation:hcsunup 2.4s cubic-bezier(.16,.84,.3,1) .3s forwards,hcsunbreathe 7s ease-in-out 2.8s infinite}
 @keyframes hcsunup{to{opacity:1;transform:translate(-50%,0)}}
 @keyframes hcsunbreathe{0%,100%{opacity:1;transform:translate(-50%,0) scale(1)}50%{opacity:.75;transform:translate(-50%,-8px) scale(1.04)}}
 .js .finale.in .rush .w1{animation:hcrush 2.2s cubic-bezier(.16,.84,.3,1) .1s forwards,hcflow 26s linear 2.3s infinite}
@@ -544,11 +544,11 @@ main .hero .btns .b3,main .hero .btns .b3:hover{background:transparent!important
 .js .finale.in .rush .w3{animation:hcrush 3s cubic-bezier(.16,.84,.3,1) .6s forwards,hcflow 42s linear 3.6s infinite}
 .js .finale .rush .w4{transform:translateX(100%)}
 .js .finale.in .rush .w4{animation:hcrush 3.3s cubic-bezier(.16,.84,.3,1) .8s forwards,hcflow 52s linear 4.1s infinite reverse}
-@keyframes hcflow{from{transform:translateX(-25%)}to{transform:translateX(-75%)}}
-.finale.still .rush *,.finale.away .rush *{animation-play-state:paused!important}
+@keyframes hcflow{0%{transform:translateX(-25%)}50%{transform:translateX(-50%)}50.001%{transform:translateX(0)}100%{transform:translateX(-25%)}}
+.finale.still .rush *,.finale.away .rush *,.finale.still .sun,.finale.away .sun{animation-play-state:paused!important}
 .fin-pause{position:absolute;z-index:2;right:16px;bottom:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
 .fin-pause svg{width:16px;height:16px;fill:currentColor}
 .fin-pause .i-play,.fin-pause[aria-pressed="true"] .i-pause{display:none}
 .fin-pause[aria-pressed="true"] .i-play{display:block}
 .fin-pause:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){.js .finale .rush .sun{opacity:1;transform:translate(-50%,0);animation:none!important}.js .finale .rush .w4{transform:translateX(-25%)!important;animation:none!important}.fin-pause{display:none}}
+@media (prefers-reduced-motion:reduce){.js .finale .sun{opacity:1;transform:translate(-50%,0);animation:none!important}.js .finale .rush .w4{transform:translateX(-25%)!important;animation:none!important}.fin-pause{display:none}}
