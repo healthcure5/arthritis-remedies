@@ -8,13 +8,13 @@ H=json.load(open('heads_free.json'))
 def run(name,mp3):
     segs=json.load(open(mp3+'.json')); heads=H[name]; cuts=[]; si=0
     for h,gap in heads:
-        hw=norm(h)[:3]; found=None
+        hw=norm(h)[:5]; found=None
         for j in range(si,len(segs)):
             sw=norm(segs[j][2])
             # heading words appear at start of segment, or segment begins mid and contains them
             txt=' '.join(sw); key=' '.join(hw)
-            def tok(a,b): return a==b or (not a.isdigit() and not b.isdigit() and difflib.SequenceMatcher(None,a,b).ratio()>=0.7)
-            if len(sw)>=len(hw) and all(tok(a,b) for a,b in zip(sw,hw)):
+            kd=[x for x in hw if x.isdigit()]; head=sw[:len(hw)+1]
+            if difflib.SequenceMatcher(None,' '.join(head)[:len(key)],key).ratio()>=0.8 and all(d in head for d in kd):
                 found=j;break
         if found is None: print('MISS',name,h); continue
         si=found+1
