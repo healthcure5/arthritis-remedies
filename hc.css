@@ -626,3 +626,14 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .hero .btns>.b-ringwrap,.hero .btns>.b{flex:1 1 0;min-width:0;max-width:300px}
 .hero .btns>.b-ringwrap>.b{width:100%;flex:1 1 auto}
 @media (max-width:640px){.hero .btns>.b-ringwrap,.hero .btns>.b{max-width:none;flex:1 1 100%}}
+/* Dec 6: sources folded into one heading at the bottom of the page */
+.srcs-bottom{padding-top:36px;padding-bottom:36px}
+.srcs-fold{border-top:1px solid rgba(20,40,43,.14);border-bottom:1px solid rgba(20,40,43,.14)}
+.srcs-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;font:800 20px/1.2 "Plus Jakarta Sans",Inter,system-ui,sans-serif;color:#14282B}
+.srcs-fold>summary::-webkit-details-marker{display:none}
+.srcs-fold>summary::after{content:"";width:12px;height:12px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-3px);transition:transform .2s;flex:0 0 auto}
+.srcs-fold[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+.srcs-fold>summary:focus-visible{outline:3px solid #2E7D80;outline-offset:3px}
+.srcs-fold .sub{margin:4px 0 12px}
+.srcs-fold .srcs{margin-bottom:20px}
+.srcs-bottom .signoff{margin-top:22px}
