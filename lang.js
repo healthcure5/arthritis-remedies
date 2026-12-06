@@ -52,7 +52,7 @@
   function build(){
     if(document.querySelector('.hl-wrap'))return;
     var hd=null;[].some.call(document.querySelectorAll('header'),function(h){if(h.querySelector('nav,.brand,.logo,.hc-brand,a[href="/"],a[href="index.html"],a[href="../index.html"]')){hd=h;return true}});
-    var floating=!hd;if(floating)hd=document.body;
+    var app=/\/(program|my-plan|club-members)/.test(location.pathname);var floating=!hd||app;if(floating)hd=document.body;
     var code=cur(), now=LANGS.filter(function(l){return l[0]===code})[0]||LANGS[0];
     var w=document.createElement('div');w.className='hl-wrap notranslate';w.setAttribute('translate','no');
     w.innerHTML='<button type="button" class="hl-btn" aria-haspopup="true" aria-expanded="false" aria-label="Language: '+now[2]+'. Change language">'+
@@ -76,7 +76,7 @@
       else if(brand&&brand.parentNode){brand.parentNode.insertBefore(w,brand.nextSibling);w.style.marginRight='0'}
       else{var row=hd.firstElementChild&&hd.children.length===1?hd.firstElementChild:hd;row.appendChild(w)}}
     function fit(){if(floating)return;var p=w.previousElementSibling,vis=p&&p!==hd.querySelector('a')&&p.previousElementSibling&&getComputedStyle(p).display!=='none';w.style.marginLeft=vis?'0':'auto'}
-    fit();addEventListener('resize',fit);
+    fit();var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;fit()}});
     /* keep the brand name in English */
     document.querySelectorAll('.brand,.logo,[class*="brand"]').forEach(function(el){el.classList.add('notranslate');el.setAttribute('translate','no')});
   }

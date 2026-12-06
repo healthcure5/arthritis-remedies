@@ -647,3 +647,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .ft-src-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 24px}
 .ft-src-list a{font-size:15px;line-height:1.4;padding:6px 0}
 .signoff-s{padding-top:40px;padding-bottom:40px;text-align:center}
+/* Dec 6: steadier top buy tab (fades instead of popping, no blur shimmer while scrolling) */
+.stick{display:flex!important;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(255,255,255,.97)!important;will-change:opacity,transform}
+.stick.on{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease,visibility 0s}
+.hd.over.solid{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(250,250,247,.98)!important}
+@media (prefers-reduced-motion:reduce){.stick{transition:none}}
