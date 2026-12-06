@@ -682,3 +682,5 @@ p.aud-badge svg{width:16px;height:16px;flex:0 0 auto}
 .club-band{background:#FFF9F2!important}
 /* Dec 6: all audiobook marks (cover tag, badge under the cover, home "+ audiobook" ring) back to the original sunny yellow */
 .audc .aud-tag,.card .aud-badge,p.aud-badge,.b-ring{background:#FFC56B!important;color:#1F3A27!important}
+html body .club-band .wide a.b.b1,html body .wide.hasvid a.b.b1{background:#17575F!important;color:#fff!important;border-color:#17575F!important}
+html body .club-band .wide a.b.b1:hover{background:#0F3F45!important}
