@@ -584,7 +584,7 @@ main .hero .btns .b3,main .hero .btns .b3:hover{background:transparent!important
 @media (max-width:760px){.finale .rush .wv svg{width:3000px}.finale .rush{height:min(340px,74%)}}
 /* cross-device hardening (Dec 6): same look on Android, iPhone and small phones */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-html,body{overflow-x:clip}
+/* removed Dec 6: overflow on html+body made the sticky header jump on phones */
 body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-wrap:break-word}
 a,button,summary,label,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 button{font:inherit;color:inherit}

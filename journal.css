@@ -240,7 +240,7 @@ sup a{font:600 14px "Source Serif 4",Georgia,serif;text-decoration:none;color:va
 .pinwrap{max-width:744px;margin:0 auto;padding:0 22px}
 /* cross-device hardening (Dec 6): same look on Android, iPhone and small phones */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-html,body{overflow-x:clip}
+/* removed Dec 6 */
 body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-wrap:break-word}
 a,button,summary,label,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 button{font:inherit;color:inherit}
