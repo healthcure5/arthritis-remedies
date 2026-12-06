@@ -93,7 +93,7 @@
     var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=hcGT';s.async=true;document.body.appendChild(s);
     if(cur()==='ar')document.documentElement.setAttribute('lang','ar');
     }
-    fetch('/lang/'+encodeURIComponent(code)+'.json?v=4').then(function(r){return r.ok?r.json():null}).then(function(m){if(m)lockLabels(m,code);startGoogle()}).catch(startGoogle);
+    fetch('/lang/'+encodeURIComponent(code)+'.json?v=5').then(function(r){return r.ok?r.json():null}).then(function(m){if(m)lockLabels(m,code);startGoogle()}).catch(startGoogle);
     setTimeout(startGoogle,2500);
   }
   function go(){build();translate()}
