@@ -27,10 +27,11 @@ _js = _js.replace("layout();addEventListener('resize',layout);",
   "layout();addEventListener('resize',layout);"
   "[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);"
   "pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});"
-  "J[1].style.display='none';J[5].style.display='none';")
+  "")
 _js = _js.replace("layout();addEventListener('resize',layout);", "layout();addEventListener('resize',layout);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');", 1)
 _js = _js.replace("tagHv.textContent=", "if(FXH){FXH.textContent=Math.round(ang*180/Math.PI)+'\\u00b0';var b1=Math.atan2(H[1]-S[1],H[0]-S[0]),b2=Math.atan2(W[1]-S[1],W[0]-S[0]),sa=Math.abs(b1-b2);if(sa>Math.PI)sa=2*Math.PI-sa;FXS.textContent=Math.round(sa*180/Math.PI)+'\\u00b0'}tagHv.textContent=", 1)
-_js = _js.replace("c.setAttribute('r',i==3||i==0?11:8)", "c.setAttribute('r',i==3||i==0?8:6.5)")
+_js = _js.replace("c.setAttribute('r',i==3||i==0?11:8)", "c.setAttribute('r',i==3||i==0?5.5:4);c.setAttribute('class',i==3||i==0?'jk':'js')")
+_js = _js.replace("r.setAttribute('r',11);", "r.setAttribute('r',13);")
 _js = _js.replace("rr=70", "rr=92")
 _js = _js.replace("var FXH=sec.querySelector('.hw-fix-hip b')", "var W2=document.createElementNS(NS,'path');W2.setAttribute('class','hw-wedge hw-wedge2');ov.insertBefore(W2,dots);var FXH=sec.querySelector('.hw-fix-hip b')", 1)
 _js = _js.replace("wedge.setAttribute('d',", "if(W2){var c1=Math.atan2(H[1]-S[1],H[0]-S[0]),c2=Math.atan2(W[1]-S[1],W[0]-S[0]),R2=78,cz=((H[0]-S[0])*(W[1]-S[1])-(H[1]-S[1])*(W[0]-S[0]))>0?1:0;W2.setAttribute('d','M'+S[0].toFixed(1)+','+S[1].toFixed(1)+' L'+(S[0]+R2*Math.cos(c1)).toFixed(1)+','+(S[1]+R2*Math.sin(c1)).toFixed(1)+' A'+R2+','+R2+' 0 0 '+cz+' '+(S[0]+R2*Math.cos(c2)).toFixed(1)+','+(S[1]+R2*Math.sin(c2)).toFixed(1)+' Z')}wedge.setAttribute('d',", 1)
@@ -95,6 +96,12 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .hw-path,.rs-d .hw-dots .ring{display:none!important}
 .rs-d .hw-dots circle{fill:#fff;stroke:rgba(12,34,38,.55);stroke-width:1.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
 .rs-d .hw-wedge{fill:rgba(255,255,255,.14);stroke:rgba(255,255,255,.92);stroke-width:1.5;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.rs-d .hw-bone{display:inline;stroke:rgba(255,255,255,.8);stroke-width:2;filter:drop-shadow(0 0 2px rgba(0,0,0,.55))}
+.rs-d .hw-arm{stroke:rgba(255,255,255,.8)}
+.rs-d .hw-dots circle{fill:#fff;stroke:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}
+.rs-d .hw-dots circle.js{fill:rgba(255,255,255,.95)}
+.rs-d .hw-dots .ring:not(.d2){display:inline!important;fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.9);stroke-width:1.5;animation:none;filter:none}
+.rs-d .hw-wedge{fill:rgba(255,255,255,.1)!important;stroke:#fff!important;stroke-width:2.25!important;stroke-linecap:round}
 .hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
 .hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
 .hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
