@@ -622,3 +622,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .b-ring{position:absolute;top:-13px;right:-12px;display:inline-flex;align-items:center;gap:5px;padding:5px 10px 5px 8px;border-radius:999px;background:#F6DDB4;color:#06343D;font:800 12.5px/1 "Plus Jakarta Sans",Inter,system-ui,sans-serif;letter-spacing:.01em;box-shadow:0 0 0 3px rgba(255,255,255,.95),0 6px 14px rgba(0,0,0,.22);white-space:nowrap;pointer-events:none;transform:rotate(4deg)}
 .b-ring svg{width:14px;height:14px;flex:0 0 auto}
 @media (max-width:640px){.b-ringwrap{display:flex}.b-ringwrap .b{flex:1}.b-ring{top:-12px;right:-6px;font-size:12px}}
+/* Dec 6: free-book button matches See prices in size, ring stays on its corner */
+.hero .btns>.b-ringwrap,.hero .btns>.b{flex:1 1 0;min-width:0;max-width:300px}
+.hero .btns>.b-ringwrap>.b{width:100%;flex:1 1 auto}
+@media (max-width:640px){.hero .btns>.b-ringwrap,.hero .btns>.b{max-width:none}}
