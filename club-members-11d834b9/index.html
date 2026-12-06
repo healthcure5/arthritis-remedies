@@ -84,5 +84,5 @@ ms.forEach(function(m){if(m.dataset.slug<=k)pick=m});if(!pick)pick=ms[0];ms.forE
 bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');var k=b.dataset.k;var L=document.getElementById('liblist'),S=document.getElementById('showall');if(k!=='all'){L.classList.remove('collapsed');S.hidden=true}its.forEach(function(i){i.style.display=(k==='all'||i.dataset.kind===k)?'':'none'})})});
 var S=document.getElementById('showall');if(S)S.addEventListener('click',function(){document.getElementById('liblist').classList.remove('collapsed');S.hidden=true});
 if(/[?&]asked=1/.test(location.search)){var t=document.getElementById('asked');if(t){t.style.display='block';document.getElementById('ask').scrollIntoView()}}})();
-</script><script src="/lang.js?v=3" defer></script>
+</script><script src="/lang.js?v=4" defer></script>
 </body></html>

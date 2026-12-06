@@ -70,7 +70,7 @@
     /* keep the name "Hinge Care" in English everywhere on the page */
     var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return /Hinge Care/.test(n.nodeValue)&&!(n.parentNode.closest&&n.parentNode.closest('script,style,.notranslate'))?1:3}}),list=[],n;
     while(n=tw.nextNode())list.push(n);
-    list.forEach(function(t){var parts=t.nodeValue.split('Hinge Care'),f=document.createDocumentFragment();parts.forEach(function(p,i){if(i){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');sp.textContent='Hinge Care';f.appendChild(sp)}if(p)f.appendChild(document.createTextNode(p))});t.parentNode.replaceChild(f,t)});
+    list.forEach(function(t){var parts=t.nodeValue.split('Hinge Care'),f=document.createDocumentFragment();parts.forEach(function(p,i){if(i){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');var tail=/^\s/.test(p)?' ':'';sp.textContent='Hinge Care'+tail;if(tail)p=p.replace(/^\s/,'');f.appendChild(sp)}if(p)f.appendChild(document.createTextNode(p))});t.parentNode.replaceChild(f,t)});
     var d=document.createElement('div');d.id='google_translate_element';document.body.appendChild(d);
     window.hcGT=function(){try{new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element')}catch(e){}};
     var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=hcGT';s.async=true;document.body.appendChild(s);
