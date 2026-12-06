@@ -247,3 +247,6 @@ button{font:inherit;color:inherit}
 input[type="text"],input[type="email"],input[type="search"],input[type="tel"],input[type="password"],textarea,select{-webkit-appearance:none;appearance:none;font-size:max(16px,1em);border-radius:10px}
 img,video{max-width:100%}
 h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
+
+/* Dec 6: tell phones this site is light-only, so Samsung Internet and Chrome dark modes do not repaint it */
+:root{color-scheme:light only}

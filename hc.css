@@ -614,3 +614,6 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .js .finale.in .rush .w4 svg{animation:hcflow 40s linear 1.85s infinite reverse,hcrise 18s ease-in-out 15.2s infinite}
 .finale .rush .w1{--up:-10%}.finale .rush .w2{--up:-18%}.finale .rush .w3{--up:-28%}.finale .rush .w4{--up:-36%}
 @keyframes hcrise{0%,50%,100%{translate:0 0}25%{translate:0 var(--up)}}
+
+/* Dec 6: tell phones this site is light-only, so Samsung Internet and Chrome dark modes do not repaint it */
+:root{color-scheme:light only}
