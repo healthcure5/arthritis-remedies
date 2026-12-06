@@ -18,10 +18,10 @@
   var css=document.createElement('style');
   css.textContent=
     '.hl-wrap{position:relative;display:inline-flex;align-items:center;margin-left:auto;margin-right:10px;flex:0 0 auto}'+
-    '.hl-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border-radius:999px;border:1.5px solid currentColor;border-color:color-mix(in srgb,currentColor 35%,transparent);background:transparent;color:inherit;font:700 15px/1 "Plus Jakarta Sans",Inter,system-ui,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}'+
+    '.hl-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border-radius:999px;border:1.5px solid rgba(128,128,128,.5);border-color:color-mix(in srgb,currentColor 35%,transparent);background:transparent;color:inherit;font:700 15px/1 "Plus Jakarta Sans",Inter,system-ui,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}'+
     '.hl-btn:hover{border-color:currentColor}.hl-btn:focus-visible{outline:3px solid #2E7D80;outline-offset:2px}'+
     '.hl-btn svg{width:19px;height:19px;flex:0 0 auto}'+
-    '.hl-pop{position:absolute;right:0;top:calc(100% + 10px);z-index:1000;width:min(440px,calc(100vw - 24px));max-height:min(70vh,560px);overflow:auto;-webkit-overflow-scrolling:touch;background:#fff;color:#14282B;border:1px solid #E3DED4;border-radius:18px;box-shadow:0 24px 60px rgba(6,40,48,.22);padding:14px;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .2s,transform .2s}'+
+    '.hl-pop{position:absolute;right:0;top:calc(100% + 10px);z-index:1000;width:min(440px,calc(100vw - 24px));max-height:min(70vh,560px);max-height:min(70dvh,560px);overflow:auto;-webkit-overflow-scrolling:touch;background:#fff;color:#14282B;border:1px solid #E3DED4;border-radius:18px;box-shadow:0 24px 60px rgba(6,40,48,.22);padding:14px;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .2s,transform .2s}'+
     '.hl-wrap.open .hl-pop{opacity:1;transform:none;pointer-events:auto}'+
     '.hl-pop p{margin:2px 6px 10px;font:700 14px/1.3 "Plus Jakarta Sans",Inter,system-ui,sans-serif;color:#4A5B5E}'+
     '.hl-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}'+
@@ -37,6 +37,26 @@
     'body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}#google_translate_element{display:none}';
   document.head.appendChild(css);
 
+
+  /* labels checked by hand, so they never come out wrong (order: es fr pt de it ht tl vi zh-CN zh-TW ja ko hi ar ru pl tr nl uk) */
+  var ORDER=['es','fr','pt','de','it','ht','tl','vi','zh-CN','zh-TW','ja','ko','hi','ar','ru','pl','tr','nl','uk'];
+  var FIX={
+   'The Book':'El libro|Le livre|O livro|Das Buch|Il libro|Liv la|Ang Aklat|Cuốn sách|书籍|書籍|本|책|पुस्तक|الكتاب|Книга|Książka|Kitap|Het boek|Книга',
+   'The Program':'El programa|Le programme|O programa|Das Programm|Il programma|Pwogram nan|Ang Programa|Chương trình|课程|課程|プログラム|프로그램|कार्यक्रम|البرنامج|Программа|Program|Program|Het programma|Програма',
+   'The Club':'El club|Le club|O clube|Der Club|Il club|Klib la|Ang Club|Câu lạc bộ|俱乐部|俱樂部|クラブ|클럽|क्लब|النادي|Клуб|Klub|Kulüp|De club|Клуб',
+   'Free book':'Libro gratis|Livre gratuit|Livro grátis|Gratis-Buch|Libro gratuito|Liv gratis|Libreng aklat|Sách miễn phí|免费书|免費書|無料の本|무료 책|मुफ़्त पुस्तक|كتاب مجاني|Бесплатная книга|Darmowa książka|Ücretsiz kitap|Gratis boek|Безкоштовна книга',
+   'Start free':'Empieza gratis|Commencer gratuitement|Comece grátis|Kostenlos starten|Inizia gratis|Kòmanse gratis|Magsimula nang libre|Bắt đầu miễn phí|免费开始|免費開始|無料で始める|무료로 시작|मुफ़्त शुरू करें|ابدأ مجانًا|Начать бесплатно|Zacznij za darmo|Ücretsiz başla|Gratis beginnen|Почати безкоштовно',
+   'Prices':'Precios|Prix|Preços|Preise|Prezzi|Pri|Mga presyo|Giá|价格|價格|料金|가격|कीमतें|الأسعار|Цены|Ceny|Fiyatlar|Prijzen|Ціни',
+   'About':'Quiénes somos|À propos|Sobre nós|Über uns|Chi siamo|Sou nou|Tungkol sa amin|Giới thiệu|关于我们|關於我們|私たちについて|소개|हमारे बारे में|من نحن|О нас|O nas|Hakkımızda|Over ons|Про нас',
+   'Contact':'Contacto|Contact|Contato|Kontakt|Contatti|Kontak|Makipag-ugnayan|Liên hệ|联系我们|聯絡我們|お問い合わせ|문의|संपर्क|اتصل بنا|Контакты|Kontakt|İletişim|Contact|Контакти',
+   'Get the free book':'Consigue el libro gratis|Obtenir le livre gratuit|Receba o livro grátis|Gratis-Buch holen|Ricevi il libro gratuito|Pran liv gratis la|Kunin ang libreng aklat|Nhận sách miễn phí|领取免费书|領取免費書|無料の本を受け取る|무료 책 받기|मुफ़्त पुस्तक पाएँ|احصل على الكتاب المجاني|Получить бесплатную книгу|Odbierz darmową książkę|Ücretsiz kitabı al|Ontvang het gratis boek|Отримати безкоштовну книгу',
+   'See prices':'Ver precios|Voir les prix|Ver preços|Preise ansehen|Vedi i prezzi|Wè pri yo|Tingnan ang presyo|Xem giá|查看价格|查看價格|料金を見る|가격 보기|कीमतें देखें|عرض الأسعار|Посмотреть цены|Zobacz ceny|Fiyatları gör|Bekijk prijzen|Переглянути ціни'
+  };
+  var KEEP=['Hinge Care','The Joint Reset','Hinge App'];
+  function lockLabels(code){
+    var k=ORDER.indexOf(code);if(k<0)return;
+    document.querySelectorAll('a,button,summary').forEach(function(el){if(el.children.length)return;var t=el.textContent.trim();if(FIX[t]){el.textContent=FIX[t].split('|')[k];el.classList.add('notranslate');el.setAttribute('translate','no');el.setAttribute('lang',code)}});
+  }
   function build(){
     var hd=document.querySelector('header');
     if(!hd||document.querySelector('.hl-wrap'))return;
@@ -51,7 +71,7 @@
     LANGS.forEach(function(l){var b=document.createElement('button');b.type='button';b.setAttribute('lang',l[0]);if(l[0]===code)b.setAttribute('aria-current','true');
       b.innerHTML=l[1]+(l[1]!==l[2]?'<span>'+l[2]+'</span>':'');b.addEventListener('click',function(){if(l[0]===cur()){close();return}setLang(l[0])});g.appendChild(b)});
     var btn=w.querySelector('.hl-btn');
-    function open(){w.classList.add('open');btn.setAttribute('aria-expanded','true');var c=g.querySelector('[aria-current]');if(c)c.focus({preventScroll:true})}
+    function open(){if(innerWidth<=640){var hb=hd.getBoundingClientRect().bottom;w.querySelector('.hl-pop').style.top=Math.max(8,Math.min(hb,innerHeight*.4))+8+'px'}else w.querySelector('.hl-pop').style.top='';w.classList.add('open');btn.setAttribute('aria-expanded','true');var c=g.querySelector('[aria-current]');if(c)c.focus({preventScroll:true})}
     function close(){w.classList.remove('open');btn.setAttribute('aria-expanded','false')}
     btn.addEventListener('click',function(e){e.stopPropagation();w.classList.contains('open')?close():open()});
     document.addEventListener('click',function(e){if(!w.contains(e.target))close()});
@@ -68,18 +88,14 @@
   function translate(){
     if(cur()==='en')return;
     /* keep the name "Hinge Care" in English everywhere on the page */
-    var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return /Hinge Care/.test(n.nodeValue)&&!(n.parentNode.closest&&n.parentNode.closest('script,style,.notranslate'))?1:3}}),list=[],n;
+    lockLabels(cur());var KRE=/Hinge Care|The Joint Reset|Hinge App/;var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return KRE.test(n.nodeValue)&&!(n.parentNode.closest&&n.parentNode.closest('script,style,.notranslate'))?1:3}}),list=[],n;
     while(n=tw.nextNode())list.push(n);
-    list.forEach(function(t){var parts=t.nodeValue.split('Hinge Care'),f=document.createDocumentFragment();parts.forEach(function(p,i){if(i){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');var tail=/^\s/.test(p)?' ':'';sp.textContent='Hinge Care'+tail;if(tail)p=p.replace(/^\s/,'');f.appendChild(sp)}if(p)f.appendChild(document.createTextNode(p))});t.parentNode.replaceChild(f,t)});
+    list.forEach(function(t){var parts=t.nodeValue.split(/(Hinge Care|The Joint Reset|Hinge App)/),f=document.createDocumentFragment();for(var i=0;i<parts.length;i++){var p=parts[i];if(i%2){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');var nx=parts[i+1]||'',tail=/^\s/.test(nx)?' ':'';sp.textContent=p+tail;if(tail)parts[i+1]=nx.replace(/^\s/,'');f.appendChild(sp)}else if(p)f.appendChild(document.createTextNode(p))}t.parentNode.replaceChild(f,t)});
     var d=document.createElement('div');d.id='google_translate_element';document.body.appendChild(d);
     window.hcGT=function(){try{new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element')}catch(e){}};
     var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=hcGT';s.async=true;document.body.appendChild(s);
     if(cur()==='ar')document.documentElement.setAttribute('lang','ar');
   }
-  /* PREVIEW GATE: only shows after visiting any page with ?langpreview (remove this block to go live) */
-  try{if(/[?&]langpreview/.test(location.search))localStorage.setItem('hcLangPreview','1')}catch(e){}
-  var on=false;try{on=localStorage.getItem('hcLangPreview')==='1'}catch(e){}
-  if(!on&&cur()==='en'){css.remove();return}
   function go(){build();translate()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
