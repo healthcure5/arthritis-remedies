@@ -637,3 +637,13 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .srcs-fold .sub{margin:4px 0 12px}
 .srcs-fold .srcs{margin-bottom:20px}
 .srcs-bottom .signoff{margin-top:22px}
+/* Dec 6: sources live in the footer, folded under one heading */
+.ft-src{margin:26px 0 8px;padding-top:18px;border-top:1px solid rgba(20,40,43,.12)}
+.ft-src>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.ft-src>summary::-webkit-details-marker{display:none}
+.ft-src>summary::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.ft-src[open]>summary::after{transform:rotate(-135deg)}
+.ft-src p{margin:6px 0 10px;font-size:15px;opacity:.8}
+.ft-src-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 24px}
+.ft-src-list a{font-size:15px;line-height:1.4;padding:6px 0}
+.signoff-s{padding-top:40px;padding-bottom:40px;text-align:center}

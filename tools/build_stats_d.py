@@ -200,7 +200,7 @@ src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=r
 src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
 src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
 if LIVE:
-    marker = '<section class="s"><div class="w"><h2>How Hinge Care helps with arthritis</h2>'
+    marker = '<section class="finale reveal">'
     assert src.count(marker) == 1
     js = v1["JS"]
     out = src.replace(marker, "<!--research-start-->" + SECTION + "<!--research-end-->\n" + marker)
@@ -209,7 +209,7 @@ if LIVE:
     (root / "index.html").write_text(out)
     print("live section added", len(out))
     raise SystemExit
-marker = '<section class="s"><div class="w"><h2>How Hinge Care helps with arthritis</h2>'
+marker = '<section class="finale reveal">'
 assert src.count(marker) == 1
 p = src.replace(marker, SECTION + marker)
 p = p.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)
