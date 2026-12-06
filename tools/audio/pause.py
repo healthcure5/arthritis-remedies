@@ -1,5 +1,9 @@
 import json,re,subprocess,sys
-def norm(s): return re.sub(r'[^a-z0-9 ]','',s.lower().replace('’',"'").replace("'",'')).split()
+import difflib
+NUM={'one':'1','two':'2','three':'3','four':'4','five':'5','six':'6','seven':'7','eight':'8'}
+def norm(s):
+    w=re.sub(r'[^a-z0-9 ]',' ',s.lower().replace('’','').replace("'",'')).split()
+    return [NUM.get(x,x) for x in w]
 H=json.load(open('heads_free.json'))
 def run(name,mp3):
     segs=json.load(open(mp3+'.json')); heads=H[name]; cuts=[]; si=0
@@ -9,7 +13,7 @@ def run(name,mp3):
             sw=norm(segs[j][2])
             # heading words appear at start of segment, or segment begins mid and contains them
             txt=' '.join(sw); key=' '.join(hw)
-            if txt.startswith(key) or (' '+key+' ') in (' '+txt+' ') and len(sw)<=len(hw)+8:
+            if txt.startswith(key) or difflib.SequenceMatcher(None,txt[:len(key)+2],key).ratio()>=0.8:
                 found=j;break
         if found is None: print('MISS',name,h); continue
         si=found+1
