@@ -30,8 +30,8 @@ _js = _js.replace("layout();addEventListener('resize',layout);",
   "")
 _js = _js.replace("layout();addEventListener('resize',layout);", "layout();addEventListener('resize',layout);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');", 1)
 _js = _js.replace("tagHv.textContent=", "if(FXH){FXH.textContent=Math.round(ang*180/Math.PI)+'\\u00b0';var b1=Math.atan2(H[1]-S[1],H[0]-S[0]),b2=Math.atan2(W[1]-S[1],W[0]-S[0]),sa=Math.abs(b1-b2);if(sa>Math.PI)sa=2*Math.PI-sa;FXS.textContent=Math.round(sa*180/Math.PI)+'\\u00b0'}tagHv.textContent=", 1)
-_js = _js.replace("c.setAttribute('r',i==3||i==0?11:8)", "c.setAttribute('r',i==3||i==0?5.5:4);c.setAttribute('class',i==3||i==0?'jk':'js')")
-_js = _js.replace("r.setAttribute('r',11);", "r.setAttribute('r',13);")
+_js = _js.replace("c.setAttribute('r',i==3||i==0?11:8)", "c.setAttribute('r',i==3||i==0?10:7);c.setAttribute('class',i==3||i==0?'jk':'js')")
+_js = _js.replace("r.setAttribute('r',11);", "r.setAttribute('r',10);")
 _js = _js.replace("rr=70", "rr=92")
 _js = _js.replace("var FXH=sec.querySelector('.hw-fix-hip b')", "var W2=document.createElementNS(NS,'path');W2.setAttribute('class','hw-wedge hw-wedge2');ov.insertBefore(W2,dots);var FXH=sec.querySelector('.hw-fix-hip b')", 1)
 _js = _js.replace("wedge.setAttribute('d',", "if(W2){var c1=Math.atan2(H[1]-S[1],H[0]-S[0]),c2=Math.atan2(W[1]-S[1],W[0]-S[0]),R2=78,cz=((H[0]-S[0])*(W[1]-S[1])-(H[1]-S[1])*(W[0]-S[0]))>0?1:0;W2.setAttribute('d','M'+S[0].toFixed(1)+','+S[1].toFixed(1)+' L'+(S[0]+R2*Math.cos(c1)).toFixed(1)+','+(S[1]+R2*Math.sin(c1)).toFixed(1)+' A'+R2+','+R2+' 0 0 '+cz+' '+(S[0]+R2*Math.cos(c2)).toFixed(1)+','+(S[1]+R2*Math.sin(c2)).toFixed(1)+' Z')}wedge.setAttribute('d',", 1)
@@ -54,6 +54,20 @@ figure = figure.replace('<div class="hw-chip">', '<div class="hw-fix hw-fix-sh" 
 assert "hw-fix-hip" in figure
 figure = re.sub(r"<figcaption>.*?</figcaption>", "", figure, flags=re.S)  # Dec 6: caption removed on request
 stats = vs["STATS"].replace("rs-count", "hw-count")
+
+# Dec 6: stats redone as real charts on a deep teal panel
+stats = """<div class="sx"><div class="sx-viz" aria-hidden="true"><svg viewBox="0 0 220 120"><defs><linearGradient id="sxg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FD1CF" stop-opacity=".45"/><stop offset="1" stop-color="#7FD1CF" stop-opacity="0"/></linearGradient></defs><line class="sx-base" x1="8" y1="100" x2="212" y2="100"/><path class="sx-area" d="M14 79 L110 46 L110 100 L14 100Z"/><path class="sx-ln" pathLength="1" d="M14 79 L110 46"/><path class="sx-ln sx-proj" d="M110 46 L206 12"/><circle class="sx-pt" cx="14" cy="79" r="4"/><circle class="sx-pt" cx="110" cy="46" r="5"/><circle class="sx-pt sx-pt2" cx="206" cy="12" r="4"/><text x="14" y="116">1990</text><text x="110" y="116">2020</text><text x="206" y="116">2050</text></svg></div>
+<p class="sx-big"><span class="hw-count" data-to="595">595</span><span class="sx-u"> million</span></p>
+<p class="sx-txt">people around the world had osteoarthritis in 2020, the most common kind. Researchers expect close to 1 billion by 2050.</p></div>
+<div class="sx"><div class="sx-viz" aria-hidden="true"><svg viewBox="0 0 220 120"><circle class="sx-trk" cx="110" cy="58" r="44"/><circle class="sx-arc" cx="110" cy="58" r="44" pathLength="100" transform="rotate(-90 110 58)"/><text class="sx-mid" x="110" y="56">1 in 5</text><text class="sx-mid2" x="110" y="74">US adults</text></svg></div>
+<p class="sx-big"><span class="hw-count" data-to="21.3" data-dec="1">21.3</span><span class="sx-u">%</span></p>
+<p class="sx-txt">of US adults have been told by a doctor they have arthritis. You're far from the only one.</p></div>
+<div class="sx"><div class="sx-viz sx-bars" aria-hidden="true"><div class="sx-row"><span>With the program</span><b>39%</b><i style="--w:39%"></i></div><div class="sx-row sx-off"><span>Without it</span><b>27%</b><i style="--w:27%"></i></div></div>
+<p class="sx-big"><span class="hw-count" data-to="39">39</span><span class="sx-u">%</span></p>
+<p class="sx-txt">of 7,603 people with knee arthritis had a clear drop in pain a year after an 8-week exercise and education program. Among similar people who didn't take part, it was 27%.</p></div>
+<div class="sx"><div class="sx-viz sx-cols" aria-hidden="true"><div class="sx-col sx-off"><i style="--h:100%"></i><span>Inactive</span></div><div class="sx-col"><i style="--h:60%"></i><span>Active</span></div><em>pain level</em></div>
+<p class="sx-big"><span class="sx-pre">about </span><span class="hw-count" data-to="40">40</span><span class="sx-u">%</span></p>
+<p class="sx-txt">less pain and better movement. That's what the CDC says adults with arthritis can get from staying physically active.</p></div>"""
 
 SECTION = f'''<section class="hw rs rs-d" id="research" aria-labelledby="rs-h"><div class="w">
 <div class="rs-d-head">{vs["HEAD"]}</div>
@@ -97,12 +111,46 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .hw-path,.rs-d .hw-dots .ring{display:none!important}
 .rs-d .hw-dots circle{fill:#fff;stroke:rgba(12,34,38,.55);stroke-width:1.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
 .rs-d .hw-wedge{fill:rgba(255,255,255,.14);stroke:rgba(255,255,255,.92);stroke-width:1.5;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
-.rs-d .hw-bone{display:inline;stroke:rgba(255,255,255,.8);stroke-width:2;filter:drop-shadow(0 0 2px rgba(0,0,0,.55))}
-.rs-d .hw-arm{stroke:rgba(255,255,255,.8)}
-.rs-d .hw-dots circle{fill:#fff;stroke:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}
-.rs-d .hw-dots circle.js{fill:rgba(255,255,255,.95)}
-.rs-d .hw-dots .ring:not(.d2){display:inline!important;fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.9);stroke-width:1.5;animation:none;filter:none}
-.rs-d .hw-wedge{fill:rgba(255,255,255,.1)!important;stroke:#fff!important;stroke-width:2.25!important;stroke-linecap:round}
+.rs-d .hw-bone{display:inline;stroke:#F6DDB4;stroke-width:3.5;filter:drop-shadow(0 0 3px rgba(0,0,0,.45))}
+.rs-d .hw-arm{stroke:#F6DDB4}
+.rs-d .hw-dots circle{fill:#fff;stroke:#2E7D80;stroke-width:3.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+.rs-d .hw-dots circle.js{stroke-width:3}
+.rs-d .hw-dots .ring{display:inline!important;fill:none;stroke:#fff;stroke-width:2;filter:none}
+.rs-d .hw-wedge{fill:rgba(246,221,180,.42)!important;stroke:#F6DDB4!important;stroke-width:2.5!important;stroke-linejoin:round;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+.rs-d .hw-stats.rs-d-grid{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% 0%,rgba(127,209,207,.22),rgba(127,209,207,0) 55%),radial-gradient(90% 80% at 0% 100%,rgba(246,221,180,.14),rgba(246,221,180,0) 60%),#06343D;border-radius:28px;padding:30px;gap:14px;box-shadow:0 24px 60px rgba(6,52,61,.28);color:#fff}
+.sx{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:22px 22px 24px;min-width:0}
+.sx-viz{height:124px;margin-bottom:14px}
+.sx-viz svg{width:100%;height:100%;overflow:visible}
+.sx-viz text{fill:rgba(255,255,255,.62);font:600 11px "Plus Jakarta Sans",Inter,sans-serif;text-anchor:middle}
+.sx-base{stroke:rgba(255,255,255,.18);stroke-width:1}
+.sx-area{fill:url(#sxg);opacity:0;transition:opacity 1s .9s}
+.sx-ln{fill:none;stroke:#7FD1CF;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s cubic-bezier(.3,.7,.2,1) .2s}
+.sx-proj{stroke:#F6DDB4;stroke-dasharray:3 7;stroke-dashoffset:0;opacity:0;transition:opacity .8s 1.3s}
+.sx-pt{fill:#06343D;stroke:#7FD1CF;stroke-width:2.5;opacity:0;transition:opacity .4s .3s}.sx-pt2{stroke:#F6DDB4;transition-delay:1.7s}
+.sx-trk,.sx-arc{fill:none;stroke-width:11}.sx-trk{stroke:rgba(255,255,255,.1)}
+.sx-arc{stroke:#7FD1CF;stroke-linecap:round;stroke-dasharray:0 100;transition:stroke-dasharray 1.6s cubic-bezier(.3,.7,.2,1) .3s}
+.sx-viz .sx-mid{fill:#fff;font:800 19px "Plus Jakarta Sans",Inter,sans-serif}.sx-viz .sx-mid2{font-size:10.5px}
+.sx-bars{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.sx-row{display:grid;grid-template-columns:1fr auto;row-gap:7px;font:600 13px "Plus Jakarta Sans",Inter,sans-serif;color:rgba(255,255,255,.82)}
+.sx-row b{color:#fff;font-weight:800}
+.sx-row i{grid-column:1/-1;display:block;height:12px;border-radius:99px;background:linear-gradient(90deg,rgba(255,255,255,.1),rgba(255,255,255,.1));position:relative;overflow:hidden}
+.sx-row i::after{content:"";position:absolute;inset:0 auto 0 0;width:0;border-radius:99px;background:#7FD1CF;transition:width 1.4s cubic-bezier(.3,.7,.2,1) .3s}
+.sx-off i::after{background:rgba(246,221,180,.55);transition-delay:.55s}
+.sx-cols{display:flex;align-items:flex-end;justify-content:center;gap:28px;position:relative;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.18)}
+.sx-col{position:relative;width:46px;height:100px;display:flex;align-items:flex-end}
+.sx-col i{display:block;width:100%;height:0;border-radius:10px 10px 4px 4px;background:#7FD1CF;transition:height 1.4s cubic-bezier(.3,.7,.2,1) .5s}
+.sx-col.sx-off i{background:rgba(246,221,180,.55);transition-delay:.2s}
+.sx-col span{position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);font:600 11px "Plus Jakarta Sans",Inter,sans-serif;color:rgba(255,255,255,.62);white-space:nowrap}
+.sx-cols em{position:absolute;right:0;top:0;font:600 11px "Plus Jakarta Sans",Inter,sans-serif;font-style:normal;color:rgba(255,255,255,.5)}
+.sx-big{margin:4px 0 8px;font:800 clamp(38px,3.6vw,50px)/1 "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
+.sx-u{font-size:.5em;letter-spacing:0;color:#7FD1CF;margin-left:2px}.sx-pre{font-size:.38em;font-weight:700;letter-spacing:0;color:rgba(255,255,255,.7)}
+.sx-txt{margin:0;color:rgba(255,255,255,.8);font-size:16px;line-height:1.55}
+.hw.on .sx-area{opacity:1}.hw.on .sx-ln{stroke-dashoffset:0}.hw.on .sx-proj,.hw.on .sx-pt{opacity:1}
+.hw.on .sx-arc{stroke-dasharray:21.3 100}.hw.on .sx-row i::after{width:var(--w)}.hw.on .sx-col i{height:var(--h)}
+.no-js .sx-area,.no-js .sx-proj,.no-js .sx-pt{opacity:1}
+@media (prefers-reduced-motion:reduce){.sx *{transition:none!important}}
+@media (max-width:1100px){.rs-d .hw-stats.rs-d-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.rs-d .hw-stats.rs-d-grid{grid-template-columns:1fr;padding:16px;border-radius:22px}.sx{padding:18px}.sx-viz{height:112px}}
 .hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
 .hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
 .hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
