@@ -1,6 +1,6 @@
 # Hingewell answer guide: the facts the email assistant (and the old website chat box) answer from.
 #
-# This file is PUBLIC (myhingecare.com/assistant/answers.json). Never put member-only links here:
+# This file is PUBLIC (hingewellco.com/assistant/answers.json). Never put member-only links here:
 # the book reader, the Club library, My Plan or anything else people pay for. Those links live
 # only in the private scheduled-task instructions, and go out only after the assistant has
 # checked the person really bought.
@@ -18,7 +18,7 @@
 #   doubt  for worried or skeptical questions: the doubt to name out loud, kindly, before answering.
 import json, pathlib
 
-S = "https://myhingecare.com"
+S = "https://hingewellco.com"
 W = "https://whop.com/hingecare"
 
 A = [
@@ -27,7 +27,7 @@ dict(id="free-book-missing", cat="Getting your things", kind="simple",
  q="I signed up but didn't get my free book",
  keys="free book free guide didn't get never got not arrived missing signed up where is my book guide email 7 bad habits download pdf",
  wants="their free book open in the next two minutes, without hunting",
- a=f"The free book usually arrives within a few minutes from arthritis@myhingecare.com, sender name Hingewell. It often lands in Promotions or Spam, so search the inbox for \"Hingewell\". They can also open it straight away: 7 Bad Habits for Arthritis at {S}/guide-files/7-bad-habits-that-keep-you-stuck.pdf, or with bigger text at {S}/read/7-bad-habits.html. The other two free books: 7 Things Not to Buy for Arthritis ({S}/free-guide-money.html) and 7 Well-Meant Mistakes with a Parent Who Has Arthritis ({S}/free-guide-parent.html).",
+ a=f"The free book usually arrives within a few minutes from arthritis@hingewellco.com, sender name Hingewell. It often lands in Promotions or Spam, so search the inbox for \"Hingewell\". They can also open it straight away: 7 Bad Habits for Arthritis at {S}/guide-files/7-bad-habits-that-keep-you-stuck.pdf, or with bigger text at {S}/read/7-bad-habits.html. The other two free books: 7 Things Not to Buy for Arthritis ({S}/free-guide-money.html) and 7 Well-Meant Mistakes with a Parent Who Has Arthritis ({S}/free-guide-parent.html).",
  next="Will I keep getting emails? Yes, a few short ones with easy things to try, and every one has a one-tap Unsubscribe link."),
 dict(id="book-access", cat="Getting your things", kind="simple", verify=True,
  q="I bought The Joint Reset. Where is it?",
@@ -107,7 +107,7 @@ dict(id="pay-methods", cat="Prices and choosing", kind="simple",
  q="How can I pay?",
  keys="pay payment card credit debit apple pay google pay paypal checkout",
  wants="to pay the way they're comfortable with",
- a="Card, Apple Pay or Google Pay at checkout on myhingecare.com. The payment box is run by Whop.",
+ a="Card, Apple Pay or Google Pay at checkout on hingewellco.com. The payment box is run by Whop.",
  next="Is it safe? The card details go to Whop's checkout, not to us."),
 dict(id="club", cat="Prices and choosing", kind="simple",
  q="What is the Club?",
@@ -169,7 +169,7 @@ dict(id="reply-time", cat="Refunds and account", kind="simple",
  q="How do I reach a person?",
  keys="talk to a person human someone contact email phone reply how long speak",
  wants="to know a real person will read it and answer soon",
- a=f"Write to arthritis@myhingecare.com or use the contact page ({S}/contact.html). A real person reads every note and replies within one day. There's no phone line.",
+ a=f"Write to arthritis@hingewellco.com or use the contact page ({S}/contact.html). A real person reads every note and replies within one day. There's no phone line.",
  next="Can I reply to any of your emails? Yes, replies come to the same place."),
 
 # ---------- Arthritis questions ----------
@@ -314,7 +314,7 @@ dict(id="ask-question", cat="Prices and choosing", kind="simple",
  q="How do I ask you a question as a Club member?",
  keys="ask Hingewell ask andre question club member library form send question",
  wants="their own question answered by a real person",
- a="Club members send questions from the Ask Hingewell form in their members' library (the link is in the Club welcome email). Anyone can also write to arthritis@myhingecare.com.",
+ a="Club members send questions from the Ask Hingewell form in their members' library (the link is in the Club welcome email). Anyone can also write to arthritis@hingewellco.com.",
  next="How soon will I hear back? A person answers in writing."),
 dict(id="cure", cat="Arthritis questions", kind="care",
  q="Can arthritis go away?",

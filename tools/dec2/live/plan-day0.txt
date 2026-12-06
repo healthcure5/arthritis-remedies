@@ -10,6 +10,6 @@ Some days you'll do all three. Some days one. Both count.
 
 Andre
 
-Open My Plan: https://myhingecare.com/my-plan/
+Open My Plan: https://hingewellco.com/my-plan/
 
 Unsubscribe: {$unsubscribe}

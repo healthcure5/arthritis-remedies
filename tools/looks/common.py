@@ -57,7 +57,7 @@ FOOT_NOTE = "For general wellness, not medical advice. Check with your doctor be
 def form(cls="sign"):
     return f'''<form class="{cls}" method="POST" action="https://hinge-forms.cgmandre.workers.dev" autocomplete="on">
 <p class="lbl">Start free with our book, 7 Bad Habits for Arthritis</p>
-<input type="hidden" name="_next" value="https://myhingecare.com/thank-you-book.html"><input type="hidden" name="_subject" value="New signup for the free 7 Bad Habits for Arthritis guide"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="Wants tips by email" value="Yes"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+<input type="hidden" name="_next" value="https://hingewellco.com/thank-you-book.html"><input type="hidden" name="_subject" value="New signup for the free 7 Bad Habits for Arthritis guide"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="Wants tips by email" value="Yes"><input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 <div class="row"><label class="vh" for="fn-{cls}">First name</label><input id="fn-{cls}" name="First name" type="text" autocomplete="given-name" placeholder="First name" required><label class="vh" for="em-{cls}">Email address</label><input id="em-{cls}" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Email address" required><button type="submit">Send me the free book</button></div>
 <p class="fine">We'll send the book and joint-care tips. Unsubscribe any time. <a href="privacy.html">Privacy</a></p>
 </form>'''

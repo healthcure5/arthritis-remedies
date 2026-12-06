@@ -9,7 +9,7 @@ import json, html, glob, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 HERE = os.path.join(ROOT, 'tools', 'club')
 LIB_DIR = 'club-members-11d834b9'
-LIB_URL = 'https://myhingecare.com/' + LIB_DIR + '/'
+LIB_URL = 'https://hingewellco.com/' + LIB_DIR + '/'
 FORM = 'https://hinge-forms.cgmandre.workers.dev'
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -193,10 +193,10 @@ def shell(pre, label, title, body):
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head><body style="margin:0;padding:0;background:#FFFFFF">'
             '<div style="display:none;max-height:0;overflow:hidden;opacity:0">%s</div><table role="presentation" width="100%%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 22px 34px">'
             '<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%%;max-width:600px"><tr><td>'
-            '<p style="margin:0 0 22px"><img src="https://myhingecare.com/images/email/banner-armchair.jpg" width="600" alt="A cozy armchair with a blanket, a cup of tea and a book" style="display:block;width:100%%;max-width:600px;height:auto;border-radius:12px"></p>'
+            '<p style="margin:0 0 22px"><img src="https://hingewellco.com/images/email/banner-armchair.jpg" width="600" alt="A cozy armchair with a blanket, a cup of tea and a book" style="display:block;width:100%%;max-width:600px;height:auto;border-radius:12px"></p>'
             '<p style="font:bold 15px/20px Arial,Helvetica,sans-serif;color:#1F3A27;margin:0">THE HINGEWELL CLUB</p><p style="font:14px/20px Arial,Helvetica,sans-serif;color:#555;margin:0 0 20px">%s</p>'
             '<p style="font:bold 25px/32px Arial,Helvetica,sans-serif;color:#000;margin:0 0 24px">%s</p>%s'
-            '<img src="https://myhingecare.com/images/email/signature-andre.png" width="170" alt="Andre" style="display:block;width:170px;height:auto;border:0;margin:0 0 26px">'
+            '<img src="https://hingewellco.com/images/email/signature-andre.png" width="170" alt="Andre" style="display:block;width:170px;height:auto;border:0;margin:0 0 26px">'
             '<div style="border-top:1px solid #DDD;margin:8px 0 16px"></div><p style="font:12px/19px Arial,Helvetica,sans-serif;color:#555;margin:0;text-align:center">'
             'This is general information, not personal medical advice. Check with your doctor before you try anything new.<br><br>'
             'You\'re receiving this because you\'re a member of the Hingewell Club. Need a break? Reply PAUSE and we\'ll hold your spot.<br><a href="{$unsubscribe}" style="color:#555">Unsubscribe</a></p>'

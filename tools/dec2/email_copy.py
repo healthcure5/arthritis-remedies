@@ -238,7 +238,7 @@ add('challenge-5', 'Day 5, morning', 'Reader who did the week. Feeling: pride, t
  + p("Think about the first morning, before the glass of water. Then think about this one. Only you know the difference, and whatever it is, you made it.")
  + p("Here's what usually happens next. The week ends, nobody checks in, and by an ordinary Tuesday the four mornings have slipped away. The Hingewell Program is there for that Tuesday, and the mornings after it.")
  + ul(["Mornings that start with moving instead of waiting.", "Help for your kind of arthritis, so you can stop trying everything.", "A bad day that stays one day.", "Your own numbers showing things getting easier."])
- + p("It's $97, paid once, or $77 if you own The Joint Reset. About $4 a lesson, and yours to keep. Try it for 30 days, and if it isn't right, write to arthritis@myhingecare.com for a refund. Nothing renews.")
+ + p("It's $97, paid once, or $77 if you own The Joint Reset. About $4 a lesson, and yours to keep. Try it for 30 days, and if it isn't right, write to arthritis@hingewellco.com for a refund. Nothing renews.")
  + p("It's for you if you'd like someone walking with you each morning. If this week gave you what you needed, that's a good answer too. Keep the four mornings either way.")
  + sign('Andre') + rule() + btn('See the Hingewell Program', '#'), CH, 'New subject. New bullets. Button at the bottom.')
 add('challenge-6', 'Day 7, only to people who clicked', 'Reader still deciding. Feeling: no pressure.',

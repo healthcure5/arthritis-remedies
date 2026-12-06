@@ -38,13 +38,13 @@ def money_age(h, p):
 def mornings_redirect(h, p):
     # graphic-designing: no dead ends. This old link led to the retired gift page in the old look.
     h = h.replace('url=shop/index.html', 'url=club-gift.html').replace('href="shop/index.html"', 'href="club-gift.html"')
-    return h.replace('https://myhingecare.com/shop/index.html', 'https://myhingecare.com/club-gift.html')
+    return h.replace('https://hingewellco.com/shop/index.html', 'https://hingewellco.com/club-gift.html')
 
 @edit('whop.html')
 def whop_redirect(h, p):
     h = h.replace('url=shop/index.html', 'url=index.html#shop').replace('href="shop/index.html"', 'href="index.html#shop"')
     h = h.replace('Our store has moved.', 'Everything we offer is on the home page.')
-    return h.replace('https://myhingecare.com/shop/index.html', 'https://myhingecare.com/')
+    return h.replace('https://hingewellco.com/shop/index.html', 'https://hingewellco.com/')
 
 @edit('shop/checkout.html')
 def checkout_nav(h, p):

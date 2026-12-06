@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ns = {'__file__': os.path.join(HERE, 'email_previews.py')}
 src = open(os.path.join(HERE, 'email_previews.py'), encoding='utf-8').read().replace('\nmain()', '\n')
 exec(src, ns)
-E = ns['E']; S = 'https://myhingecare.com'
+E = ns['E']; S = 'https://hingewellco.com'
 OUT = os.path.join(HERE, 'live'); os.makedirs(OUT, exist_ok=True)
 
 L = {  # links, in the order the '#' links appear in each email

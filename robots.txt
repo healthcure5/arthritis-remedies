@@ -7,4 +7,4 @@ Disallow: /guide-files/
 Disallow: /read/
 Disallow: /t/
 
-Sitemap: https://myhingecare.com/sitemap.xml
+Sitemap: https://hingewellco.com/sitemap.xml

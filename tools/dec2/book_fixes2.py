@@ -50,7 +50,7 @@ R = [
 ("<p>Barbara O'Neill isn't the only person with a following for natural arthritis care.", "<p>Plenty of people have a following for natural arthritis care."),
 ("Some talks suggest up to 8,000 mg a day.", "You may hear advice to take up to 8,000 mg a day."),
 ("<p><b>One couple's story.</b> A couple in their late sixties,", "<p><b>A story we know.</b> We heard of a couple in their late sixties,"),
-("<p><b>Not ready for the Program?</b>", "<p><b>Want company month after month?</b> The Hingewell Club takes one part of arthritis life each month, like stiff hands or sore knees, and sends you one email every Sunday with small steps for the week. It's $9 a month, and you can cancel any time. myhingecare.com/club.html</p><p><b>Not ready for the Program?</b>"),
+("<p><b>Not ready for the Program?</b>", "<p><b>Want company month after month?</b> The Hingewell Club takes one part of arthritis life each month, like stiff hands or sore knees, and sends you one email every Sunday with small steps for the week. It's $9 a month, and you can cancel any time. hingewellco.com/club.html</p><p><b>Not ready for the Program?</b>"),
 ]
 for a, b in R: rep(a, b)
 cut(r"<li>Barbara O'Neill, \"Natural Remedies for Arthritis\".*?</li>")

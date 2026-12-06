@@ -52,7 +52,7 @@ about = '''<section class="body" style="max-width:760px;margin:0 auto 40px;paddi
 <h2>Talk to us</h2>
 <p>Questions or corrections are welcome at <a href="contact.html">our contact page</a>. If a fact on a page looks wrong, tell us and we will check the source.</p>
 </section>'''
-ld2 = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"Organization","name":"Hingewell","url":SITE+"/","email":"arthritis@myhingecare.com","logo":SITE+"/brand/icon-512.png"}) + '</script>'
+ld2 = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"Organization","name":"Hingewell","url":SITE+"/","email":"arthritis@hingewellco.com","logo":SITE+"/brand/icon-512.png"}) + '</script>'
 open(f'{ROOT}/about-hinge-care.html','w',encoding='utf-8').write(shell('about-hinge-care','About Hingewell: Plain Help for Arthritis','About Hingewell, a plain-spoken arthritis help site: free guides, a free 5-day challenge, a large-print book, a membership and a small live group.','About Hingewell','Plain-spoken, sourced help for people with arthritis and the families who care about them.',about,ld2))
 # --- articles.html list
 t = open(f'{ROOT}/articles.html',encoding='utf-8').read()
