@@ -17,7 +17,12 @@ def load(name):
 
 
 v1 = load("build_preview_stats_v1.py")
-_js = v1["JS"]
+import json as _j
+_old = _j.dumps(_j.loads((tools / "hinge_track_v1.json").read_text()), separators=(",", ":"))
+_new = _j.dumps(_j.loads((tools / "hinge_track_v2.json").read_text()), separators=(",", ":"))
+assert _old in v1["JS"]
+_js = v1["JS"].replace(_old, _new).replace("VW=1366", "VW=1280")
+_js = _js.replace("TK=w<520?1.55:1;", "TK=w<520?1.55:(w>900?.72:1);")
 _js = _js.replace("layout();addEventListener('resize',layout);",
   "layout();addEventListener('resize',layout);"
   "[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);"
@@ -31,7 +36,13 @@ v1["JS"] = _js
 vs = load("build_stats_versions.py")
 
 figure = re.search(r'<figure class="hw-stage">.*?</figure>', v1["SECTION"], re.S).group(0)
-figure = figure.replace('data-crop="18,92,8,100"', 'data-crop="8,98,14,100"')
+figure = figure.replace('data-crop="18,92,8,100"', 'data-crop="22,100,0,100"').replace('data-crop-sm="30,90,10,98"', 'data-crop-sm="26,96,0,100"')
+# Dec 6: younger person (Pexels 9001922), new hand-checked joint track
+figure = figure.replace("/images/stretch-reach-poster.webp", "/images/forward-reach-poster.webp")
+figure = figure.replace("https://videos.pexels.com/video-files/6974977/6974977-hd_1366_720_25fps.mp4", "https://videos.pexels.com/video-files/9001922/9001922-hd_1280_720_25fps.mp4")
+figure = figure.replace("https://videos.pexels.com/video-files/6974977/6974977-sd_960_506_25fps.mp4", "https://videos.pexels.com/video-files/9001922/9001922-sd_960_540_25fps.mp4")
+figure = figure.replace('viewBox="0 0 1366 720"', 'viewBox="0 0 1280 720"')
+assert "9001922-sd_960_540" in figure and "9001922-hd" in figure
 figure = figure.replace("An example of one slow, gentle stretch.", "One slow, gentle stretch.")
 figure = figure.replace('<div class="hw-chip">', '<div class="hw-fix hw-fix-sh" aria-hidden="true"><span>Shoulder</span><b>0\u00b0</b></div><div class="hw-fix hw-fix-hip" aria-hidden="true"><span>Hip hinge</span><b>0\u00b0</b></div><div class="hw-chip">', 1)
 assert "hw-fix-hip" in figure
@@ -87,7 +98,7 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d-head{max-width:820px}
 .rs-d h2{font-size:clamp(32px,4vw,52px)}
 .rs-d .hw-stage{margin:44px 0 0}
-.rs-d .hw-frame{aspect-ratio:1229/619;border-radius:28px;box-shadow:0 30px 70px rgba(90,60,30,.2)}
+.rs-d .hw-frame{aspect-ratio:998/720;border-radius:28px;box-shadow:0 30px 70px rgba(90,60,30,.2)}
 .rs-d .hw-frame::after{background:linear-gradient(180deg,rgba(43,38,32,.18),rgba(43,38,32,0) 25%,rgba(43,38,32,0) 75%,rgba(43,38,32,.3))}
 .rs-d .hw-stage figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--muted)}
 .rs-d-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
@@ -101,7 +112,7 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .rs-txt{font-size:16.5px}
 .rs-d-foot{max-width:760px;margin-top:44px}
 @media (max-width:1000px){.rs-d-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:900px){.rs-d .hw-frame{aspect-ratio:792/634;border-radius:20px}}
+@media (max-width:900px){.rs-d .hw-frame{aspect-ratio:896/720;border-radius:20px}}
 @media (max-width:640px){
 .rs-d{padding:64px 0}
 .rs-d .hw-stage{margin-top:28px}
