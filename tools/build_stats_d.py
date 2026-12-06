@@ -41,7 +41,7 @@ SECTION = f'''<section class="hw rs rs-d" id="research" aria-labelledby="rs-h"><
 <div class="rs-d-head">{vs["HEAD"]}</div>
 {figure}
 <div class="hw-stats rs-d-grid">{stats}</div>
-<div class="rs-d-foot">{vs["NOTE"]}</div>
+<div class="rs-d-foot">{vs["NOTE"].split('<p class="rs-src">')[0]}</div>
 </div></section>
 '''
 
