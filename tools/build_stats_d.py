@@ -166,6 +166,18 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .sx-col span,.rs-d .sx-cols em{color:#4A5F62}
 .rs-d .sx-big{color:#0F3A40}.rs-d .sx-u{color:#2E7D80}.rs-d .sx-pre{color:#4A5F62}
 .rs-d .sx-txt{color:#3C5154}
+.rs-d{--bg:#EEF6F5;background:radial-gradient(900px 420px at 15% 0%,rgba(127,209,207,.28),transparent 60%),radial-gradient(800px 380px at 100% 100%,rgba(46,125,128,.14),transparent 60%),linear-gradient(180deg,#F4FAF9 0%,#E9F3F1 100%)!important}
+.rs-d::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(46,125,128,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(46,125,128,.07) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent);pointer-events:none}
+.rs-d>*{position:relative}
+.rs-d .hw-frame{border-radius:14px!important;box-shadow:0 30px 70px -30px rgba(6,52,61,.45)!important}
+.rs-d .hw-stats.rs-d-grid{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;margin-top:40px;gap:18px!important}
+.rs-d .sx{border-radius:12px!important;background:rgba(255,255,255,.82)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(46,125,128,.2)!important;position:relative;overflow:hidden;box-shadow:0 14px 34px -24px rgba(6,52,61,.5)!important;transition:transform .3s ease,box-shadow .3s ease}
+.rs-d .sx::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1E6670,#5FD3C9)}
+.rs-d .sx:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(6,52,61,.55)!important}
+.rs-d .sx-big{background:linear-gradient(120deg,#0F3A40 10%,#2E7D80 70%,#3FB6AC 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;font-size:clamp(42px,4vw,58px)!important}
+.rs-d .sx-big .sx-u,.rs-d .sx-big .sx-pre{-webkit-text-fill-color:currentColor}
+.rs-d .sx-big .sx-u{color:#2E7D80}.rs-d .sx-big .sx-pre{color:#4A5F62}
+@media (prefers-reduced-motion:reduce){.rs-d .sx{transition:none}}
 .hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
 .hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
 .hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
@@ -215,16 +227,16 @@ src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=r
 src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
 src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
 if LIVE:
-    marker = '<section class="finale reveal">'
+    marker = '<div class="wide hasvid reveal">'
     assert src.count(marker) == 1
     js = v1["JS"]
-    out = src.replace(marker, "<!--research-start-->" + SECTION + "<!--research-end-->\n" + marker)
+    out = src.replace(marker, "<!--research-start--></div></section>" + SECTION + "<section class=\"s alt club-band\"><div class=\"w\"><!--research-end-->\n" + marker)
     out = out.replace("</head>", "<!--research-css--><style>" + CSS + "</style><!--/research-css-->\n</head>", 1)
     out = out.replace("</body>", "<!--research-js-->" + js + "<!--/research-js-->\n</body>", 1)
     (root / "index.html").write_text(out)
     print("live section added", len(out))
     raise SystemExit
-marker = '<section class="finale reveal">'
+marker = '<div class="wide hasvid reveal">'
 assert src.count(marker) == 1
 p = src.replace(marker, SECTION + marker)
 p = p.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)
