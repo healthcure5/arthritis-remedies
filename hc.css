@@ -652,3 +652,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 .stick.on{opacity:1;visibility:visible;transform:none;transition:opacity .25s ease,transform .25s ease,visibility 0s}
 .hd.over.solid{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(250,250,247,.98)!important}
 @media (prefers-reduced-motion:reduce){.stick{transition:none}}
+/* Dec 6: audiobook tag on the cover and badge under it match the "+ audiobook" ring */
+.audc .aud-tag,.card .aud-badge,p.aud-badge{background:#F6DDB4!important;color:#06343D!important;box-shadow:0 0 0 3px rgba(255,255,255,.95),0 6px 14px rgba(0,0,0,.18)!important;font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif!important;font-weight:800!important}
+p.aud-badge{display:inline-flex;align-items:center;gap:7px;padding:7px 13px 7px 10px;border-radius:999px;font-size:14px;margin:4px 0 12px;white-space:nowrap}
+p.aud-badge svg{width:16px;height:16px;flex:0 0 auto}
