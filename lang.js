@@ -46,6 +46,8 @@
       var t=el.textContent.replace(/\s+/g,' ').trim();if(!t||!map[t])continue;
       var p=el.parentElement&&el.parentElement.closest('p,li,td,h1,h2,h3');if(p&&p!==el&&p.textContent.replace(/\s+/g,' ').trim()!==t)continue;
       el.textContent=map[t];el.classList.add('notranslate');el.setAttribute('translate','no');el.setAttribute('lang',code)}
+    var hs=document.body.querySelectorAll('h1,h2,h3');var squash={};for(var key in map)squash[key.replace(/\s+/g,'')]=map[key];
+    for(var y=0;y<hs.length;y++){var h=hs[y];if(!h.children.length||h.closest('.notranslate'))continue;var q=h.textContent.replace(/\s+/g,'');if(squash[q]){h.textContent=squash[q];h.classList.add('notranslate');h.setAttribute('translate','no');h.setAttribute('lang',code)}}
   }
   function build(){
     if(document.querySelector('.hl-wrap'))return;
