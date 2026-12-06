@@ -576,7 +576,7 @@ main .hero .btns .b3,main .hero .btns .b3:hover{background:transparent!important
 .js .finale.in .rush .w4 svg{animation:hcflow 78s linear 3.4s infinite reverse}
 /* keep the wave shape on phones and tablets the same as on a computer (a little longer on phones) */
 @media (max-width:1100px){.finale .rush .wv svg{width:max(200%,3600px)}}
-@media (max-width:760px){.finale .rush .wv svg{width:4200px}.finale .rush{height:min(300px,62%)}}
+@media (max-width:760px){.finale .rush .wv svg{width:3000px}.finale .rush{height:min(340px,74%)}}
 /* cross-device hardening (Dec 6): same look on Android, iPhone and small phones */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{overflow-x:clip}
