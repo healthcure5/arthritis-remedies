@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Narrator voices</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, plain, for picking a narrator
+   IDEA a radio dial card rack, one colored tab per voice
+   PICTURE the colored grid itself
+   COLOUR letter hue per card, blue men, rose women
+   LAYOUT filters on top, then letter groups */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#14161a);--ink:light-dark(#1b1d22,#eef0f3);--mut:light-dark(#5b6170,#a9b0bd);--card:light-dark(#fff,#1d2026)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+.band{padding:24px max(4vw,16px);max-width:1240px;margin:auto}h1{font-size:34px;line-height:1.1;margin:0 0 8px}
+p{margin:0 0 10px;color:var(--mut);max-width:68ch}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.f button{font:inherit;min-height:44px;padding:0 18px;border-radius:22px;border:2px solid var(--mut);background:none;color:var(--ink);cursor:pointer}
+.f button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h2{font-size:22px;margin:22px 0 8px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.c{background:var(--card);border-radius:12px;border-left:10px solid hsl(var(--h) 65% 50%);padding:10px 12px;box-shadow:0 1px 3px #0002;display:flex;flex-direction:column;gap:6px}
+.c b{font-size:19px}.t{font-size:14px;font-weight:700;padding:2px 8px;border-radius:10px;align-self:flex-start}
+.m .t{background:#d7e6ff;color:#123d8c}.fe .t{background:#ffdbe6;color:#8a1240}.un .t{background:#e6e1f7;color:#3d2a8a}
+.p{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:22px;background:hsl(var(--h) 65% 42%);color:#fff;text-decoration:none;font-weight:700}
+.w{min-height:44px;display:flex;align-items:center;color:var(--mut);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="band">
+<h1>Pick your narrator</h1>
+<p>Every voice reads the same line: "Hi, I'm reading The Joint Reset. Your mornings can get easier, one small step at a time. Let's start today."</p>
+<p>Tap a colored Play button. The clip opens and plays in your browser. Come back here for the next one. Each letter of the alphabet has its own color. Blue tag means a man's voice, pink means a woman's. I guessed these from the names, so trust your ears.</p>
+<p><b>__DONE__ voices ready to play.</b> Cody wouldn't record, so he's left off.</p>
+<div class="f" role="group" aria-label="Filter"><button data-k="all" aria-pressed="true">All</button><button data-k="m" aria-pressed="false">Men</button><button data-k="f" aria-pressed="false">Women</button><button data-k="r" aria-pressed="false">Ready only</button></div>
+<div id="out"></div></div>
+<script>{const V=__DATA__;const out=document.getElementById('out');let k='all';
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const draw=()=>{const L={};V.filter(v=>k=='all'||(k=='r'?v.u:v.g==k||(k=='f'&&v.g=='u'))).forEach(v=>(L[v.n[0]]=L[v.n[0]]||[]).push(v));
+out.innerHTML=Object.keys(L).map(l=>`<h2>${l}</h2><div class="g">${L[l].map(v=>`<div class="c ${v.g=='m'?'m':v.g=='f'?'fe':'un'}" style="--h:${v.h}"><b>${e(v.n)}</b><span class="t">${v.g=='m'?'Man':v.g=='f'?'Woman':'Not sure'}</span>${v.u?`<a class="p" href="${e(v.u)}" target="_blank" rel="noopener">&#9654; Play</a>`:'<span class="w">Not available</span>'}</div>`).join('')}</div>`).join('')||'<p>No voices here yet.</p>'};
+document.querySelectorAll('.f button').forEach(b=>b.addEventListener('click',()=>{k=b.dataset.k;document.querySelectorAll('.f button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}));draw()}</script></body></html>
