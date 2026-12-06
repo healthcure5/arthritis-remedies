@@ -625,4 +625,4 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
 /* Dec 6: free-book button matches See prices in size, ring stays on its corner */
 .hero .btns>.b-ringwrap,.hero .btns>.b{flex:1 1 0;min-width:0;max-width:300px}
 .hero .btns>.b-ringwrap>.b{width:100%;flex:1 1 auto}
-@media (max-width:640px){.hero .btns>.b-ringwrap,.hero .btns>.b{max-width:none}}
+@media (max-width:640px){.hero .btns>.b-ringwrap,.hero .btns>.b{max-width:none;flex:1 1 100%}}
