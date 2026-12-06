@@ -238,3 +238,12 @@ sup a{font:600 14px "Source Serif 4",Georgia,serif;text-decoration:none;color:va
 .pinit a{display:inline-block;background:#B5001C;color:#fff;font:600 16px/1 "Source Serif 4",Georgia,serif;padding:13px 18px;border-radius:2px;text-decoration:none}
 @media(max-width:520px){.pinit{grid-template-columns:100px 1fr}.pinit img{width:100px}}
 .pinwrap{max-width:744px;margin:0 auto;padding:0 22px}
+/* cross-device hardening (Dec 6): same look on Android, iPhone and small phones */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-wrap:break-word}
+a,button,summary,label,[role="button"]{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{font:inherit;color:inherit}
+input[type="text"],input[type="email"],input[type="search"],input[type="tel"],input[type="password"],textarea,select{-webkit-appearance:none;appearance:none;font-size:max(16px,1em);border-radius:10px}
+img,video{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word;hyphens:manual}
