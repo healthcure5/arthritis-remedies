@@ -151,6 +151,21 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 @media (prefers-reduced-motion:reduce){.sx *{transition:none!important}}
 @media (max-width:1100px){.rs-d .hw-stats.rs-d-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.rs-d .hw-stats.rs-d-grid{grid-template-columns:1fr;padding:16px;border-radius:22px}.sx{padding:18px}.sx-viz{height:112px}}
+.rs-d .hw-stats.rs-d-grid{background:linear-gradient(180deg,#F4FAF9,#EAF4F2)!important;color:#14282B!important;border:1.5px solid rgba(46,125,128,.28);box-shadow:0 18px 44px -26px rgba(6,52,61,.35),inset 0 1px 0 #fff!important}
+.rs-d .sx{background:#fff!important;border:1.5px solid rgba(46,125,128,.22)!important;box-shadow:0 8px 22px -16px rgba(6,52,61,.35)}
+.rs-d .sx-viz text{fill:#4A5F62}
+.rs-d .sx-base{stroke:rgba(20,40,43,.16)}
+.rs-d .sx-ln{stroke:#2E7D80}.rs-d .sx-proj{stroke:#C99A55}
+.rs-d .sx-pt{fill:#fff;stroke:#2E7D80}.rs-d .sx-pt2{stroke:#C99A55}
+.rs-d #sxg stop{stop-color:#2E7D80}
+.rs-d .sx-trk{stroke:rgba(46,125,128,.13)}.rs-d .sx-arc{stroke:#2E7D80}
+.rs-d .sx-viz .sx-mid{fill:#14282B}
+.rs-d .sx-row{color:#3C5154}.rs-d .sx-row b{color:#14282B}
+.rs-d .sx-row i{background:rgba(46,125,128,.12)!important}.rs-d .sx-row i::after{background:#2E7D80}.rs-d .sx-off i::after{background:#D9B98A}
+.rs-d .sx-cols{border-bottom-color:rgba(20,40,43,.16)}.rs-d .sx-col i{background:#2E7D80}.rs-d .sx-col.sx-off i{background:#D9B98A}
+.rs-d .sx-col span,.rs-d .sx-cols em{color:#4A5F62}
+.rs-d .sx-big{color:#0F3A40}.rs-d .sx-u{color:#2E7D80}.rs-d .sx-pre{color:#4A5F62}
+.rs-d .sx-txt{color:#3C5154}
 .hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
 .hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
 .hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
