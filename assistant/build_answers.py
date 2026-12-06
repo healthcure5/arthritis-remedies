@@ -19,7 +19,7 @@
 import json, pathlib
 
 S = "https://hingewellco.com"
-W = "https://whop.com/hingecare"
+W = "https://whop.com/hingewell"
 
 A = [
 # ---------- Getting your things ----------

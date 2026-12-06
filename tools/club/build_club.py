@@ -170,7 +170,7 @@ def page():
 <label for="aq">Your question</label><textarea id="aq" name="Question" required></textarea>
 <button class="b b1" type="submit">Send my question</button></form>
 <p class="fine">This is general information, not personal medical advice. For anything urgent, please call your doctor.</p></section>
-<div class="more noprint"><div class="box"><h3>Morning Coffee</h3><p>The members' chat, where you can say hello, share a win or ask other members what helps them. We check it every weekday.</p><a class="b b2" href="https://whop.com/hingecare/" target="_blank" rel="noopener">Open Morning Coffee</a></div>
+<div class="more noprint"><div class="box"><h3>Morning Coffee</h3><p>The members' chat, where you can say hello, share a win or ask other members what helps them. We check it every weekday.</p><a class="b b2" href="https://whop.com/hingewell/" target="_blank" rel="noopener">Open Morning Coffee</a></div>
 <div class="box"><h3>Need a break?</h3><p>Life gets busy, and some months are hard. Reply PAUSE to any Club email and we'll hold your spot. To change or cancel your membership, open your Whop account.</p><a class="b b2" href="https://whop.com/@me/settings/memberships/" target="_blank" rel="noopener">Manage membership</a></div></div></div>
 <p class="fine" style="margin-top:30px">This is general information, not personal medical advice. Be kind to yourself today, and check with your doctor before you try anything new.</p>
 </div></main><script>%s</script></body></html>""" % (CSS, '<div id="month">%s</div>' % ''.join(month_html(m) for m in months), items_html(), len(lib), FORM, LIB_URL, JS)
