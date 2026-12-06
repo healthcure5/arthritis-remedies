@@ -67,6 +67,12 @@
   }
   function translate(){
     if(cur()==='en')return;
+    /* keep the name "Hinge Care" in English everywhere on the page */
+    var tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return /Hinge Care/.test(n.nodeValue)&&!(n.parentNode.closest&&n.parentNode.closest('script,style,.notranslate'))?1:3}}),list=[],n;
+    while(n=tw.nextNode())list.push(n);
+    list.forEach(function(t){var parts=t.nodeValue.split('Hinge Care'),f=document.createDocumentFragment();parts.forEach(function(p,i){if(i){var sp=document.createElement('span');sp.className='notranslate';sp.setAttribute('translate','no');sp.textContent='Hinge Care';f.appendChild(sp)}if(p)f.appendChild(document.createTextNode(p))});t.parentNode.replaceChild(f,t)});
+    var t0=document.title,te=document.querySelector('title');
+    if(te)new MutationObserver(function(){if(document.title.indexOf('Hinge Care')<0&&/Hinge Care/.test(t0)){var q=document.title.split('|');document.title=(q.length>1?q.slice(0,-1).join('|').trim()+' | ':'')+'Hinge Care'}}).observe(te,{childList:true,characterData:true,subtree:true});
     var d=document.createElement('div');d.id='google_translate_element';document.body.appendChild(d);
     window.hcGT=function(){try{new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element')}catch(e){}};
     var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=hcGT';s.async=true;document.body.appendChild(s);
