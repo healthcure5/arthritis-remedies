@@ -552,3 +552,18 @@ main .hero .btns .b3,main .hero .btns .b3:hover{background:transparent!important
 .fin-pause[aria-pressed="true"] .i-play{display:block}
 .fin-pause:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.js .finale .sun{opacity:1;transform:translate(-50%,0);animation:none!important}.js .finale .rush .w4{transform:translateX(-25%)!important;animation:none!important}.fin-pause{display:none}}
+/* closing band v3 (Dec 6): each wave's front edge fades in as it rushes in; the fade ends up off screen */
+.finale .rush .wv{position:absolute;bottom:0;left:-30%;width:130%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 9%,#000 23%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 9%,#000 23%)}
+.finale .rush .wv svg{position:absolute;left:0;bottom:0;width:200%;height:100%;transform:translateX(-25%)}
+.js .finale .rush .wv{transform:translateX(100%)}
+.js .finale .rush .wv svg{transform:translateX(-25%);animation:none}
+.js .finale.in .rush .wv.w1{animation:hcin 2.2s cubic-bezier(.16,.84,.3,1) .1s forwards}
+.js .finale.in .rush .wv.w2{animation:hcin 2.6s cubic-bezier(.16,.84,.3,1) .35s forwards}
+.js .finale.in .rush .wv.w3{animation:hcin 3s cubic-bezier(.16,.84,.3,1) .6s forwards}
+.js .finale.in .rush .wv.w4{animation:hcin 3.3s cubic-bezier(.16,.84,.3,1) .8s forwards}
+.js .finale.in .rush .w1 svg{animation:hcflow 26s linear .1s infinite}
+.js .finale.in .rush .w2 svg{animation:hcflow 34s linear .35s infinite reverse}
+.js .finale.in .rush .w3 svg{animation:hcflow 42s linear .6s infinite}
+.js .finale.in .rush .w4 svg{animation:hcflow 52s linear .8s infinite reverse}
+@keyframes hcin{from{transform:translateX(100%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.js .finale .rush .wv{transform:none!important;animation:none!important}.js .finale .rush .wv svg{transform:translateX(-25%)!important;animation:none!important}}
