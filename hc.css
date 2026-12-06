@@ -665,3 +665,18 @@ p.aud-badge svg{width:16px;height:16px;flex:0 0 auto}
 .s.val li{border-top-color:rgba(255,255,255,.14)!important;color:#EAF4F2}
 .s.val li b,.s.val li strong{color:#F6DDB4}
 .s.val a{color:#9FE3DD}
+/* Dec 6 colour rhythm for the home page: light, light, deep teal (value), light, cool mint (stats),
+   warm apricot surprise (Club), light, deep teal close (waves). No two dark blocks side by side.
+   Also: no coloured bars across the tops of cards. */
+.s.val .vget,.s.val .vcost,.val .vget,.val .vcost{border-top:1px solid rgba(255,255,255,.14)!important}
+.rs-d .sx::before{display:none!important}
+.club-band .wide,.wide.hasvid{background:linear-gradient(135deg,#FCE7CF 0%,#F8D7B4 55%,#F3C9A0 100%)!important;color:#2B1E12!important;box-shadow:0 24px 50px -30px rgba(120,70,20,.45)}
+.club-band .wide h3,.wide.hasvid h3{color:#2B1E12!important}
+.club-band .wide p,.wide.hasvid p{color:#4A3726!important}
+.club-band .wide .eye,.wide.hasvid .eye{color:#9A4F17!important}
+.club-band .wide .fine,.club-band .wide .payline,.wide.hasvid .fine,.wide.hasvid .payline{color:#6B5240!important}
+.club-band .wide .b1,.wide.hasvid .b1{background:#17575F!important;color:#fff!important;border-color:#17575F!important}
+.club-band .wide .b1:hover,.wide.hasvid .b1:hover{background:#0F3F45!important}
+.club-band .wide .b2,.wide.hasvid .b2{color:#17575F!important;border-color:#17575F!important;background:transparent!important}
+.club-band .wide .b2:hover,.wide.hasvid .b2:hover{background:rgba(23,87,95,.08)!important}
+.club-band{background:#FFF9F2!important}
