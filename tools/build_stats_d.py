@@ -111,12 +111,12 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .hw-path,.rs-d .hw-dots .ring{display:none!important}
 .rs-d .hw-dots circle{fill:#fff;stroke:rgba(12,34,38,.55);stroke-width:1.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
 .rs-d .hw-wedge{fill:rgba(255,255,255,.14);stroke:rgba(255,255,255,.92);stroke-width:1.5;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
-.rs-d .hw-bone{display:inline;stroke:#F6DDB4;stroke-width:3.5;filter:drop-shadow(0 0 3px rgba(0,0,0,.45))}
-.rs-d .hw-arm{stroke:#F6DDB4}
-.rs-d .hw-dots circle{fill:#fff;stroke:#2E7D80;stroke-width:3.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
-.rs-d .hw-dots circle.js{stroke-width:3}
-.rs-d .hw-dots .ring{display:inline!important;fill:none;stroke:#fff;stroke-width:2;filter:none}
-.rs-d .hw-wedge{fill:rgba(246,221,180,.42)!important;stroke:#F6DDB4!important;stroke-width:2.5!important;stroke-linejoin:round;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+.rs-d .hw-bone{display:inline;stroke:rgba(255,255,255,.9);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:.1 9;filter:drop-shadow(0 0 2px rgba(0,0,0,.45))}
+.rs-d .hw-arm{stroke:rgba(255,255,255,.9)}
+.rs-d .hw-dots circle{fill:#5FD3C9;stroke:#fff;stroke-width:3;filter:drop-shadow(0 0 6px rgba(95,211,201,.85)) drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+.rs-d .hw-dots circle.js{stroke-width:2.5}
+.rs-d .hw-dots .ring{display:inline!important;fill:none;stroke:#5FD3C9;stroke-width:2;filter:none}
+.rs-d .hw-wedge{fill:rgba(95,211,201,.22)!important;stroke:rgba(255,255,255,.95)!important;stroke-width:2!important;stroke-linejoin:round;filter:drop-shadow(0 1px 3px rgba(0,0,0,.3))}
 .rs-d .hw-stats.rs-d-grid{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% 0%,rgba(127,209,207,.22),rgba(127,209,207,0) 55%),radial-gradient(90% 80% at 0% 100%,rgba(246,221,180,.14),rgba(246,221,180,0) 60%),#06343D;border-radius:28px;padding:30px;gap:14px;box-shadow:0 24px 60px rgba(6,52,61,.28);color:#fff}
 .sx{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:22px 22px 24px;min-width:0}
 .sx-viz{height:124px;margin-bottom:14px}
@@ -200,7 +200,7 @@ src = re.sub(r"<!--research-start-->.*?<!--research-end-->\n?", "", src, flags=r
 src = re.sub(r"<!--research-css-->.*?<!--/research-css-->\n?", "", src, flags=re.S)
 src = re.sub(r"<!--research-js-->.*?<!--/research-js-->\n?", "", src, flags=re.S)
 if LIVE:
-    marker = '<section class="s sources">'
+    marker = '<section class="s alt" id="shop">'
     assert src.count(marker) == 1
     js = v1["JS"]
     out = src.replace(marker, "<!--research-start-->" + SECTION + "<!--research-end-->\n" + marker)
@@ -209,7 +209,7 @@ if LIVE:
     (root / "index.html").write_text(out)
     print("live section added", len(out))
     raise SystemExit
-marker = '<section class="s sources">'
+marker = '<section class="s alt" id="shop">'
 assert src.count(marker) == 1
 p = src.replace(marker, SECTION + marker)
 p = p.replace("</head>", "<style>" + CSS + "</style>\n</head>", 1)
