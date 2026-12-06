@@ -27,6 +27,9 @@ for k,(title,parts) in TITLES.items():
         if not t or t.startswith(('Need bigger text','Read this book online','Read it with bigger text')): continue
         if tag=='p' and 'class="eye"' in attrs or 'class="lab"' in attrs or 'class="tag"' in attrs: t=t[0].upper()+t[1:].lower() if t.isupper() else t
         res.append(end(t))
+    import re as _r
+    res=[_r.sub(r'\s*myhingecare\.com/\S*','',x).strip() for x in res]
+    res=[x for x in res if x and not _r.fullmatch(r'(The Joint Reset , .*|Inside The Joint Reset\.|What you get\.)',x)]
     ded=[]
     for x in res:
         if not ded or ded[-1]!=x: ded.append(x)
