@@ -128,6 +128,11 @@
 .rs-d .hw-chip{background:transparent!important;border:0!important;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff!important;padding:0;left:22px;top:20px;font-size:18px;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 16px rgba(0,0,0,.35)}
 .rs-d .hw-live{background:#fff!important;box-shadow:0 0 0 2px rgba(0,0,0,.15)}
 .rs-d .hw-prog{background:rgba(255,255,255,.35)!important}.rs-d .hw-prog i{background:#fff!important}
+.rs-d .hw-prog,.rs-d .hw-live{display:none!important}
+.rs-d .hw-chip{gap:0}
+.rs-d .hw-path,.rs-d .hw-dots .ring{display:none!important}
+.rs-d .hw-dots circle{fill:#fff;stroke:rgba(12,34,38,.55);stroke-width:1.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
+.rs-d .hw-wedge{fill:rgba(255,255,255,.14);stroke:rgba(255,255,255,.92);stroke-width:1.5;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
 .hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
 .hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
 .hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
@@ -288,7 +293,7 @@ var tagH=ov.querySelector('.hw-tag-hip'),tagHv=tagH.querySelector('.hw-tv'),tagS
 var prog=sec.querySelector('.hw-prog i'),btn=sec.querySelector('.hw-pause');
 var NS='http://www.w3.org/2000/svg',VW=1280,VH=720,T0=T.t0,DT=T.dt,N=T.f.length,TEND=T0+DT*(N-1);
 var J=[],RING=[];
-[0,1,2,3,4,5].forEach(function(i){var c=document.createElementNS(NS,'circle');c.setAttribute('r',i==3||i==0?11:8);dots.appendChild(c);J.push(c)});
+[0,1,2,3,4,5].forEach(function(i){var c=document.createElementNS(NS,'circle');c.setAttribute('r',i==3||i==0?8:6.5);dots.appendChild(c);J.push(c)});
 [0,3].forEach(function(j){['','d2'].forEach(function(k){var r=document.createElementNS(NS,'circle');r.setAttribute('r',11);r.setAttribute('class','ring '+k);dots.insertBefore(r,dots.firstChild);RING.push([r,j])})});
 function cr(p0,p1,p2,p3,t){var t2=t*t,t3=t2*t;return .5*((2*p1)+(-p0+p2)*t+(2*p0-5*p1+4*p2-p3)*t2+(-p0+3*p1-3*p2+p3)*t3)}
 function pose(t){var u=Math.min(Math.max((t-T0)/DT,0),N-1.0001),i=Math.floor(u),f=u-i,out=[];for(var k=0;k<12;k++){var a=T.f[Math.max(i-1,0)][k],b=T.f[i][k],c=T.f[Math.min(i+1,N-1)][k],d=T.f[Math.min(i+2,N-1)][k];out.push(cr(a,b,c,d,f))}var P=[];for(var j=0;j<6;j++)P.push([out[2*j]/100*VW,out[2*j+1]/100*VH]);return P}
@@ -297,10 +302,10 @@ bone.setAttribute('points',[S,H,K,A].map(function(p){return p[0].toFixed(1)+','+
 arm.setAttribute('points',[S,E,W].map(function(p){return p[0].toFixed(1)+','+p[1].toFixed(1)}).join(' '));
 J.forEach(function(c,i){c.setAttribute('cx',P[i][0].toFixed(1));c.setAttribute('cy',P[i][1].toFixed(1))});
 RING.forEach(function(r){r[0].setAttribute('cx',P[r[1]][0].toFixed(1));r[0].setAttribute('cy',P[r[1]][1].toFixed(1))});
-var a1=Math.atan2(S[1]-H[1],S[0]-H[0]),a2=Math.atan2(K[1]-H[1],K[0]-H[0]),rr=70;
+var a1=Math.atan2(S[1]-H[1],S[0]-H[0]),a2=Math.atan2(K[1]-H[1],K[0]-H[0]),rr=92;
 var ang=Math.abs(a1-a2);if(ang>Math.PI)ang=2*Math.PI-ang;
 var x1=H[0]+rr*Math.cos(a1),y1=H[1]+rr*Math.sin(a1),x2=H[0]+rr*Math.cos(a2),y2=H[1]+rr*Math.sin(a2);
-wedge.setAttribute('d','M'+H[0].toFixed(1)+','+H[1].toFixed(1)+' L'+x1.toFixed(1)+','+y1.toFixed(1)+' A'+rr+','+rr+' 0 0 0 '+x2.toFixed(1)+','+y2.toFixed(1)+' Z');
+if(W2){var c1=Math.atan2(H[1]-S[1],H[0]-S[0]),c2=Math.atan2(W[1]-S[1],W[0]-S[0]),R2=78,cz=((H[0]-S[0])*(W[1]-S[1])-(H[1]-S[1])*(W[0]-S[0]))>0?1:0;W2.setAttribute('d','M'+S[0].toFixed(1)+','+S[1].toFixed(1)+' L'+(S[0]+R2*Math.cos(c1)).toFixed(1)+','+(S[1]+R2*Math.sin(c1)).toFixed(1)+' A'+R2+','+R2+' 0 0 '+cz+' '+(S[0]+R2*Math.cos(c2)).toFixed(1)+','+(S[1]+R2*Math.sin(c2)).toFixed(1)+' Z')}wedge.setAttribute('d','M'+H[0].toFixed(1)+','+H[1].toFixed(1)+' L'+x1.toFixed(1)+','+y1.toFixed(1)+' A'+rr+','+rr+' 0 0 0 '+x2.toFixed(1)+','+y2.toFixed(1)+' Z');
 if(FXH){FXH.textContent=Math.round(ang*180/Math.PI)+'\u00b0';var b1=Math.atan2(H[1]-S[1],H[0]-S[0]),b2=Math.atan2(W[1]-S[1],W[0]-S[0]),sa=Math.abs(b1-b2);if(sa>Math.PI)sa=2*Math.PI-sa;FXS.textContent=Math.round(sa*180/Math.PI)+'\u00b0'}tagHv.textContent=Math.round(ang*180/Math.PI)+'\u00b0';
 tagH.setAttribute('transform','translate('+Math.max(H[0]-40-250*TK,crop[0]/100*VW+14).toFixed(1)+','+(H[1]+30).toFixed(1)+') scale('+TK+')');
 var mx=crop[1]/100*VW-200*TK-14,sx=Math.min(S[0]+28,mx),sy=S[1]-22-58*TK;if(sx<S[0]+28)sy=S[1]-34-58*TK;tagS.setAttribute('transform','translate('+sx.toFixed(1)+','+sy.toFixed(1)+') scale('+TK+')');
@@ -309,7 +314,7 @@ var crop=[18,92,8,100],TK=1;
 function layout(){var small=innerWidth<=900,c=(frame.getAttribute(small?'data-crop-sm':'data-crop')).split(',').map(Number);crop=c;
 var w=frame.clientWidth;TK=w<520?1.55:(w>900?.72:1);var sc=w/((c[1]-c[0])/100*VW),bw=VW*sc,bh=VH*sc;
 [v,ov].forEach(function(el){el.style.width=bw+'px';el.style.height=bh+'px';el.style.left=(-c[0]/100*bw)+'px';el.style.top=(-c[2]/100*bh)+'px'})}
-layout();addEventListener('resize',layout);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});J[1].style.display='none';J[5].style.display='none';
+layout();addEventListener('resize',layout);var W2=document.createElementNS(NS,'path');W2.setAttribute('class','hw-wedge hw-wedge2');ov.insertBefore(W2,dots);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');[[0,''],[4,'wr']].forEach(function(q){var pl=document.createElementNS(NS,'polyline');pl.setAttribute('class','hw-path '+q[1]);pl.setAttribute('points',T.f.map(function(f){return (f[q[0]]/100*VW).toFixed(1)+','+(f[q[0]+1]/100*VH).toFixed(1)}).join(' '));ov.insertBefore(pl,ov.firstChild)});J[1].style.display='none';J[5].style.display='none';
 draw(T0);
 var userPaused=false,visible=false,loaded=false,raf=0;
 function tick(){if(v.currentTime>=TEND-0.04||v.currentTime<T0-0.2){v.currentTime=T0}draw(v.currentTime);raf=requestAnimationFrame(tick)}

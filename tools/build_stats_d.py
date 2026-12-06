@@ -30,6 +30,11 @@ _js = _js.replace("layout();addEventListener('resize',layout);",
   "J[1].style.display='none';J[5].style.display='none';")
 _js = _js.replace("layout();addEventListener('resize',layout);", "layout();addEventListener('resize',layout);var FXH=sec.querySelector('.hw-fix-hip b'),FXS=sec.querySelector('.hw-fix-sh b');", 1)
 _js = _js.replace("tagHv.textContent=", "if(FXH){FXH.textContent=Math.round(ang*180/Math.PI)+'\\u00b0';var b1=Math.atan2(H[1]-S[1],H[0]-S[0]),b2=Math.atan2(W[1]-S[1],W[0]-S[0]),sa=Math.abs(b1-b2);if(sa>Math.PI)sa=2*Math.PI-sa;FXS.textContent=Math.round(sa*180/Math.PI)+'\\u00b0'}tagHv.textContent=", 1)
+_js = _js.replace("c.setAttribute('r',i==3||i==0?11:8)", "c.setAttribute('r',i==3||i==0?8:6.5)")
+_js = _js.replace("rr=70", "rr=92")
+_js = _js.replace("var FXH=sec.querySelector('.hw-fix-hip b')", "var W2=document.createElementNS(NS,'path');W2.setAttribute('class','hw-wedge hw-wedge2');ov.insertBefore(W2,dots);var FXH=sec.querySelector('.hw-fix-hip b')", 1)
+_js = _js.replace("wedge.setAttribute('d',", "if(W2){var c1=Math.atan2(H[1]-S[1],H[0]-S[0]),c2=Math.atan2(W[1]-S[1],W[0]-S[0]),R2=78,cz=((H[0]-S[0])*(W[1]-S[1])-(H[1]-S[1])*(W[0]-S[0]))>0?1:0;W2.setAttribute('d','M'+S[0].toFixed(1)+','+S[1].toFixed(1)+' L'+(S[0]+R2*Math.cos(c1)).toFixed(1)+','+(S[1]+R2*Math.sin(c1)).toFixed(1)+' A'+R2+','+R2+' 0 0 '+cz+' '+(S[0]+R2*Math.cos(c2)).toFixed(1)+','+(S[1]+R2*Math.sin(c2)).toFixed(1)+' Z')}wedge.setAttribute('d',", 1)
+assert "hw-wedge2" in _js and "rr=92" in _js
 assert "FXS.textContent" in _js
 assert "hw-path" in _js
 v1["JS"] = _js
@@ -85,6 +90,11 @@ CSS = vs["BASE"] + "\n".join(keep) + '''
 .rs-d .hw-chip{background:transparent!important;border:0!important;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff!important;padding:0;left:22px;top:20px;font-size:18px;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 16px rgba(0,0,0,.35)}
 .rs-d .hw-live{background:#fff!important;box-shadow:0 0 0 2px rgba(0,0,0,.15)}
 .rs-d .hw-prog{background:rgba(255,255,255,.35)!important}.rs-d .hw-prog i{background:#fff!important}
+.rs-d .hw-prog,.rs-d .hw-live{display:none!important}
+.rs-d .hw-chip{gap:0}
+.rs-d .hw-path,.rs-d .hw-dots .ring{display:none!important}
+.rs-d .hw-dots circle{fill:#fff;stroke:rgba(12,34,38,.55);stroke-width:1.5;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
+.rs-d .hw-wedge{fill:rgba(255,255,255,.14);stroke:rgba(255,255,255,.92);stroke-width:1.5;stroke-linejoin:round;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
 .hw-fix{position:absolute;z-index:2;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 18px rgba(0,0,0,.4);pointer-events:none;line-height:1.05}
 .hw-fix span{display:block;font:700 17px "Plus Jakarta Sans",Inter,sans-serif}
 .hw-fix b{display:block;font:800 clamp(30px,3.4vw,44px) "Plus Jakarta Sans",Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-top:4px}
