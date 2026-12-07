@@ -54,7 +54,7 @@
     'club':['https://images.pexels.com/photos/6972778/pexels-photo-6972778.jpeg?auto=compress&cs=tinysrgb&w=900','The Club: one focus a month, from $9 a month.'],
     'shop':['https://images.pexels.com/photos/6975819/pexels-photo-6975819.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Nothing added at checkout.'],
     '#shop':['https://images.pexels.com/photos/6975819/pexels-photo-6975819.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Nothing added at checkout.'],
-    'about-hinge-care':['https://images.pexels.com/photos/6874324/pexels-photo-6874324.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
+    'about-hingewell':['https://images.pexels.com/photos/6874324/pexels-photo-6874324.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
     'contact':['https://images.pexels.com/photos/5257554/pexels-photo-5257554.jpeg?auto=compress&cs=tinysrgb&w=900','Write to us. A real person writes back.'],
     'circle':['https://images.pexels.com/photos/8172782/pexels-photo-8172782.jpeg?auto=compress&cs=tinysrgb&w=900','The Circle: a small group, opening in January 2027.']
   };

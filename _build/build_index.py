@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds arthritis-questions.html (index of every page), about-hinge-care.html, and refreshes the article list in articles.html.
+"""Builds arthritis-questions.html (index of every page), about-hingewell.html, and refreshes the article list in articles.html.
 Run after build_journal.py."""
 import os, re, glob, html, json, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -53,7 +53,7 @@ about = '''<section class="body" style="max-width:760px;margin:0 auto 40px;paddi
 <p>Questions or corrections are welcome at <a href="contact.html">our contact page</a>. If a fact on a page looks wrong, tell us and we will check the source.</p>
 </section>'''
 ld2 = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"Organization","name":"Hingewell","url":SITE+"/","email":"arthritis@hingewellco.com","logo":SITE+"/brand/icon-512.png"}) + '</script>'
-open(f'{ROOT}/about-hinge-care.html','w',encoding='utf-8').write(shell('about-hinge-care','About Hingewell: Plain Help for Arthritis','About Hingewell, a plain-spoken arthritis help site: free guides, a free 5-day challenge, a large-print book, a membership and a small live group.','About Hingewell','Plain-spoken, sourced help for people with arthritis and the families who care about them.',about,ld2))
+open(f'{ROOT}/about-hingewell.html','w',encoding='utf-8').write(shell('about-hingewell','About Hingewell: Plain Help for Arthritis','About Hingewell, a plain-spoken arthritis help site: free guides, a free 5-day challenge, a large-print book, a membership and a small live group.','About Hingewell','Plain-spoken, sourced help for people with arthritis and the families who care about them.',about,ld2))
 # --- articles.html list
 t = open(f'{ROOT}/articles.html',encoding='utf-8').read()
 cards = ''.join(f'<a class="card" href="{s}.html"><img src="journal-img/{m["img"]}" alt="" loading="lazy"><span>{e(m["cat"])}</span><h3>{e(m["h1"])}</h3><p>{e(m["blurb"])}</p></a>' for s, m in sorted(pages.items(), key=lambda x:(order.index(x[1]['cat']) if x[1]['cat'] in order else 99, x[0])) if s != 'morning-joint-stiffness')
