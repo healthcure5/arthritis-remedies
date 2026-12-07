@@ -80,9 +80,9 @@ def cover(title_lines, subtitle):
 
 def footer(short):
     return ('<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:8pt;color:#777;padding:0 0.85in;display:flex;justify-content:space-between;">'
-            f'<span>Hingewell · {html.escape(short)} · hingewellco.com</span><span class="pageNumber"></span></div>')
+            f'<span>Hingewell · {html.escape(short)} · www.hingewellco.com</span><span class="pageNumber"></span></div>')
 
-DISCLAIMER = 'General wellness information, to use alongside your doctor’s care. © 2026 Hingewell · hingewellco.com'
+DISCLAIMER = 'General wellness information, to use alongside your doctor’s care. © 2026 Hingewell · www.hingewellco.com'
 
 GETS = """<div class="gets"><p class="eye">Inside The Joint Reset</p><h2>What you get</h2><dl class="gl">
 <dt>Relief for today</dt><dd>What to do on a bad arthritis morning, right at the front, so you’re not left waiting.</dd>
@@ -114,7 +114,7 @@ BH.append('<div class="head"><p class="eye">Start here</p><h2>If arthritis makes
 BH.append(P('You know the routine. Sit up. Wait. Feet on the floor. Wait again. Maybe the jar lid has started to win, or you’ve begun taking the stairs one at a time and hoping nobody notices.',
  'If that sounds like your mornings, you’re in good company. About 53 million American adults live with arthritis, and more than half of them are under 65, and many of us were never told which everyday habits make it worse. This book names seven. You’ll probably recognize a few, and that’s good news, because a habit you can see is a habit you can change.',
  'Nothing here needs special equipment or much money. The answers come from your kitchen, your own two legs, warmth and a few plant remedies with real research behind them. Small things, done most days, add up to easier mornings.'))
-BH.append('<div class="box"><p class="eye">Want even bigger text?</p><p>Read this book online, where you can make the words as big or small as you like. <a href="https://hingewellco.com/read/7-bad-habits.html">Read it online</a></p></div>')
+BH.append('<div class="box"><p class="eye">Want even bigger text?</p><p>Read this book online, where you can make the words as big or small as you like. <a href="https://www.hingewellco.com/read/7-bad-habits.html">Read it online</a></p></div>')
 BH.append('<div class="part bad"><div class="head"><p class="eye">Part one</p><h2>The seven habits that keep arthritis stuck</h2></div>'+P('None of them looks dangerous on its own. That’s the trouble. They feel normal, they stack on top of each other, and year by year they make arthritis stiffer and harder to live with.')+'</div>')
 CY = 'What it costs you'
 BH.append(item('Bad habit one',1,'Telling yourself arthritis is just your age',P('“My knees are just old.” “My mother had it too.” You’ve probably said it to a doctor, a friend, or yourself in the mirror. Sometimes it’s a doctor who says it, and it’s easy to take that as the final word. It sounds sensible, and it lets the arthritis off the hook.','Age raises the risk, but it doesn’t decide what happens next. The National Institutes of Health says osteoarthritis isn’t simply wear and tear, and about 300,000 American children have arthritis. Pain also rises and falls with things you can change: sleep, stress and long spells of sitting still.'),CY,'Once you believe nothing can be done, you stop doing the things that help. Stanford researchers found that people who believed they could manage their arthritis had less pain and fewer doctor visits than people who didn’t. Belief isn’t everything, but it’s where the doing starts.'))
@@ -142,7 +142,7 @@ BH.append('<div class="brk"><div class="head"><p class="eye">Keep this page hand
 BH.append('<div class="brk"><div class="head"><p class="eye">Your next step</p><h2>You don’t have to work this out alone</h2></div>'
  '<p>That’s why <i>The Joint Reset</i> exists. The seven fixes will take you a long way, but you probably finished reading with new questions:</p>'
  '<ul class="ticks"><li>Which remedies are worth trying for my kind of arthritis?</li><li>What do I do on a morning when everything hurts?</li><li>What helps when pain keeps me up at night?</li><li>How much turmeric or ginger, and how often?</li><li>What do I actually cook this week?</li></ul>'
- + offer('Get The Joint Reset','https://hingewellco.com/book.html','That’s less than one month of most joint supplements, and you keep it for good.','hingewellco.com/book.html') + '<p><b>P.S.</b> You’ve already done the hardest part. You know which habits to drop. The book shows you what to put in their place, one morning at a time.</p>' + GETS +
+ + offer('Get The Joint Reset','https://www.hingewellco.com/book.html','That’s less than one month of most joint supplements, and you keep it for good.','www.hingewellco.com/book.html') + '<p><b>P.S.</b> You’ve already done the hardest part. You know which habits to drop. The book shows you what to put in their place, one morning at a time.</p>' + GETS +
  ''
  f'<p class="fine">{DISCLAIMER}</p></div>')
 
@@ -182,7 +182,7 @@ NB.append('<div class="brk"><div class="head"><p class="eye">Print this page for
 NB.append('<div class="brk"><div class="head"><p class="eye">Your next step</p><h2>You know what to stop buying. Here’s what to do instead, step by step.</h2></div>'
  '<p>Skipping the waste is half the job. The other half is knowing what to put in its place, and that’s where most people get stuck:</p>'
  '<ul class="ticks"><li>Which remedies are worth it for my kind of arthritis?</li><li>What do I do on a morning when everything hurts?</li><li>What helps when pain keeps me up at night?</li><li>How much ginger or turmeric, and how often?</li><li>What do I cook this week?</li></ul>'
- + offer('Get The Joint Reset','https://hingewellco.com/book.html','That’s less than one month of most joint supplements, and you keep it for good.','hingewellco.com/book.html') + '<p><b>P.S.</b> A bottle of joint pills runs out in a month. This book is yours for good.</p>' + GETS +
+ + offer('Get The Joint Reset','https://www.hingewellco.com/book.html','That’s less than one month of most joint supplements, and you keep it for good.','www.hingewellco.com/book.html') + '<p><b>P.S.</b> A bottle of joint pills runs out in a month. This book is yours for good.</p>' + GETS +
  ''
  f'<p class="fine">{DISCLAIMER}</p></div>')
 
@@ -221,7 +221,7 @@ PM.append('<div class="brk"><div class="head"><p class="eye">Do these together</
 PM.append('<div class="brk"><div class="head"><p class="eye">Your next step</p><h2>You can’t be there every morning. This book can.</h2></div>'
  '<p>You now know what to say. But your parent still faces stiff mornings on their own, with questions you can’t always answer:</p>'
  '<ul class="ticks"><li>What do I do on a morning when everything hurts?</li><li>Which remedies are worth trying, and which are a waste?</li><li>What helps when pain keeps me up at night?</li><li>What should I eat for this kind of arthritis?</li></ul>'
- + offer('Give The Joint Reset','https://hingewellco.com/gift.html','A gift they keep for good. Less than a bunch of flowers that’s gone in a week.','hingewellco.com/gift.html') + '<p><b>P.S.</b> Give it as a gift, or read it first yourself. Either way, you’ll both know what to do on the hard mornings.</p>' + GETS +
+ + offer('Give The Joint Reset','https://www.hingewellco.com/gift.html','A gift they keep for good. Less than a bunch of flowers that’s gone in a week.','www.hingewellco.com/gift.html') + '<p><b>P.S.</b> Give it as a gift, or read it first yourself. Either way, you’ll both know what to do on the hard mornings.</p>' + GETS +
  ''
  f'<p class="fine">{DISCLAIMER}</p></div>')
 

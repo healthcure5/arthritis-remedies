@@ -59,7 +59,7 @@ def about(h,f):
     c=open('contact.html').read(); a=c.find('<main'); b=c.find('</main>')+7
     head=c[:a]; tail=c[b:]
     head=sub(head,"<title>Contact | Hingewell</title>","<title>About Hingewell: Plain Help for Arthritis</title>",f)
-    head=sub(head,'https://hingewellco.com/contact.html','https://hingewellco.com/about-hinge-care.html',f)
+    head=sub(head,'https://www.hingewellco.com/contact.html','https://www.hingewellco.com/about-hinge-care.html',f)
     d="About Hingewell, a small US wellness company: short routines and straight answers for arthritis, free books, a book, a Program and a Club."
     head=sub(head,"Write to Hingewell. A real person replies to every note.",d,f)
     head=sub(head,'<meta property="og:title" content="Contact">','<meta property="og:title" content="About Hingewell">',f)

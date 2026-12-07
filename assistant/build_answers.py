@@ -1,6 +1,6 @@
 # Hingewell answer guide: the facts the email assistant (and the old website chat box) answer from.
 #
-# This file is PUBLIC (hingewellco.com/assistant/answers.json). Never put member-only links here:
+# This file is PUBLIC (www.hingewellco.com/assistant/answers.json). Never put member-only links here:
 # the book reader, the Club library, My Plan or anything else people pay for. Those links live
 # only in the private scheduled-task instructions, and go out only after the assistant has
 # checked the person really bought.
@@ -18,7 +18,7 @@
 #   doubt  for worried or skeptical questions: the doubt to name out loud, kindly, before answering.
 import json, pathlib
 
-S = "https://hingewellco.com"
+S = "https://www.hingewellco.com"
 W = "https://whop.com/hingewell"
 
 A = [
@@ -107,7 +107,7 @@ dict(id="pay-methods", cat="Prices and choosing", kind="simple",
  q="How can I pay?",
  keys="pay payment card credit debit apple pay google pay paypal checkout",
  wants="to pay the way they're comfortable with",
- a="Card, Apple Pay or Google Pay at checkout on hingewellco.com. The payment box is run by Whop.",
+ a="Card, Apple Pay or Google Pay at checkout on www.hingewellco.com. The payment box is run by Whop.",
  next="Is it safe? The card details go to Whop's checkout, not to us."),
 dict(id="club", cat="Prices and choosing", kind="simple",
  q="What is the Club?",

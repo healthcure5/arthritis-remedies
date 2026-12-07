@@ -2,7 +2,7 @@
 """Hidden preview pages of the revised emails (t/emails/). Nothing is sent or changed in MailerLite."""
 import os, html
 OUT = os.path.join(os.path.dirname(__file__), '..', '..', 't', 'emails')
-SITE = 'https://hingewellco.com'
+SITE = 'https://www.hingewellco.com'
 P = 'font:18px/29px Arial,Helvetica,sans-serif;color:#111;margin:0 0 20px'
 BTN = 'display:inline-block;background:#1E6670;color:#fff;font:bold 18px Arial,Helvetica,sans-serif;text-decoration:none;padding:15px 28px;border-radius:999px'
 BTN_P = 'display:inline-block;background:#5B2A4E;color:#fff;font:bold 18px Arial,Helvetica,sans-serif;text-decoration:none;padding:15px 28px;border-radius:999px'

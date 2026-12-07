@@ -1,7 +1,7 @@
-"""Build Club Sunday campaign HTML in the MailerLite letter design (hingewellco.com)."""
+"""Build Club Sunday campaign HTML in the MailerLite letter design (www.hingewellco.com)."""
 import json, glob, os, html, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-D = 'https://hingewellco.com'
+D = 'https://www.hingewellco.com'
 e = lambda s: html.escape(s, quote=False)
 
 def box(label, inner, bg, extra=''):

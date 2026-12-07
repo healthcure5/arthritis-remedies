@@ -14,6 +14,6 @@ Hit reply and tell me what's on your note. I mean it.
 
 Andre
 
-See the four-week plan: https://hingewellco.com/book.html
+See the four-week plan: https://www.hingewellco.com/book.html
 
 Unsubscribe: {$unsubscribe}

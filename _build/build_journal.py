@@ -5,7 +5,7 @@ Format notes are in _build/README.md"""
 import os, re, json, html, glob, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(ROOT, '_build')
-SITE = 'https://hingewellco.com'
+SITE = 'https://www.hingewellco.com'
 header = open(f'{B}/parts/header.html', encoding='utf-8').read()
 footer = open(f'{B}/parts/footer.html', encoding='utf-8').read()
 avatar = '<div class="av" aria-hidden="true"></div>'

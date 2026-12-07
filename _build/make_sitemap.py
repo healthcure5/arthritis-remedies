@@ -20,13 +20,13 @@ for f in sorted(os.listdir('.')):
 extra = [('shop/', 'shop/index.html'), ('shop/sample-week.html','shop/sample-week.html'), ('shop/partners.html','shop/partners.html')]
 pri = {'index.html':'1.0'}
 out = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-out.append('  <url><loc>https://hingewellco.com/</loc><lastmod>%s</lastmod></url>' % lastmod('index.html'))
+out.append('  <url><loc>https://www.hingewellco.com/</loc><lastmod>%s</lastmod></url>' % lastmod('index.html'))
 for f, d in urls:
     if f == 'index.html': continue
-    out.append('  <url><loc>https://hingewellco.com/%s</loc><lastmod>%s</lastmod></url>' % (f, d))
+    out.append('  <url><loc>https://www.hingewellco.com/%s</loc><lastmod>%s</lastmod></url>' % (f, d))
 for u, p in extra:
     if os.path.exists(p) and 'noindex' not in open(p, encoding='utf-8').read(6000):
-        out.append('  <url><loc>https://hingewellco.com/%s</loc><lastmod>%s</lastmod></url>' % (u, lastmod(p)))
+        out.append('  <url><loc>https://www.hingewellco.com/%s</loc><lastmod>%s</lastmod></url>' % (u, lastmod(p)))
 out.append('</urlset>')
 open('sitemap.xml','w').write('\n'.join(out)+'\n')
 print(len(out)-3, 'urls')

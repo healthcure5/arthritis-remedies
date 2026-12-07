@@ -16,7 +16,7 @@ for f in files:
         open(f, 'w', encoding='utf-8', errors='surrogateescape').write(t); n += 1
 print('files updated:', n)
 open('about-hinge-care.html', 'w').write('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>About Hingewell</title>'
- '<meta name="robots" content="noindex, follow"><link rel="canonical" href="https://hingewellco.com/about-hingewell.html">'
+ '<meta name="robots" content="noindex, follow"><link rel="canonical" href="https://www.hingewellco.com/about-hingewell.html">'
  '<meta http-equiv="refresh" content="0; url=/about-hingewell.html"><script>location.replace("/about-hingewell.html"+location.hash)</script></head>'
  '<body><p>This page has moved to <a href="/about-hingewell.html">About Hingewell</a>.</p></body></html>')
 # 3. sitemap lastmod from each page's last commit
@@ -25,7 +25,7 @@ def last(path):
     f = (path + 'index.html') if (path == '' or path.endswith('/')) else path
     out = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', f], capture_output=True, text=True).stdout.strip()
     return out or '2026-12-06'
-sm = re.sub(r'<url><loc>https://hingewellco.com/([^<]*)</loc><lastmod>[^<]*</lastmod></url>',
-            lambda m: f'<url><loc>https://hingewellco.com/{m.group(1)}</loc><lastmod>{last(m.group(1))}</lastmod></url>', sm)
+sm = re.sub(r'<url><loc>https://www.hingewellco.com/([^<]*)</loc><lastmod>[^<]*</lastmod></url>',
+            lambda m: f'<url><loc>https://www.hingewellco.com/{m.group(1)}</loc><lastmod>{last(m.group(1))}</lastmod></url>', sm)
 open('sitemap.xml', 'w').write(sm)
 print(sorted(set(re.findall(r'<lastmod>([^<]*)', sm))))

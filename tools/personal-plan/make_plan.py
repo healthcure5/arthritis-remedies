@@ -72,7 +72,7 @@ def build(P):
 
 <section class="page">{changes_box}<h2>A note before you start</h2>{''.join('<p>%s</p>' % e(x) for x in P['note'])}
 <p class="sig">Hingewell</p>
-<div class="box gold"><h3 style="margin-top:0">How to use this plan</h3>{ul(P['how_to_use'])}</div><div class="box"><h3 style="margin-top:0">Your plan online</h3><p style="margin:0">Open hingewellco.com/my-plan each morning for today\'s three things and a video for each.</p></div></section>
+<div class="box gold"><h3 style="margin-top:0">How to use this plan</h3>{ul(P['how_to_use'])}</div><div class="box"><h3 style="margin-top:0">Your plan online</h3><p style="margin:0">Open www.hingewellco.com/my-plan each morning for today\'s three things and a video for each.</p></div></section>
 
 <section class="page"><h2>Your three daily anchors</h2><p>If you only do three things a day, do these. Everything else in this plan is extra.</p>
 <div class="anchors">{anchors}</div>
