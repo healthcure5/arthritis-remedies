@@ -101,7 +101,7 @@ It isn't in your head. A UK study called Cloudy with a Chance of Pain signed up 
 
 Damp, windy days with low air pressure were linked to more pain. Cold on its own wasn't. The effect was real but modest: if your chance of a painful day was 5 in 100 on an average day, it rose to about 6 in 100 on a damp, windy one.
 
-So the weather nudges things, and it doesn't decide them. On grey, damp days, give yourself an extra five minutes of warmth and movement before you start: a warm shower, then your morning moves. You can't change the forecast, but you can change how ready your joints are for it.
+So the weather nudges things, and it doesn't decide them. On grey, damp days, give yourself an extra five minutes of warmth and movement before you start: a warm shower, then your morning moves. You can't change the forecast, but you can change how ready your joints are for it. And next time someone rolls their eyes, you can tell them your knees have the data.
 
 Andre
 ====
@@ -253,7 +253,7 @@ key: fgl-13
 group: free
 subject: Three questions for your next appointment
 pre: Appointments go fast. A short list helps.
-button: Read more free articles | https://hingewellco.com/articles.html
+button: Open your free sample week | https://hingewellco.com/shop/sample-week.html
 ---
 Hi {$name|default('there')},
 
@@ -268,6 +268,8 @@ Appointments go quickly, and most of us remember our best question in the car on
 Bring your morning numbers too, the time from getting up to moving easily. "About 40 minutes, down from an hour" tells a doctor far more than "it's been bad."
 
 And if you're thinking about a supplement or a new kind of exercise, ask about it there, especially if you take a blood thinner or other daily medicines.
+
+One more thing, as a thank-you for reading this far. I've put a full sample week from our Club online for you: a ten-minute wake-up routine that starts in bed, a simple recipe and a short letter. No sign-up, nothing to pay. It's yours to use.
 
 Andre
 ====

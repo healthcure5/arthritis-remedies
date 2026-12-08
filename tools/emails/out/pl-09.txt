@@ -2,6 +2,8 @@ Hi {$name|default('there')},
 
 "Every time I visit there's a new bottle or gadget from a TV ad. How do I stop him wasting money?"
 
+Somewhere there's a garage full of As Seen on TV boxes, and some of us are related to it.
+
 Start by remembering why he's buying. He's in pain and he wants to do something about it. That's a good instinct aimed at the wrong shelf.
 
 So don't mock the bottle. Get curious with him. Three questions help:

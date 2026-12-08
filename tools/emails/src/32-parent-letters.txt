@@ -180,6 +180,8 @@ Hi {$name|default('there')},
 
 "Every time I visit there's a new bottle or gadget from a TV ad. How do I stop him wasting money?"
 
+Somewhere there's a garage full of As Seen on TV boxes, and some of us are related to it.
+
 Start by remembering why he's buying. He's in pain and he wants to do something about it. That's a good instinct aimed at the wrong shelf.
 
 So don't mock the bottle. Get curious with him. Three questions help:
@@ -253,7 +255,7 @@ key: pl-13
 group: parent
 subject: Planning a day out together
 pre: Small changes that keep a good day good.
-button: Read more free articles | https://hingewellco.com/articles.html
+button: Open your free sample week | https://hingewellco.com/shop/sample-week.html
 ---
 Hi {$name|default('there')},
 
@@ -267,6 +269,8 @@ Keep going, and plan the day around his joints.
 - Go home while he still has energy left. Ending on a good note beats one more shop.
 
 The next day, check in without making a fuss. "Good day yesterday. How are the knees?" If it was too much, trim the next one a little and try again.
+
+A small thank-you for reading this far: I've put a full sample week from our Club online, free. It has a ten-minute wake-up routine your parent can do from the edge of the bed and a simple recipe you could cook together on your next visit. Print it and bring it along.
 
 Andre
 ====

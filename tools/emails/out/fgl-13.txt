@@ -12,8 +12,10 @@ Bring your morning numbers too, the time from getting up to moving easily. "Abou
 
 And if you're thinking about a supplement or a new kind of exercise, ask about it there, especially if you take a blood thinner or other daily medicines.
 
+Read the full email: {$url}
+
 Andre
 
-Read more free articles: https://hingewellco.com/articles.html
+Open your free sample week: https://hingewellco.com/shop/sample-week.html
 
 Unsubscribe: {$unsubscribe}

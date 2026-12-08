@@ -247,7 +247,7 @@ key: nbl-13
 group: notbuy
 subject: Change one thing at a time
 pre: The only way to know what's working.
-button: Read more free articles | https://hingewellco.com/articles.html
+button: Open your free sample week | https://hingewellco.com/shop/sample-week.html
 ---
 Hi {$name|default('there')},
 
@@ -260,6 +260,8 @@ Try it the other way. Change one thing, keep everything else the same, and give 
 If the number moves, keep it. If it doesn't, drop it and try the next thing.
 
 It's slower at the start. It's much cheaper by the end, and you finish with a short list of things you know work for you.
+
+And since you've read this far, a small thank-you. I've put a full sample week from our Club online for you: a ten-minute wake-up routine, a simple recipe and a short letter. It costs nothing, and it's a good first thing to test with the one-change rule.
 
 Andre
 ====

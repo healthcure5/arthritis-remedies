@@ -11,8 +11,10 @@ Keep going, and plan the day around his joints.
 
 The next day, check in without making a fuss. "Good day yesterday. How are the knees?" If it was too much, trim the next one a little and try again.
 
+Read the full email: {$url}
+
 Andre
 
-Read more free articles: https://hingewellco.com/articles.html
+Open your free sample week: https://hingewellco.com/shop/sample-week.html
 
 Unsubscribe: {$unsubscribe}

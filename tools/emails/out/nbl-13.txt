@@ -10,8 +10,10 @@ If the number moves, keep it. If it doesn't, drop it and try the next thing.
 
 It's slower at the start. It's much cheaper by the end, and you finish with a short list of things you know work for you.
 
+Read the full email: {$url}
+
 Andre
 
-Read more free articles: https://hingewellco.com/articles.html
+Open your free sample week: https://hingewellco.com/shop/sample-week.html
 
 Unsubscribe: {$unsubscribe}
