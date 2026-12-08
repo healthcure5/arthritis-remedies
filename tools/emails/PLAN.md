@@ -49,3 +49,7 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - Milestones: Day 7 reply offer (Andre writes back with a next-week tip), Day 14 asks what's still hard, Day 21 affirmation, Day 25 serious, Day 30 thank-you personal note promise.
 - These replies need answers from Andre: Day 0, 4, 7, 14, 30.
 - Delivery email (205116438038448025): added "The more you tell us, the better it fits..." paragraph.
+
+## Dec 8: Easier Mornings Challenge F Formula pass (live, 204873280085034566)
+- One personal line added before "Andre" on the invitation and Days 1 to 5 (HTML and plain text). The follow-up email was left as is.
+- Invitation: the "side-eye" line for people who have tried everything. Day 1: offer to swap a move by reply (Andre answers these). Day 2: warm-water joke. Day 3: credit for the stands. Day 4: fridge joke. Day 5: "you showed up" affirmation.
