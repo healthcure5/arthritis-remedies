@@ -968,7 +968,7 @@ function foot(){
   <div class="today"><b>Today's small step</b><p class="what">${t.txt?esc(t.txt):"Today's step is done. Well done."}</p>
   ${t.txt?`<button class="btn light" id="fdone" type="button">✓ Done for today</button>`:''}</div>
   <p>Days you've shown up so far: <b style="color:#fff">${daysShown()}</b>. Missed a day? Nothing is lost. Just pick up where you left off.</p>
-  <p class="fine"><span class="fdisc">${esc(D.disclaimer)}<br></span>Questions? Email <a href="mailto:arthritis@hingewellco.com">arthritis@hingewellco.com</a>. © Hingewell</p></div>`;
+  <p class="fine"><span class="fdisc">${esc(D.disclaimer)}<br></span>Questions? Email <a href="mailto:arthritis@hingewellco.com">arthritis@hingewellco.com</a>. © Hingewell Co.</p></div>`;
   const b=document.getElementById('fdone');if(b)b.onclick=()=>{S.days[t.w.n+'-'+t.i]=true;mark();erupt(b);toast('Step done. That counts.');foot();checkBadges();if(app.querySelector('.today-card'))setTimeout(home,800);};
 }
 function todayCard(){
