@@ -42,3 +42,10 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - Program: welcome offers a personal reply pointing to the right lessons; touches in B1, B2, B3, B7, B14.
 - Book/Program/member edits were done live only (no src files for those series).
 - NEXT: Section 6, Club welcome + Sunday campaigns (tools/club/month1.json, build_club.py, ml_campaign.py).
+
+## Dec 8: Personal Joint Plan F Formula pass (live)
+- Automation 205027652819485850: a personal note from Andre added before the signature on all 31 emails (welcome + Days 1-30), plain texts updated with the note and "Andre".
+- Notes live in tools/personal-plan/andre_notes.py (not yet wired into tools/dec2/email_copy.py; rebuild would drop them).
+- Milestones: Day 7 reply offer (Andre writes back with a next-week tip), Day 14 asks what's still hard, Day 21 affirmation, Day 25 serious, Day 30 thank-you personal note promise.
+- These replies need answers from Andre: Day 0, 4, 7, 14, 30.
+- Delivery email (205116438038448025): added "The more you tell us, the better it fits..." paragraph.
