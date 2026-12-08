@@ -1,0 +1,6860 @@
+{
+"plan": {
+"habits": [
+{
+"i": 0,
+"old": 0,
+"before": []
+},
+{
+"i": 1,
+"old": 1,
+"before": []
+},
+{
+"i": 2,
+"old": 2,
+"before": []
+},
+{
+"i": 3,
+"new": 0,
+"before": [],
+"texts": [
+"If that sounds like your mornings, you’re in good company. About 53 million American adults live with arthritis, and more than half of them are under 65, and many of us were never told which everyday habits make it worse. This book names seven. You’ll probably recognize a few, and that’s good news, because a habit you can see is a habit you can change."
+]
+},
+{
+"i": 4,
+"old": 4,
+"before": []
+},
+{
+"i": 5,
+"old": 5,
+"before": [
+[
+"pause",
+3.5
+]
+]
+},
+{
+"i": 6,
+"old": 6,
+"before": []
+},
+{
+"i": 7,
+"old": 7,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 8,
+"old": 8,
+"before": []
+},
+{
+"i": 9,
+"new": 1,
+"before": [],
+"texts": [
+"“My knees are just old.” “My mother had it too.” You’ve probably said it to a doctor, a friend, or yourself in the mirror. Sometimes it’s a doctor who says it, and it’s easy to take that as the final word. It sounds sensible, and it lets the arthritis off the hook."
+]
+},
+{
+"i": 10,
+"old": 10,
+"before": []
+},
+{
+"i": 11,
+"old": 11,
+"before": []
+},
+{
+"i": 12,
+"old": 12,
+"before": []
+},
+{
+"i": 13,
+"old": 13,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 14,
+"old": 14,
+"before": []
+},
+{
+"i": 15,
+"old": 15,
+"before": []
+},
+{
+"i": 16,
+"old": 16,
+"before": []
+},
+{
+"i": 17,
+"old": 11,
+"before": []
+},
+{
+"i": 18,
+"old": 18,
+"before": []
+},
+{
+"i": 19,
+"old": 19,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 20,
+"old": 20,
+"before": []
+},
+{
+"i": 21,
+"new": 2,
+"before": [],
+"texts": [
+"The hip aches, so you lie awake. You give up around five and run the day on coffee. Or you stay up late, because evening is the only time nothing hurts. Or the day goes fine, and the pain gets louder once the house goes quiet. Either way, a good night’s sleep has become something that happens to other people."
+]
+},
+{
+"i": 22,
+"old": 22,
+"before": []
+},
+{
+"i": 23,
+"old": 11,
+"before": []
+},
+{
+"i": 24,
+"old": 24,
+"before": []
+},
+{
+"i": 25,
+"old": 25,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 26,
+"old": 26,
+"before": []
+},
+{
+"i": 27,
+"old": 27,
+"before": []
+},
+{
+"i": 28,
+"old": 28,
+"before": []
+},
+{
+"i": 29,
+"old": 11,
+"before": []
+},
+{
+"i": 30,
+"old": 30,
+"before": []
+},
+{
+"i": 31,
+"old": 31,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 32,
+"old": 32,
+"before": []
+},
+{
+"i": 33,
+"old": 33,
+"before": []
+},
+{
+"i": 34,
+"old": 34,
+"before": []
+},
+{
+"i": 35,
+"old": 11,
+"before": []
+},
+{
+"i": 36,
+"old": 36,
+"before": []
+},
+{
+"i": 37,
+"old": 37,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 38,
+"old": 38,
+"before": []
+},
+{
+"i": 39,
+"old": 39,
+"before": []
+},
+{
+"i": 40,
+"old": 40,
+"before": []
+},
+{
+"i": 41,
+"old": 11,
+"before": []
+},
+{
+"i": 42,
+"old": 42,
+"before": []
+},
+{
+"i": 43,
+"old": 43,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 44,
+"old": 44,
+"before": []
+},
+{
+"i": 45,
+"old": 45,
+"before": []
+},
+{
+"i": 46,
+"old": 46,
+"before": []
+},
+{
+"i": 47,
+"old": 11,
+"before": []
+},
+{
+"i": 48,
+"old": 48,
+"before": []
+},
+{
+"i": 49,
+"old": 49,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 50,
+"old": 50,
+"before": []
+},
+{
+"i": 51,
+"old": 51,
+"before": []
+},
+{
+"i": 52,
+"old": 52,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 53,
+"old": 53,
+"before": []
+},
+{
+"i": 54,
+"new": 3,
+"before": [],
+"texts": [
+"Most of the fixes are small enough to start today."
+]
+},
+{
+"i": 55,
+"old": 55,
+"before": [
+[
+"pause",
+3.5
+]
+]
+},
+{
+"i": 56,
+"old": 56,
+"before": []
+},
+{
+"i": 57,
+"old": 57,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 58,
+"old": 58,
+"before": []
+},
+{
+"i": 59,
+"old": 59,
+"before": []
+},
+{
+"i": 60,
+"old": 60,
+"before": []
+},
+{
+"i": 61,
+"old": 61,
+"before": []
+},
+{
+"i": 62,
+"old": 62,
+"before": []
+},
+{
+"i": 63,
+"old": 63,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 64,
+"old": 64,
+"before": []
+},
+{
+"i": 65,
+"old": 65,
+"before": []
+},
+{
+"i": 66,
+"old": 66,
+"before": []
+},
+{
+"i": 67,
+"new": 4,
+"before": [],
+"texts": [
+"On a good day, resist the urge to catch up on everything at once. Break the big jobs into short blocks with real rests in between. And if a joint is clearly sorer two hours after moving than it was before, do a little less next time, but don’t stop. Muscles get stronger with regular exercise at any age, from your 20s to your 90s. It isn’t too late for you, and it’s never too early."
+]
+},
+{
+"i": 68,
+"old": 68,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 69,
+"old": 69,
+"before": []
+},
+{
+"i": 70,
+"old": 70,
+"before": []
+},
+{
+"i": 71,
+"old": 71,
+"before": []
+},
+{
+"i": 72,
+"new": 5,
+"before": [],
+"texts": [
+"Before bed, take a warm shower or put a warm pack on your stiffest joint so it loosens enough to let you rest, and tuck a pillow between or under your knees to take the strain off. Keep coffee and caffeinated tea to the morning. If pain wakes you, change position before anything else, and move your ankles and hands a little under the covers. If pain wakes you most nights, tell your doctor, because night pain can point to inflammation."
+]
+},
+{
+"i": 73,
+"old": 73,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 74,
+"old": 74,
+"before": []
+},
+{
+"i": 75,
+"old": 75,
+"before": []
+},
+{
+"i": 76,
+"old": 76,
+"before": []
+},
+{
+"i": 77,
+"old": 77,
+"before": []
+},
+{
+"i": 78,
+"old": 78,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 79,
+"old": 79,
+"before": []
+},
+{
+"i": 80,
+"old": 80,
+"before": []
+},
+{
+"i": 81,
+"old": 81,
+"before": []
+},
+{
+"i": 82,
+"new": 6,
+"before": [],
+"texts": [
+"Keep fresh ginger tea going through the day, and cook with ginger, garlic and turmeric. On a blood thinner, or told to avoid ibuprofen? Ask your pharmacist which pain relievers and creams are safe with your medicines. If you still need a pain pill, take it with food and tell your doctor how often you use it. The same goes for supplements: one at a time, and only after speaking with your doctor. And if you take prescribed medicine for rheumatoid arthritis or gout, keep taking it. Change it only after speaking with your doctor."
+]
+},
+{
+"i": 83,
+"old": 83,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 84,
+"old": 84,
+"before": []
+},
+{
+"i": 85,
+"old": 85,
+"before": []
+},
+{
+"i": 86,
+"old": 86,
+"before": []
+},
+{
+"i": 87,
+"new": 7,
+"before": [],
+"texts": [
+"Go in prepared. Jot down which joints hurt, when it started and how long your mornings take to loosen up, then ask plainly, “Which kind of arthritis could this be?” And don’t wait for an appointment at all if a single joint turns suddenly hot, red and very painful, especially with a fever. Get care the same day, because it can be an infection. And if anyone, even a doctor, tells you it’s just your age, it’s fair to ask, “What else could it be?” and “Could I see a specialist or a physical therapist?”"
+]
+},
+{
+"i": 88,
+"old": 88,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 89,
+"old": 89,
+"before": []
+},
+{
+"i": 90,
+"old": 90,
+"before": []
+},
+{
+"i": 91,
+"old": 91,
+"before": []
+},
+{
+"i": 92,
+"new": 8,
+"before": [],
+"texts": [
+"Then let someone in. Tell one person what a hard morning is really like. You may be surprised how much lighter it feels to say it out loud. And ask your local YMCA, community center or Area Agency on Aging about a free arthritis self-management workshop. Many now run online too, so you can join from home, where you’ll sit with people who know exactly what you mean."
+]
+},
+{
+"i": 93,
+"old": 93,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 94,
+"old": 94,
+"before": []
+},
+{
+"i": 95,
+"old": 95,
+"before": []
+},
+{
+"i": 96,
+"old": 96,
+"before": []
+},
+{
+"i": 97,
+"old": 97,
+"before": []
+},
+{
+"i": 98,
+"old": 98,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 99,
+"old": 99,
+"before": []
+},
+{
+"i": 100,
+"old": 100,
+"before": []
+},
+{
+"i": 101,
+"old": 101,
+"before": []
+},
+{
+"i": 102,
+"old": 102,
+"before": []
+},
+{
+"i": 103,
+"new": 9,
+"before": [],
+"texts": [
+"What helps when pain keeps me up at night?"
+]
+},
+{
+"i": 104,
+"old": 103,
+"before": []
+},
+{
+"i": 105,
+"old": 104,
+"before": []
+},
+{
+"i": 106,
+"new": 10,
+"before": [],
+"texts": [
+"That’s less than one month of most joint supplements, and you keep it for good. You’ll find it at hingewellco.com."
+]
+},
+{
+"i": 107,
+"old": 106,
+"before": []
+},
+{
+"i": 108,
+"old": 107,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 109,
+"old": 108,
+"before": []
+},
+{
+"i": 110,
+"new": 11,
+"before": [],
+"texts": [
+"That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+]
+}
+],
+"notbuy": [
+{
+"i": 0,
+"old": 0,
+"before": []
+},
+{
+"i": 1,
+"old": 1,
+"before": []
+},
+{
+"i": 2,
+"new": 12,
+"before": [],
+"texts": [
+"Open the cabinet and count. A bottle for cartilage. A copper sleeve that came with a good story. A box of “arthritis” pain pills that cost twice what the plain ones did. Maybe a clinic has even quoted you a few thousand dollars for a shot that’s supposed to grow your knee back. Years of trying, and the stairs still aren’t any easier."
+]
+},
+{
+"i": 3,
+"old": 3,
+"before": []
+},
+{
+"i": 4,
+"new": 13,
+"before": [],
+"texts": [
+"This book comes in two halves. The first names seven things people with arthritis spend money on that research says don’t earn it. Read them all before you turn to the second half, which covers what does help. Most of it costs little or nothing.",
+"Before you go on, count the bottles you take for your joints. Keep the number in mind."
+]
+},
+{
+"i": 6,
+"old": 6,
+"before": [
+[
+"pause",
+3.5
+]
+]
+},
+{
+"i": 7,
+"new": 14,
+"before": [],
+"texts": [
+"Read these slowly. Notice each one you’ve bought, or are thinking about buying.",
+"None of them sounds silly in the store or on the screen. That’s how they sell. Each one comes with a confident label, a few happy stories, and a price that seems fair until you add up the months."
+]
+},
+{
+"i": 9,
+"old": 9,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 10,
+"old": 10,
+"before": []
+},
+{
+"i": 11,
+"new": 15,
+"before": [],
+"texts": [
+"It’s the best-selling joint supplement in America, and the bottle often promises to “support cartilage.” Plenty of people take it for years on hope alone. Some doctors now tell their patients plainly that it’s a waste of money.",
+"The biggest US study, the NIH’s GAIT trial, followed 1,583 people with knee arthritis. Overall, glucosamine, chondroitin or both did no better than a sugar pill. A two-year Dutch study of hip arthritis found the same thing, and US arthritis guidelines strongly recommend against glucosamine."
+]
+},
+{
+"i": 13,
+"old": 13,
+"before": []
+},
+{
+"i": 14,
+"old": 14,
+"before": []
+},
+{
+"i": 15,
+"old": 15,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 16,
+"new": 16,
+"before": [],
+"texts": [
+"Stem cell and “regenerative” shots.",
+"This is the most expensive item in the book. Clinics advertise shots of stem cells, or of PRP (platelet-rich plasma, made from your own blood), that will “regrow cartilage” and help you skip a knee replacement. People in their 70s and even 90s are being quoted $2,000 to $7,000, paid out of pocket, because insurance won’t cover it. Often there’s no guarantee.",
+"The FDA hasn’t approved any stem cell treatment for arthritis, and it has warned about unapproved stem cell shots causing infections and even blindness. US arthritis guidelines strongly recommend against both stem cell and PRP shots for knee and hip arthritis, because the studies so far don’t show they work."
+]
+},
+{
+"i": 19,
+"old": 13,
+"before": []
+},
+{
+"i": 20,
+"new": 17,
+"before": [],
+"texts": [
+"Thousands of dollars that could have paid for years of physical therapy, a good knee brace and a pool membership, with real risks on top."
+]
+},
+{
+"i": 21,
+"old": 21,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 22,
+"new": 18,
+"before": [],
+"texts": [
+"Copper bracelets, gloves and sleeves.",
+"Copper used to mean a bracelet from the county fair. Now it’s copper gloves, copper knee sleeves and copper socks, usually sold with a story from someone who swears by theirs.",
+"In a University of York study, 70 people with rheumatoid arthritis wore copper bracelets and magnetic wrist straps for months. Pain, swelling and blood tests didn’t change any more than with dummy bracelets. Gloves fared no better: in a UK trial of about 200 people with inflammatory arthritis in their hands, snug compression gloves eased pain no more than loose gloves did.",
+"If a glove keeps your hands warm on a cold morning, enjoy the warmth. A plain pair of gloves does that too."
+]
+},
+{
+"i": 26,
+"old": 13,
+"before": []
+},
+{
+"i": 27,
+"new": 19,
+"before": [],
+"texts": [
+"You pay extra for the word “copper,” while inflammation that needs real attention carries on."
+]
+},
+{
+"i": 28,
+"old": 27,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 29,
+"new": 20,
+"before": [],
+"texts": [
+"Brand-name “arthritis” pain pills.",
+"The box says arthritis in big letters, and it costs more than the plain one on the shelf below. One woman in an arthritis group spent $15 on it and wrote that it didn’t work.",
+"Turn the box over. Tylenol 8 HR Arthritis Pain is 650 mg of extended-release acetaminophen, the same medicine as the store-brand “8 hour” or “arthritis pain” bottle, which often costs about half as much. The word on the front doesn’t change what’s inside.",
+"While you’re reading the back, check the other medicines you take. Many cold and sleep products also contain acetaminophen, and doubling up can harm your liver."
+]
+},
+{
+"i": 33,
+"old": 13,
+"before": []
+},
+{
+"i": 34,
+"new": 21,
+"before": [],
+"texts": [
+"Paying double for a name, every month, for the same pill."
+]
+},
+{
+"i": 35,
+"old": 33,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 36,
+"new": 22,
+"before": [],
+"texts": [
+"“Miracle” joint pills from TV, the internet and flea markets.",
+"Some come with a free trial on TV that turns into a new bottle and a new charge every month, often without much warning. Others turn up online, at flea markets and in small shops, promising fast, all-natural relief.",
+"The subscription ones are hard to stop, and the claims usually rest on small studies paid for by the company that sells them. The imported ones can be worse. The FDA has found that many of them secretly contain prescription drugs that aren’t on the label, like steroids and diclofenac. One brand, Artri King, was linked to serious side effects, including liver damage and dangerous withdrawal when people stopped taking it."
+]
+},
+{
+"i": 39,
+"old": 13,
+"before": []
+},
+{
+"i": 40,
+"new": 23,
+"before": [],
+"texts": [
+"A charge on your card you never meant to keep paying, or hidden steroids with none of the checks that come with a prescription."
+]
+},
+{
+"i": 41,
+"old": 39,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 42,
+"new": 24,
+"before": [],
+"texts": [
+"TENS units and joint gadgets.",
+"TENS machines send small electric pulses through pads on your skin, and they’re sold everywhere for arthritis. So are vibration plates, massagers and light wands, each one shown on a smiling person who used to hurt.",
+"US arthritis guidelines strongly recommend against TENS for knee and hip arthritis, because the studies haven’t shown it helps. The other gadgets have even less behind them. One woman was told by her physical therapist that a vibration plate would be a waste of money, and she still felt drawn to buy one. That pull is exactly what the ads count on."
+]
+},
+{
+"i": 45,
+"old": 13,
+"before": []
+},
+{
+"i": 46,
+"new": 25,
+"before": [],
+"texts": [
+"Anywhere from $30 to several hundred dollars for a machine that ends up in the closet."
+]
+},
+{
+"i": 47,
+"old": 45,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 48,
+"old": 46,
+"before": []
+},
+{
+"i": 49,
+"old": 47,
+"before": []
+},
+{
+"i": 50,
+"old": 48,
+"before": []
+},
+{
+"i": 51,
+"old": 49,
+"before": []
+},
+{
+"i": 52,
+"old": 13,
+"before": []
+},
+{
+"i": 53,
+"old": 51,
+"before": []
+},
+{
+"i": 54,
+"new": 26,
+"before": [
+[
+"pause",
+2.2
+]
+],
+"texts": [
+"One to ask about first: CBD.",
+"Nearly 8 in 10 people in an Arthritis Foundation poll were using CBD, had used it or were thinking about it. The research so far is thin, and in a Danish trial of people with hand arthritis and psoriatic arthritis, CBD did no better than a dummy treatment. Products aren’t well regulated, so what’s in the bottle may not match the label, and CBD can clash with some medicines, including blood thinners. If you want to try it, ask your pharmacist first, and don’t let it replace medicine your doctor prescribed."
+]
+},
+{
+"i": 56,
+"old": 52,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 57,
+"old": 53,
+"before": []
+},
+{
+"i": 58,
+"new": 27,
+"before": [],
+"texts": [
+"Americans have spent hundreds of millions of dollars a year on glucosamine and chondroitin alone, and the largest trials found no real benefit. One shot at a stem cell clinic can cost more than several years of those bottles.",
+"Now add up a year of your own: the bottles, the sleeves, the gadgets, maybe a clinic bill. Most people are surprised by the total, and their joints feel no different for it."
+]
+},
+{
+"i": 60,
+"old": 56,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 61,
+"old": 57,
+"before": []
+},
+{
+"i": 62,
+"old": 58,
+"before": []
+},
+{
+"i": 63,
+"old": 59,
+"before": [
+[
+"pause",
+3.5
+]
+]
+},
+{
+"i": 64,
+"old": 60,
+"before": []
+},
+{
+"i": 65,
+"old": 61,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 66,
+"old": 62,
+"before": []
+},
+{
+"i": 67,
+"old": 63,
+"before": []
+},
+{
+"i": 68,
+"new": 28,
+"before": [],
+"texts": [
+"Try tai chi or water exercise. In a Tufts study of 204 people with knee arthritis, tai chi helped as much as physical therapy. Many YMCAs and community centers run arthritis classes for little or nothing, and a free arthritis self-management workshop, in person or online, is one of the things the guidelines recommend most strongly."
+]
+},
+{
+"i": 69,
+"old": 66,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 70,
+"old": 67,
+"before": []
+},
+{
+"i": 71,
+"old": 68,
+"before": []
+},
+{
+"i": 72,
+"old": 69,
+"before": []
+},
+{
+"i": 73,
+"old": 71,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 74,
+"old": 72,
+"before": []
+},
+{
+"i": 75,
+"old": 73,
+"before": []
+},
+{
+"i": 76,
+"old": 74,
+"before": []
+},
+{
+"i": 77,
+"old": 76,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 78,
+"old": 77,
+"before": []
+},
+{
+"i": 79,
+"old": 78,
+"before": []
+},
+{
+"i": 80,
+"old": 80,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 81,
+"old": 81,
+"before": []
+},
+{
+"i": 82,
+"old": 82,
+"before": []
+},
+{
+"i": 83,
+"old": 83,
+"before": []
+},
+{
+"i": 84,
+"old": 85,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 85,
+"new": 29,
+"before": [],
+"texts": [
+"Let the right tools take the strain.",
+"These are the things people with arthritis say they’d buy again. An electric jar opener, or one mounted under the cabinet, so lids stop winning. An electric can opener. Foam or built-up handles on your spoons, pens and toothbrush, or an electric toothbrush. A long-handled reacher.",
+"For knees and hips, guidelines strongly recommend a cane when walking hurts. Hold it in the hand opposite the sore side. A fitted knee brace can help a knee that aches when you walk, and a thumb splint can ease arthritis at the base of the thumb. A physical or occupational therapist can fit them properly. And wear supportive shoes with a cushioned sole."
+]
+},
+{
+"i": 88,
+"old": 89,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 89,
+"old": 90,
+"before": []
+},
+{
+"i": 90,
+"new": 30,
+"before": [],
+"texts": [
+"Take every bottle to your pharmacist and ask which ones clash with your medicines, and which you can drop. Ask your doctor to check your vitamin D level before you buy more. If a clinic offers you a shot, ask your doctor, “Do the arthritis guidelines recommend this?”"
+]
+},
+{
+"i": 91,
+"old": 92,
+"before": []
+},
+{
+"i": 92,
+"old": 94,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 93,
+"old": 95,
+"before": []
+},
+{
+"i": 94,
+"old": 96,
+"before": []
+},
+{
+"i": 95,
+"old": 97,
+"before": []
+},
+{
+"i": 96,
+"old": 98,
+"before": []
+},
+{
+"i": 97,
+"old": 99,
+"before": []
+},
+{
+"i": 98,
+"old": 100,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 99,
+"old": 101,
+"before": []
+},
+{
+"i": 100,
+"old": 102,
+"before": []
+},
+{
+"i": 101,
+"old": 103,
+"before": []
+},
+{
+"i": 102,
+"new": 31,
+"before": [],
+"texts": [
+"A stem cell or PRP shot.",
+"Copper bracelet, glove or sleeve.",
+"Brand-name “arthritis” pills.",
+"TV or imported “miracle” pills.",
+"TENS unit or joint gadget."
+]
+},
+{
+"i": 107,
+"old": 109,
+"before": []
+},
+{
+"i": 108,
+"new": 32,
+"before": [],
+"texts": [
+"CBD, without asking first."
+]
+},
+{
+"i": 109,
+"old": 110,
+"before": []
+},
+{
+"i": 110,
+"old": 111,
+"before": []
+},
+{
+"i": 111,
+"old": 112,
+"before": []
+},
+{
+"i": 112,
+"old": 113,
+"before": []
+},
+{
+"i": 113,
+"old": 114,
+"before": []
+},
+{
+"i": 114,
+"old": 115,
+"before": []
+},
+{
+"i": 115,
+"old": 116,
+"before": []
+},
+{
+"i": 116,
+"new": 33,
+"before": [],
+"texts": [
+"A jar opener that does the work.",
+"A cane, brace or splint, if you need one."
+]
+},
+{
+"i": 118,
+"old": 118,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 119,
+"old": 119,
+"before": []
+},
+{
+"i": 120,
+"old": 120,
+"before": []
+},
+{
+"i": 121,
+"old": 121,
+"before": []
+},
+{
+"i": 122,
+"old": 122,
+"before": []
+},
+{
+"i": 123,
+"new": 34,
+"before": [],
+"texts": [
+"What helps when pain keeps me up at night?"
+]
+},
+{
+"i": 124,
+"old": 123,
+"before": []
+},
+{
+"i": 125,
+"old": 124,
+"before": []
+},
+{
+"i": 126,
+"new": 35,
+"before": [],
+"texts": [
+"That’s less than one month of most joint supplements, and you keep it for good. You’ll find it at hingewellco.com."
+]
+},
+{
+"i": 127,
+"old": 126,
+"before": []
+},
+{
+"i": 128,
+"old": 127,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 129,
+"old": 128,
+"before": []
+},
+{
+"i": 130,
+"new": 36,
+"before": [],
+"texts": [
+"That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+]
+}
+],
+"parent": [
+{
+"i": 0,
+"old": 0,
+"before": []
+},
+{
+"i": 1,
+"old": 1,
+"before": []
+},
+{
+"i": 2,
+"old": 2,
+"before": []
+},
+{
+"i": 3,
+"new": 37,
+"before": [],
+"texts": [
+"So you do what loving people do. You tell them they look great today. You send an article about turmeric. You say, “My knee’s been bad too.” You mean every word, and sometimes it lands as the opposite of what you meant.",
+"This book comes in two halves. The first names seven things almost every caring son or daughter says or does, and what each one can cost. Read them all before you turn to the second half, where each one gets something better to say and do. There’s no blame here. Most of us have said every one.",
+"If it’s your husband or wife who has arthritis, read it anyway. Every page works the same way at home, and in arthritis groups, a husband or wife who doesn’t quite get it comes up all the time."
+]
+},
+{
+"i": 6,
+"old": 5,
+"before": []
+},
+{
+"i": 7,
+"old": 6,
+"before": [
+[
+"pause",
+3.5
+]
+]
+},
+{
+"i": 8,
+"old": 7,
+"before": []
+},
+{
+"i": 9,
+"old": 8,
+"before": []
+},
+{
+"i": 10,
+"old": 9,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 11,
+"new": 38,
+"before": [],
+"texts": [
+"“But you look fine.”",
+"What you mean: You seem better today, and I’m glad.",
+"What they may hear: I don’t believe how bad it gets.",
+"Arthritis comes and goes. Someone can wake up feeling all right and be in a flare by lunch, or be fine on Sunday and barely walk on Monday. On a good day they look like nothing is wrong, and that’s exactly when people decide the bad days must be exaggerated. “You were fine yesterday” stings for the same reason.",
+"This is the hurt people with arthritis bring up most. In one CreakyJoints survey of 692 people, nearly 9 in 10 said their friends and family don’t understand what it’s like."
+]
+},
+{
+"i": 16,
+"old": 14,
+"before": []
+},
+{
+"i": 17,
+"new": 39,
+"before": [],
+"texts": [
+"They stop telling you on the bad days, and “I’m fine” becomes the only answer you get."
+]
+},
+{
+"i": 18,
+"old": 16,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 19,
+"old": 38,
+"before": []
+},
+{
+"i": 20,
+"old": 39,
+"before": []
+},
+{
+"i": 21,
+"old": 40,
+"before": []
+},
+{
+"i": 22,
+"new": 40,
+"before": [],
+"texts": [
+"Age raises the risk of arthritis, but it doesn’t decide the future. There are more than 100 kinds of arthritis, more than half of American adults with it are under 65, and some kinds do their damage early unless a doctor catches them. Sometimes a doctor says it too, which makes it even easier to believe."
+]
+},
+{
+"i": 23,
+"old": 14,
+"before": []
+},
+{
+"i": 24,
+"old": 43,
+"before": []
+},
+{
+"i": 25,
+"old": 23,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 26,
+"new": 41,
+"before": [],
+"texts": [
+"Sending the cure.",
+"What you mean: I found something that might help. I bought you a bottle to try.",
+"What they may hear: You haven’t tried hard enough. Here’s another job.",
+"Most people with arthritis have already been handed a hundred ideas: the turmeric post, the article, the bottle someone swore by. One more can feel like homework. And not everything sold for arthritis is safe. Some products secretly contain prescription drugs, some clash with medicines like blood thinners, and some programs tell people to stop their prescribed medicine. Glucosamine, the best-selling joint supplement in the country, did no better overall than a sugar pill in the largest study."
+]
+},
+{
+"i": 30,
+"old": 14,
+"before": []
+},
+{
+"i": 31,
+"new": 42,
+"before": [],
+"texts": [
+"A bottle that sits unopened can make a parent feel they’ve let you down. They tune out, including the next time you find something that really would help."
+]
+},
+{
+"i": 32,
+"old": 30,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 33,
+"new": 43,
+"before": [],
+"texts": [
+"Telling them how to eat, weigh or move.",
+"What you mean: I want you to hurt less.",
+"What they may hear: This is your fault.",
+"“Have you tried losing weight?” “You should cut out gluten.” “You just need more exercise.” “You should really rest that.” Each one has some truth in it somewhere. Weight does matter for knees, food can matter, and movement helps.",
+"But your parent has almost certainly heard it already, often from a doctor. Coming from family, it sounds like blame. People with arthritis say weight comments are among the most hurtful things anyone says to them, and many say that if it were as simple as changing their diet, they’d have done it already."
+]
+},
+{
+"i": 38,
+"old": 14,
+"before": []
+},
+{
+"i": 39,
+"new": 44,
+"before": [],
+"texts": [
+"They feel judged at the dinner table, eat less with you and say less to you, and the real changes get harder, not easier."
+]
+},
+{
+"i": 40,
+"old": 37,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 41,
+"new": 45,
+"before": [],
+"texts": [
+"Doing it for them, or fighting about the cane.",
+"What you mean: Let me carry that. You need a cane, just use it.",
+"What they may hear: You can’t anymore. You’re old now."
+]
+},
+{
+"i": 44,
+"old": 20,
+"before": []
+},
+{
+"i": 45,
+"new": 46,
+"before": [],
+"texts": [
+"The cane is the same fight from the other side. Plenty of parents refuse a cane or walker because it makes them feel old, and the more family pushes, the harder they dig in."
+]
+},
+{
+"i": 46,
+"old": 14,
+"before": []
+},
+{
+"i": 47,
+"new": 47,
+"before": [],
+"texts": [
+"Hands and knees that are used less get weaker, a parent who feels useless often stops trying, and a parent who won’t use the cane is more likely to fall."
+]
+},
+{
+"i": 48,
+"old": 44,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 49,
+"new": 48,
+"before": [],
+"texts": [
+"Comparing, or shrinking it.",
+"What you mean: I get it. My knee’s been bad too. At least it’s not something worse.",
+"What they may hear: Yours is no big deal.",
+"Matching their pain with yours feels like closeness. So does looking on the bright side. But “my hands hurt in this weather too” or “at least it isn’t cancer” tells them their pain is ordinary, and it ends the conversation before they’ve finished."
+]
+},
+{
+"i": 53,
+"old": 14,
+"before": []
+},
+{
+"i": 54,
+"new": 49,
+"before": [],
+"texts": [
+"They feel brushed off, and they’re less likely to tell you the next time something’s wrong."
+]
+},
+{
+"i": 55,
+"old": 51,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 56,
+"old": 52,
+"before": []
+},
+{
+"i": 57,
+"old": 53,
+"before": []
+},
+{
+"i": 58,
+"old": 54,
+"before": []
+},
+{
+"i": 59,
+"old": 55,
+"before": []
+},
+{
+"i": 60,
+"old": 14,
+"before": []
+},
+{
+"i": 61,
+"old": 57,
+"before": []
+},
+{
+"i": 62,
+"old": 58,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 63,
+"old": 59,
+"before": []
+},
+{
+"i": 64,
+"old": 60,
+"before": []
+},
+{
+"i": 65,
+"old": 61,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 66,
+"old": 62,
+"before": []
+},
+{
+"i": 67,
+"old": 63,
+"before": []
+},
+{
+"i": 68,
+"old": 64,
+"before": [
+[
+"pause",
+3.5
+]
+]
+},
+{
+"i": 69,
+"old": 65,
+"before": []
+},
+{
+"i": 70,
+"old": 66,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 71,
+"new": 50,
+"before": [],
+"texts": [
+"Instead of “you look fine,” believe the bad days.",
+"Take a good day as a good day, and a bad day as real, even if yesterday looked easy. Ask which kind of day it is before you make plans. And if they have to cancel, make it easy: “No problem, we’ll do it next week.” Guilt about cancelling is one of the reasons people start hiding their pain.",
+"Try saying: “Is today a good day or a hard one?”"
+]
+},
+{
+"i": 74,
+"old": 70,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 75,
+"old": 83,
+"before": []
+},
+{
+"i": 76,
+"old": 84,
+"before": []
+},
+{
+"i": 77,
+"old": 85,
+"before": []
+},
+{
+"i": 78,
+"old": 86,
+"before": []
+},
+{
+"i": 79,
+"old": 74,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 80,
+"new": 51,
+"before": [],
+"texts": [
+"Instead of sending the cure, do one thing together.",
+"Cook a pot of lentil soup with garlic and greens. Bring fresh ginger over for tea. If they want to try something new, offer to go with them to ask the pharmacist, so it’s their choice and someone checks it against their medicines."
+]
+},
+{
+"i": 82,
+"old": 77,
+"before": []
+},
+{
+"i": 83,
+"old": 78,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 84,
+"new": 52,
+"before": [],
+"texts": [
+"Instead of advice, share the plate and the walk.",
+"You don’t need to say a word about weight or food. Cook a plant-rich meal and eat it together. Go for a short walk at their pace and call it a walk, not exercise. A walk is easier to keep up when someone’s walking with you. The hallway counts, and so does the end of the street and back."
+]
+},
+{
+"i": 86,
+"old": 69,
+"before": []
+},
+{
+"i": 87,
+"old": 82,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 88,
+"old": 71,
+"before": []
+},
+{
+"i": 89,
+"new": 53,
+"before": [],
+"texts": [
+"Ask before you take over. Then share the job: you hold the bowl, they stir. An electric jar opener or a long-handled reacher keeps a job theirs.",
+"For the cane, stop arguing and change who brings it up. Families on caregiver forums say it worked better when a doctor or physical therapist suggested it, when the parent picked one they liked the look of, or when everyone just called it a walking stick."
+]
+},
+{
+"i": 91,
+"old": 73,
+"before": []
+},
+{
+"i": 92,
+"old": 87,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 93,
+"new": 54,
+"before": [],
+"texts": [
+"Instead of comparing, stay with their story.",
+"Leave your own aches out of it for now. Say what you hear, then ask a question that lets them keep talking.",
+"Try saying: “That sounds really hard. What helps on days like this?”"
+]
+},
+{
+"i": 96,
+"old": 91,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 97,
+"old": 92,
+"before": []
+},
+{
+"i": 98,
+"old": 93,
+"before": []
+},
+{
+"i": 99,
+"old": 94,
+"before": []
+},
+{
+"i": 100,
+"old": 95,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 101,
+"old": 96,
+"before": []
+},
+{
+"i": 102,
+"old": 97,
+"before": []
+},
+{
+"i": 103,
+"old": 98,
+"before": []
+},
+{
+"i": 104,
+"old": 99,
+"before": []
+},
+{
+"i": 105,
+"new": 55,
+"before": [],
+"texts": [
+"Try a class. Tai chi or water exercise at the YMCA, a community center or the senior center. Go with them the first time."
+]
+},
+{
+"i": 106,
+"old": 101,
+"before": []
+},
+{
+"i": 107,
+"old": 102,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 108,
+"old": 103,
+"before": []
+},
+{
+"i": 109,
+"old": 104,
+"before": []
+},
+{
+"i": 110,
+"old": 105,
+"before": []
+},
+{
+"i": 111,
+"old": 106,
+"before": []
+},
+{
+"i": 112,
+"new": 56,
+"before": [],
+"texts": [
+"What helps when pain keeps me up at night?"
+]
+},
+{
+"i": 113,
+"old": 107,
+"before": []
+},
+{
+"i": 114,
+"new": 57,
+"before": [],
+"texts": [
+"A gift they keep for good. Less than a bunch of flowers that’s gone in a week. You’ll find it at hingewellco.com."
+]
+},
+{
+"i": 115,
+"old": 109,
+"before": []
+},
+{
+"i": 116,
+"old": 110,
+"before": [
+[
+"pause",
+2.2
+]
+]
+},
+{
+"i": 117,
+"old": 111,
+"before": []
+},
+{
+"i": 118,
+"new": 58,
+"before": [],
+"texts": [
+"That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+]
+}
+],
+"the-joint-reset": [
+{
+"i": 0,
+"old": 0,
+"before": []
+},
+{
+"i": 1,
+"old": 1,
+"before": [
+[
+"pause",
+3.0
+]
+]
+},
+{
+"i": 2,
+"old": 2,
+"before": []
+},
+{
+"i": 3,
+"old": 3,
+"before": []
+},
+{
+"i": 4,
+"old": 4,
+"before": []
+},
+{
+"i": 5,
+"old": 5,
+"before": [
+[
+"pause",
+3.0
+]
+]
+},
+{
+"i": 6,
+"old": 6,
+"before": []
+},
+{
+"i": 7,
+"old": 7,
+"before": []
+},
+{
+"i": 8,
+"old": 8,
+"before": []
+},
+{
+"i": 9,
+"old": 9,
+"before": []
+},
+{
+"i": 10,
+"old": 10,
+"before": []
+},
+{
+"i": 11,
+"new": 59,
+"before": [],
+"texts": [
+"One thing before you go on. Choose something you'd love to do with more ease three months from now. Kneeling in the garden. Getting through a work shift without counting the hours. Walking to the corner store. Getting down on the floor with a child or a grandchild, and getting back up again. Hold on to that picture. We'll come back to it at the end of the book, and every chapter between here and there is a step toward it."
+]
+},
+{
+"i": 12,
+"old": 12,
+"before": []
+},
+{
+"i": 13,
+"old": 13,
+"before": []
+},
+{
+"i": 14,
+"old": 14,
+"before": [
+[
+"pause",
+3.0
+]
+]
+},
+{
+"i": 15,
+"old": 15,
+"before": []
+},
+{
+"i": 16,
+"old": 16,
+"before": []
+},
+{
+"i": 17,
+"old": 17,
+"before": []
+},
+{
+"i": 18,
+"old": 18,
+"before": []
+},
+{
+"i": 19,
+"old": 19,
+"before": []
+},
+{
+"i": 20,
+"old": 20,
+"before": []
+},
+{
+"i": 21,
+"old": 21,
+"before": []
+},
+{
+"i": 22,
+"new": 60,
+"before": [],
+"texts": [
+"Can't take anti-inflammatory pills? If you take a blood thinner, have stomach or kidney trouble, or your doctor has told you to avoid ibuprofen and naproxen, everything above still works without them. Ask your pharmacist which pain relievers and creams are safe with your medicines, because some rub-on gels contain the same kind of drug."
+]
+},
+{
+"i": 23,
+"old": 22,
+"before": []
+},
+{
+"i": 24,
+"new": 61,
+"before": [
+[
+"pause",
+3.5
+]
+],
+"texts": [
+"Part one."
+]
+},
+{
+"i": 25,
+"old": 24,
+"before": [
+[
+"pause",
+1.5
+],
+[
+"say",
+"Chapter 1."
+]
+]
+},
+{
+"i": 26,
+"old": 25,
+"before": []
+},
+{
+"i": 27,
+"old": 26,
+"before": []
+},
+{
+"i": 28,
+"old": 27,
+"before": []
+},
+{
+"i": 29,
+"old": 28,
+"before": []
+},
+{
+"i": 30,
+"old": 29,
+"before": []
+},
+{
+"i": 31,
+"old": 30,
+"before": []
+},
+{
+"i": 32,
+"old": 31,
+"before": []
+},
+{
+"i": 33,
+"old": 32,
+"before": []
+},
+{
+"i": 34,
+"old": 33,
+"before": []
+},
+{
+"i": 35,
+"old": 34,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 2."
+]
+]
+},
+{
+"i": 36,
+"old": 35,
+"before": []
+},
+{
+"i": 37,
+"old": 36,
+"before": []
+},
+{
+"i": 38,
+"new": 62,
+"before": [],
+"texts": [
+"It isn't only an older person's illness. More than half of American adults with arthritis are of working age, between 18 and 64. Some kinds usually start young. Ankylosing spondylitis and related kinds tend to begin before 45, often as back pain that's worse at night and first thing, and eases once you move. Psoriatic arthritis most often starts between 30 and 55, and rheumatoid arthritis can begin at any age. If you're in your 20s or 30s and someone says you're too young for arthritis, that's a reason to ask more questions, not fewer. Everything in this book is written for you too."
+]
+},
+{
+"i": 39,
+"old": 37,
+"before": []
+},
+{
+"i": 40,
+"old": 38,
+"before": []
+},
+{
+"i": 41,
+"old": 39,
+"before": []
+},
+{
+"i": 42,
+"old": 40,
+"before": []
+},
+{
+"i": 43,
+"old": 41,
+"before": []
+},
+{
+"i": 44,
+"old": 42,
+"before": []
+},
+{
+"i": 45,
+"old": 43,
+"before": []
+},
+{
+"i": 46,
+"old": 44,
+"before": []
+},
+{
+"i": 47,
+"old": 45,
+"before": []
+},
+{
+"i": 48,
+"old": 46,
+"before": []
+},
+{
+"i": 49,
+"old": 47,
+"before": []
+},
+{
+"i": 50,
+"old": 48,
+"before": []
+},
+{
+"i": 51,
+"old": 49,
+"before": []
+},
+{
+"i": 52,
+"old": 50,
+"before": []
+},
+{
+"i": 53,
+"old": 51,
+"before": []
+},
+{
+"i": 54,
+"old": 52,
+"before": []
+},
+{
+"i": 55,
+"old": 53,
+"before": []
+},
+{
+"i": 56,
+"old": 54,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 3."
+]
+]
+},
+{
+"i": 57,
+"old": 55,
+"before": []
+},
+{
+"i": 58,
+"old": 56,
+"before": []
+},
+{
+"i": 59,
+"old": 57,
+"before": []
+},
+{
+"i": 60,
+"old": 58,
+"before": []
+},
+{
+"i": 61,
+"old": 59,
+"before": []
+},
+{
+"i": 62,
+"old": 60,
+"before": []
+},
+{
+"i": 63,
+"old": 61,
+"before": []
+},
+{
+"i": 64,
+"old": 62,
+"before": []
+},
+{
+"i": 65,
+"old": 63,
+"before": []
+},
+{
+"i": 66,
+"old": 64,
+"before": []
+},
+{
+"i": 67,
+"old": 65,
+"before": []
+},
+{
+"i": 68,
+"old": 66,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 4."
+]
+]
+},
+{
+"i": 69,
+"old": 67,
+"before": []
+},
+{
+"i": 70,
+"old": 68,
+"before": []
+},
+{
+"i": 71,
+"old": 69,
+"before": []
+},
+{
+"i": 72,
+"old": 70,
+"before": []
+},
+{
+"i": 73,
+"old": 71,
+"before": []
+},
+{
+"i": 74,
+"old": 72,
+"before": []
+},
+{
+"i": 75,
+"old": 73,
+"before": []
+},
+{
+"i": 76,
+"old": 74,
+"before": []
+},
+{
+"i": 77,
+"old": 75,
+"before": []
+},
+{
+"i": 78,
+"old": 76,
+"before": []
+},
+{
+"i": 79,
+"old": 77,
+"before": []
+},
+{
+"i": 80,
+"old": 78,
+"before": []
+},
+{
+"i": 81,
+"old": 79,
+"before": []
+},
+{
+"i": 82,
+"old": 80,
+"before": []
+},
+{
+"i": 83,
+"old": 81,
+"before": []
+},
+{
+"i": 84,
+"old": 82,
+"before": []
+},
+{
+"i": 85,
+"old": 83,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 5."
+]
+]
+},
+{
+"i": 86,
+"old": 84,
+"before": []
+},
+{
+"i": 87,
+"old": 85,
+"before": []
+},
+{
+"i": 88,
+"old": 86,
+"before": []
+},
+{
+"i": 89,
+"old": 87,
+"before": []
+},
+{
+"i": 90,
+"old": 88,
+"before": []
+},
+{
+"i": 91,
+"old": 89,
+"before": []
+},
+{
+"i": 92,
+"old": 90,
+"before": []
+},
+{
+"i": 93,
+"old": 91,
+"before": []
+},
+{
+"i": 94,
+"old": 92,
+"before": []
+},
+{
+"i": 95,
+"old": 93,
+"before": []
+},
+{
+"i": 96,
+"old": 94,
+"before": []
+},
+{
+"i": 97,
+"old": 95,
+"before": []
+},
+{
+"i": 98,
+"old": 96,
+"before": []
+},
+{
+"i": 99,
+"old": 97,
+"before": []
+},
+{
+"i": 100,
+"old": 98,
+"before": []
+},
+{
+"i": 101,
+"old": 99,
+"before": []
+},
+{
+"i": 102,
+"old": 100,
+"before": []
+},
+{
+"i": 103,
+"old": 101,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 6."
+]
+]
+},
+{
+"i": 104,
+"old": 102,
+"before": []
+},
+{
+"i": 105,
+"old": 103,
+"before": []
+},
+{
+"i": 106,
+"old": 104,
+"before": []
+},
+{
+"i": 107,
+"old": 105,
+"before": []
+},
+{
+"i": 108,
+"old": 106,
+"before": []
+},
+{
+"i": 109,
+"old": 107,
+"before": []
+},
+{
+"i": 110,
+"old": 108,
+"before": []
+},
+{
+"i": 111,
+"old": 109,
+"before": []
+},
+{
+"i": 112,
+"old": 110,
+"before": []
+},
+{
+"i": 113,
+"old": 111,
+"before": []
+},
+{
+"i": 114,
+"old": 112,
+"before": []
+},
+{
+"i": 115,
+"old": 113,
+"before": []
+},
+{
+"i": 116,
+"old": 114,
+"before": []
+},
+{
+"i": 117,
+"old": 115,
+"before": []
+},
+{
+"i": 118,
+"old": 116,
+"before": []
+},
+{
+"i": 119,
+"old": 117,
+"before": []
+},
+{
+"i": 120,
+"old": 118,
+"before": []
+},
+{
+"i": 121,
+"old": 119,
+"before": []
+},
+{
+"i": 122,
+"old": 120,
+"before": []
+},
+{
+"i": 123,
+"old": 121,
+"before": []
+},
+{
+"i": 124,
+"old": 122,
+"before": []
+},
+{
+"i": 125,
+"old": 123,
+"before": []
+},
+{
+"i": 126,
+"old": 124,
+"before": []
+},
+{
+"i": 127,
+"old": 125,
+"before": []
+},
+{
+"i": 128,
+"old": 126,
+"before": []
+},
+{
+"i": 129,
+"old": 127,
+"before": []
+},
+{
+"i": 130,
+"old": 128,
+"before": []
+},
+{
+"i": 131,
+"old": 129,
+"before": []
+},
+{
+"i": 132,
+"old": 130,
+"before": []
+},
+{
+"i": 133,
+"old": 131,
+"before": []
+},
+{
+"i": 134,
+"old": 132,
+"before": []
+},
+{
+"i": 135,
+"old": 133,
+"before": []
+},
+{
+"i": 136,
+"old": 134,
+"before": []
+},
+{
+"i": 137,
+"old": 135,
+"before": []
+},
+{
+"i": 138,
+"old": 136,
+"before": []
+},
+{
+"i": 139,
+"old": 137,
+"before": []
+},
+{
+"i": 140,
+"old": 138,
+"before": []
+},
+{
+"i": 141,
+"new": 63,
+"before": [
+[
+"pause",
+3.5
+]
+],
+"texts": [
+"Part two."
+]
+},
+{
+"i": 142,
+"old": 140,
+"before": [
+[
+"pause",
+1.5
+],
+[
+"say",
+"Chapter 7."
+]
+]
+},
+{
+"i": 143,
+"old": 141,
+"before": []
+},
+{
+"i": 144,
+"old": 142,
+"before": []
+},
+{
+"i": 145,
+"old": 143,
+"before": []
+},
+{
+"i": 146,
+"old": 144,
+"before": []
+},
+{
+"i": 147,
+"old": 145,
+"before": []
+},
+{
+"i": 148,
+"old": 146,
+"before": []
+},
+{
+"i": 149,
+"old": 147,
+"before": []
+},
+{
+"i": 150,
+"old": 148,
+"before": []
+},
+{
+"i": 151,
+"old": 149,
+"before": []
+},
+{
+"i": 152,
+"old": 150,
+"before": []
+},
+{
+"i": 153,
+"old": 151,
+"before": []
+},
+{
+"i": 154,
+"old": 152,
+"before": []
+},
+{
+"i": 155,
+"old": 153,
+"before": []
+},
+{
+"i": 156,
+"old": 154,
+"before": []
+},
+{
+"i": 157,
+"old": 155,
+"before": []
+},
+{
+"i": 158,
+"old": 156,
+"before": []
+},
+{
+"i": 159,
+"old": 157,
+"before": []
+},
+{
+"i": 160,
+"old": 158,
+"before": []
+},
+{
+"i": 161,
+"old": 159,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 8."
+]
+]
+},
+{
+"i": 162,
+"old": 160,
+"before": []
+},
+{
+"i": 163,
+"old": 161,
+"before": []
+},
+{
+"i": 164,
+"old": 108,
+"before": []
+},
+{
+"i": 165,
+"old": 163,
+"before": []
+},
+{
+"i": 166,
+"old": 164,
+"before": []
+},
+{
+"i": 167,
+"old": 165,
+"before": []
+},
+{
+"i": 168,
+"old": 108,
+"before": []
+},
+{
+"i": 169,
+"old": 167,
+"before": []
+},
+{
+"i": 170,
+"old": 168,
+"before": []
+},
+{
+"i": 171,
+"old": 169,
+"before": []
+},
+{
+"i": 172,
+"old": 170,
+"before": []
+},
+{
+"i": 173,
+"old": 171,
+"before": []
+},
+{
+"i": 174,
+"old": 172,
+"before": []
+},
+{
+"i": 175,
+"old": 173,
+"before": []
+},
+{
+"i": 176,
+"old": 174,
+"before": []
+},
+{
+"i": 177,
+"old": 175,
+"before": []
+},
+{
+"i": 178,
+"old": 176,
+"before": []
+},
+{
+"i": 179,
+"old": 177,
+"before": []
+},
+{
+"i": 180,
+"old": 172,
+"before": []
+},
+{
+"i": 181,
+"old": 179,
+"before": []
+},
+{
+"i": 182,
+"old": 180,
+"before": []
+},
+{
+"i": 183,
+"old": 181,
+"before": []
+},
+{
+"i": 184,
+"old": 182,
+"before": []
+},
+{
+"i": 185,
+"old": 183,
+"before": []
+},
+{
+"i": 186,
+"old": 116,
+"before": []
+},
+{
+"i": 187,
+"old": 185,
+"before": []
+},
+{
+"i": 188,
+"old": 186,
+"before": []
+},
+{
+"i": 189,
+"old": 116,
+"before": []
+},
+{
+"i": 190,
+"old": 188,
+"before": []
+},
+{
+"i": 191,
+"old": 189,
+"before": []
+},
+{
+"i": 192,
+"old": 108,
+"before": []
+},
+{
+"i": 193,
+"old": 191,
+"before": []
+},
+{
+"i": 194,
+"old": 192,
+"before": []
+},
+{
+"i": 195,
+"old": 193,
+"before": []
+},
+{
+"i": 196,
+"old": 194,
+"before": []
+},
+{
+"i": 197,
+"old": 195,
+"before": []
+},
+{
+"i": 198,
+"old": 196,
+"before": []
+},
+{
+"i": 199,
+"old": 197,
+"before": []
+},
+{
+"i": 200,
+"old": 172,
+"before": []
+},
+{
+"i": 201,
+"old": 199,
+"before": []
+},
+{
+"i": 202,
+"old": 200,
+"before": []
+},
+{
+"i": 203,
+"old": 172,
+"before": []
+},
+{
+"i": 204,
+"old": 202,
+"before": []
+},
+{
+"i": 205,
+"old": 203,
+"before": []
+},
+{
+"i": 206,
+"old": 195,
+"before": []
+},
+{
+"i": 207,
+"old": 205,
+"before": []
+},
+{
+"i": 208,
+"old": 206,
+"before": []
+},
+{
+"i": 209,
+"old": 207,
+"before": []
+},
+{
+"i": 210,
+"old": 195,
+"before": []
+},
+{
+"i": 211,
+"old": 209,
+"before": []
+},
+{
+"i": 212,
+"old": 210,
+"before": []
+},
+{
+"i": 213,
+"old": 211,
+"before": []
+},
+{
+"i": 214,
+"old": 212,
+"before": []
+},
+{
+"i": 215,
+"old": 213,
+"before": []
+},
+{
+"i": 216,
+"old": 214,
+"before": []
+},
+{
+"i": 217,
+"old": 215,
+"before": []
+},
+{
+"i": 218,
+"old": 216,
+"before": []
+},
+{
+"i": 219,
+"old": 116,
+"before": []
+},
+{
+"i": 220,
+"old": 218,
+"before": []
+},
+{
+"i": 221,
+"old": 219,
+"before": []
+},
+{
+"i": 222,
+"old": 220,
+"before": []
+},
+{
+"i": 223,
+"old": 221,
+"before": []
+},
+{
+"i": 224,
+"old": 222,
+"before": []
+},
+{
+"i": 225,
+"old": 223,
+"before": []
+},
+{
+"i": 226,
+"old": 224,
+"before": []
+},
+{
+"i": 227,
+"old": 225,
+"before": []
+},
+{
+"i": 228,
+"old": 226,
+"before": []
+},
+{
+"i": 229,
+"old": 227,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 9."
+]
+]
+},
+{
+"i": 230,
+"old": 228,
+"before": []
+},
+{
+"i": 231,
+"old": 229,
+"before": []
+},
+{
+"i": 232,
+"old": 230,
+"before": []
+},
+{
+"i": 233,
+"old": 108,
+"before": []
+},
+{
+"i": 234,
+"old": 232,
+"before": []
+},
+{
+"i": 235,
+"old": 233,
+"before": []
+},
+{
+"i": 236,
+"old": 234,
+"before": []
+},
+{
+"i": 237,
+"old": 235,
+"before": []
+},
+{
+"i": 238,
+"old": 236,
+"before": []
+},
+{
+"i": 239,
+"old": 237,
+"before": []
+},
+{
+"i": 240,
+"old": 238,
+"before": []
+},
+{
+"i": 241,
+"old": 239,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 10."
+]
+]
+},
+{
+"i": 242,
+"old": 240,
+"before": []
+},
+{
+"i": 243,
+"old": 241,
+"before": []
+},
+{
+"i": 244,
+"old": 143,
+"before": []
+},
+{
+"i": 245,
+"old": 243,
+"before": []
+},
+{
+"i": 246,
+"old": 244,
+"before": []
+},
+{
+"i": 247,
+"old": 245,
+"before": []
+},
+{
+"i": 248,
+"old": 246,
+"before": []
+},
+{
+"i": 249,
+"old": 247,
+"before": []
+},
+{
+"i": 250,
+"old": 248,
+"before": []
+},
+{
+"i": 251,
+"old": 108,
+"before": []
+},
+{
+"i": 252,
+"old": 250,
+"before": []
+},
+{
+"i": 253,
+"old": 251,
+"before": []
+},
+{
+"i": 254,
+"old": 108,
+"before": []
+},
+{
+"i": 255,
+"old": 253,
+"before": []
+},
+{
+"i": 256,
+"old": 254,
+"before": []
+},
+{
+"i": 257,
+"old": 255,
+"before": []
+},
+{
+"i": 258,
+"old": 256,
+"before": []
+},
+{
+"i": 259,
+"old": 257,
+"before": []
+},
+{
+"i": 260,
+"old": 258,
+"before": []
+},
+{
+"i": 261,
+"old": 259,
+"before": []
+},
+{
+"i": 262,
+"old": 260,
+"before": []
+},
+{
+"i": 263,
+"old": 108,
+"before": []
+},
+{
+"i": 264,
+"old": 262,
+"before": []
+},
+{
+"i": 265,
+"old": 263,
+"before": []
+},
+{
+"i": 266,
+"old": 264,
+"before": []
+},
+{
+"i": 267,
+"old": 265,
+"before": []
+},
+{
+"i": 268,
+"old": 266,
+"before": []
+},
+{
+"i": 269,
+"old": 267,
+"before": []
+},
+{
+"i": 270,
+"old": 268,
+"before": []
+},
+{
+"i": 271,
+"old": 116,
+"before": []
+},
+{
+"i": 272,
+"old": 270,
+"before": []
+},
+{
+"i": 273,
+"old": 271,
+"before": []
+},
+{
+"i": 274,
+"old": 272,
+"before": []
+},
+{
+"i": 275,
+"old": 273,
+"before": []
+},
+{
+"i": 276,
+"old": 274,
+"before": []
+},
+{
+"i": 277,
+"old": 275,
+"before": []
+},
+{
+"i": 278,
+"old": 276,
+"before": []
+},
+{
+"i": 279,
+"old": 277,
+"before": []
+},
+{
+"i": 280,
+"old": 116,
+"before": []
+},
+{
+"i": 281,
+"old": 279,
+"before": []
+},
+{
+"i": 282,
+"old": 280,
+"before": []
+},
+{
+"i": 283,
+"old": 108,
+"before": []
+},
+{
+"i": 284,
+"old": 282,
+"before": []
+},
+{
+"i": 285,
+"old": 283,
+"before": []
+},
+{
+"i": 286,
+"old": 108,
+"before": []
+},
+{
+"i": 287,
+"old": 285,
+"before": []
+},
+{
+"i": 288,
+"old": 286,
+"before": []
+},
+{
+"i": 289,
+"old": 287,
+"before": []
+},
+{
+"i": 290,
+"old": 288,
+"before": []
+},
+{
+"i": 291,
+"old": 289,
+"before": []
+},
+{
+"i": 292,
+"old": 290,
+"before": []
+},
+{
+"i": 293,
+"old": 291,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 11."
+]
+]
+},
+{
+"i": 294,
+"old": 292,
+"before": []
+},
+{
+"i": 295,
+"old": 293,
+"before": []
+},
+{
+"i": 296,
+"old": 108,
+"before": []
+},
+{
+"i": 297,
+"old": 295,
+"before": []
+},
+{
+"i": 298,
+"old": 296,
+"before": []
+},
+{
+"i": 299,
+"old": 297,
+"before": []
+},
+{
+"i": 300,
+"old": 298,
+"before": []
+},
+{
+"i": 301,
+"old": 299,
+"before": []
+},
+{
+"i": 302,
+"old": 300,
+"before": []
+},
+{
+"i": 303,
+"old": 301,
+"before": []
+},
+{
+"i": 304,
+"old": 302,
+"before": []
+},
+{
+"i": 305,
+"old": 108,
+"before": []
+},
+{
+"i": 306,
+"old": 304,
+"before": []
+},
+{
+"i": 307,
+"old": 305,
+"before": []
+},
+{
+"i": 308,
+"old": 108,
+"before": []
+},
+{
+"i": 309,
+"old": 307,
+"before": []
+},
+{
+"i": 310,
+"old": 308,
+"before": []
+},
+{
+"i": 311,
+"old": 108,
+"before": []
+},
+{
+"i": 312,
+"old": 310,
+"before": []
+},
+{
+"i": 313,
+"old": 311,
+"before": []
+},
+{
+"i": 314,
+"old": 108,
+"before": []
+},
+{
+"i": 315,
+"old": 313,
+"before": []
+},
+{
+"i": 316,
+"old": 314,
+"before": []
+},
+{
+"i": 317,
+"old": 108,
+"before": []
+},
+{
+"i": 318,
+"old": 316,
+"before": []
+},
+{
+"i": 319,
+"old": 317,
+"before": []
+},
+{
+"i": 320,
+"old": 116,
+"before": []
+},
+{
+"i": 321,
+"old": 319,
+"before": []
+},
+{
+"i": 322,
+"old": 320,
+"before": []
+},
+{
+"i": 323,
+"old": 321,
+"before": []
+},
+{
+"i": 324,
+"old": 322,
+"before": []
+},
+{
+"i": 325,
+"old": 323,
+"before": []
+},
+{
+"i": 326,
+"old": 116,
+"before": []
+},
+{
+"i": 327,
+"old": 325,
+"before": []
+},
+{
+"i": 328,
+"old": 326,
+"before": []
+},
+{
+"i": 329,
+"old": 321,
+"before": []
+},
+{
+"i": 330,
+"old": 328,
+"before": []
+},
+{
+"i": 331,
+"old": 329,
+"before": []
+},
+{
+"i": 332,
+"old": 116,
+"before": []
+},
+{
+"i": 333,
+"old": 331,
+"before": []
+},
+{
+"i": 334,
+"old": 332,
+"before": []
+},
+{
+"i": 335,
+"old": 116,
+"before": []
+},
+{
+"i": 336,
+"old": 334,
+"before": []
+},
+{
+"i": 337,
+"old": 335,
+"before": []
+},
+{
+"i": 338,
+"old": 116,
+"before": []
+},
+{
+"i": 339,
+"old": 337,
+"before": []
+},
+{
+"i": 340,
+"old": 338,
+"before": []
+},
+{
+"i": 341,
+"old": 339,
+"before": []
+},
+{
+"i": 342,
+"old": 340,
+"before": []
+},
+{
+"i": 343,
+"old": 321,
+"before": []
+},
+{
+"i": 344,
+"old": 342,
+"before": []
+},
+{
+"i": 345,
+"old": 343,
+"before": []
+},
+{
+"i": 346,
+"old": 344,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 12."
+]
+]
+},
+{
+"i": 347,
+"old": 345,
+"before": []
+},
+{
+"i": 348,
+"old": 346,
+"before": []
+},
+{
+"i": 349,
+"old": 347,
+"before": []
+},
+{
+"i": 350,
+"old": 108,
+"before": []
+},
+{
+"i": 351,
+"old": 349,
+"before": []
+},
+{
+"i": 352,
+"old": 350,
+"before": []
+},
+{
+"i": 353,
+"old": 351,
+"before": []
+},
+{
+"i": 354,
+"old": 108,
+"before": []
+},
+{
+"i": 355,
+"old": 353,
+"before": []
+},
+{
+"i": 356,
+"old": 354,
+"before": []
+},
+{
+"i": 357,
+"old": 116,
+"before": []
+},
+{
+"i": 358,
+"old": 356,
+"before": []
+},
+{
+"i": 359,
+"old": 357,
+"before": []
+},
+{
+"i": 360,
+"old": 116,
+"before": []
+},
+{
+"i": 361,
+"old": 359,
+"before": []
+},
+{
+"i": 362,
+"old": 360,
+"before": []
+},
+{
+"i": 363,
+"old": 172,
+"before": []
+},
+{
+"i": 364,
+"old": 362,
+"before": []
+},
+{
+"i": 365,
+"old": 363,
+"before": []
+},
+{
+"i": 366,
+"old": 129,
+"before": []
+},
+{
+"i": 367,
+"old": 365,
+"before": []
+},
+{
+"i": 368,
+"old": 366,
+"before": []
+},
+{
+"i": 369,
+"old": 129,
+"before": []
+},
+{
+"i": 370,
+"old": 368,
+"before": []
+},
+{
+"i": 371,
+"old": 369,
+"before": []
+},
+{
+"i": 372,
+"old": 321,
+"before": []
+},
+{
+"i": 373,
+"old": 371,
+"before": []
+},
+{
+"i": 374,
+"old": 372,
+"before": []
+},
+{
+"i": 375,
+"old": 108,
+"before": []
+},
+{
+"i": 376,
+"old": 374,
+"before": []
+},
+{
+"i": 377,
+"old": 375,
+"before": []
+},
+{
+"i": 378,
+"old": 129,
+"before": []
+},
+{
+"i": 379,
+"old": 377,
+"before": []
+},
+{
+"i": 380,
+"old": 378,
+"before": []
+},
+{
+"i": 381,
+"old": 321,
+"before": []
+},
+{
+"i": 382,
+"old": 380,
+"before": []
+},
+{
+"i": 383,
+"old": 381,
+"before": []
+},
+{
+"i": 384,
+"old": 382,
+"before": []
+},
+{
+"i": 385,
+"old": 383,
+"before": []
+},
+{
+"i": 386,
+"old": 384,
+"before": []
+},
+{
+"i": 387,
+"old": 385,
+"before": []
+},
+{
+"i": 388,
+"old": 386,
+"before": []
+},
+{
+"i": 389,
+"old": 387,
+"before": []
+},
+{
+"i": 390,
+"old": 388,
+"before": []
+},
+{
+"i": 391,
+"old": 389,
+"before": []
+},
+{
+"i": 392,
+"old": 390,
+"before": []
+},
+{
+"i": 393,
+"old": 391,
+"before": []
+},
+{
+"i": 394,
+"old": 392,
+"before": []
+},
+{
+"i": 395,
+"old": 393,
+"before": []
+},
+{
+"i": 396,
+"old": 394,
+"before": []
+},
+{
+"i": 397,
+"old": 395,
+"before": []
+},
+{
+"i": 398,
+"old": 396,
+"before": []
+},
+{
+"i": 399,
+"old": 397,
+"before": []
+},
+{
+"i": 400,
+"old": 398,
+"before": []
+},
+{
+"i": 401,
+"old": 399,
+"before": []
+},
+{
+"i": 402,
+"old": 400,
+"before": []
+},
+{
+"i": 403,
+"old": 401,
+"before": []
+},
+{
+"i": 404,
+"old": 402,
+"before": []
+},
+{
+"i": 405,
+"old": 403,
+"before": []
+},
+{
+"i": 406,
+"old": 404,
+"before": []
+},
+{
+"i": 407,
+"old": 405,
+"before": []
+},
+{
+"i": 408,
+"old": 406,
+"before": []
+},
+{
+"i": 409,
+"old": 407,
+"before": []
+},
+{
+"i": 410,
+"old": 408,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 13."
+]
+]
+},
+{
+"i": 411,
+"old": 409,
+"before": []
+},
+{
+"i": 412,
+"old": 410,
+"before": []
+},
+{
+"i": 413,
+"old": 143,
+"before": []
+},
+{
+"i": 414,
+"old": 412,
+"before": []
+},
+{
+"i": 415,
+"old": 413,
+"before": []
+},
+{
+"i": 416,
+"old": 414,
+"before": []
+},
+{
+"i": 417,
+"old": 415,
+"before": []
+},
+{
+"i": 418,
+"old": 108,
+"before": []
+},
+{
+"i": 419,
+"old": 417,
+"before": []
+},
+{
+"i": 420,
+"new": 64,
+"before": [],
+"texts": [
+"The simplest place to start is going to bed and getting up at the same times every day, weekends included. Your body settles into a rhythm faster than you'd think. The next chapter walks you through the rest of the night, from the hour before bed to what to do when pain wakes you."
+]
+},
+{
+"i": 421,
+"old": 423,
+"before": []
+},
+{
+"i": 422,
+"old": 108,
+"before": []
+},
+{
+"i": 423,
+"old": 425,
+"before": []
+},
+{
+"i": 424,
+"new": 65,
+"before": [],
+"texts": [
+"A two-minute calm. Sit comfortably and rest your hands in your lap. Breathe in through your nose for a count of four, and out through your mouth for a count of six. Do that ten times. A longer breath out tells your nervous system it's safe to soften. Try it now, before you go on."
+]
+},
+{
+"i": 425,
+"old": 427,
+"before": []
+},
+{
+"i": 426,
+"old": 108,
+"before": []
+},
+{
+"i": 427,
+"old": 429,
+"before": []
+},
+{
+"i": 428,
+"new": 66,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 14."
+]
+],
+"texts": [
+"Nights, when pain keeps you awake.",
+"For some people the day is the easy part. You keep busy, you keep moving, and your joints mostly behave. Then the house goes quiet. There's nothing left to take your mind off it, and a knee or a shoulder you barely noticed at lunch starts to throb.",
+"Maybe you've started sleeping on the sofa because the bed hurts more. Maybe you lie awake at three in the morning, counting the hours until the alarm. It's easy to decide this is just how nights are now. They don't have to stay that way, and most of what helps is already in your home.",
+"Why the night hurts more.",
+"Several small things pile up after dark. A joint that stays still for hours stiffens, the way a door that hasn't been opened all day starts to stick. If you have rheumatoid arthritis or another inflammatory kind, inflammation tends to build overnight, which is a big part of why your mornings feel the way they do. A long day on your feet can leave a joint sore by bedtime. And in a dark, quiet room, your brain has nothing else to listen to, so the same pain sounds louder.",
+"None of that means your joints are getting worse while you sleep. It means the night needs a little planning, the same as the morning does.",
+"Start the night in the evening."
+]
+},
+{
+"i": 435,
+"old": 108,
+"before": []
+},
+{
+"i": 436,
+"new": 67,
+"before": [],
+"texts": [
+"Warm the joint that's stiffest. A warm shower or bath, or a heat pack for 15 to 20 minutes, loosens a joint enough to let you settle. If a joint is hot and swollen instead, a wrapped cold pack calms it.",
+"Move before you lie down. Sit on the edge of the bed and give each part of you a moment. Circle your ankles, straighten each knee a few times, open and close your hands, roll your shoulders, and turn your head slowly from side to side. A minute or two keeps your joints from setting for the night.",
+"Finish the heavy jobs by late afternoon. Laundry, gardening, the big shop, a long shift on your feet. The earlier they're done, the more time a sore joint has to calm down before bed.",
+"Keep coffee to the morning, and go easy on the nightcap. A drink can help you drift off, but alcohol breaks up sleep in the second half of the night, which is exactly when you need it most.",
+"Let your bed take some of the load."
+]
+},
+{
+"i": 441,
+"old": 108,
+"before": []
+},
+{
+"i": 442,
+"new": 68,
+"before": [],
+"texts": [
+"A lot of night pain comes from a joint held at an awkward angle for hours. A pillow or two in the right place takes care of much of it.",
+"Knees. If you sleep on your side, put a pillow between your knees so the top one doesn't press on the bottom one. On your back, a small pillow under them eases the strain. Keep it small, so your knees aren't bent all night.",
+"Hips. Lie on the less sore side with a long pillow between your knees and ankles. It stops your top leg sliding forward and twisting the hip. If the hip you lie on aches against the mattress, a soft topper often helps.",
+"Shoulders. Keep off the sore one. Hug a pillow to your chest and rest your top arm on it. If you sleep on your back, a folded towel under the elbow takes the pull off the joint.",
+"Neck. Your pillow should keep your head level with your spine, neither propped up nor sagging. A pillow you can make thinner or thicker lets you find your own height.",
+"Lower back. Sleep with your knees slightly bent, with a pillow between them on your side or under them on your back.",
+"Hands and wrists. Many people curl their wrists in their sleep and wake up with aching hands. Ask your doctor or an occupational therapist about resting splints, which hold the wrist straight through the night. Some people find loose, warm gloves help too.",
+"As for the mattress, medium-firm suits most sore joints better than very soft or very hard, and a topper costs far less than a new bed. How you get in and out matters as well. Roll onto your side, let your legs swing over the edge, and push yourself up with your arms. Leave a small night light on along the way to the bathroom, so you're never feeling your way in the dark.",
+"When you wake in the night.",
+"First, don't lie there braced against it. Tension turns pain up, so change position before you do anything else. Then move a little under the covers. Pump your ankles, bend your knees slowly, and open and close your hands. A few small movements remind a stiff joint that it's allowed to move.",
+"Before you go to bed, put warmth within reach: a hot water bottle, or a heating pad that switches itself off. Never fall asleep on a pad without an automatic shut-off, because it can burn. When you wake, breathe in for a count of four and out for a count of six, ten times over. It's the same calming breath from earlier in the book, and it works just as well at three in the morning.",
+"Try not to look at the clock. It only starts the sums. If you're still awake after about 20 minutes, get up, sit somewhere comfortable in dim light, and do something quiet until you feel sleepy again. That way your bed stays linked with sleep.",
+"Your pain relief and the clock.",
+"If you take pain relief, when you take it can matter too. Some people sleep better with their dose closer to bedtime. Still, never change how or when you take a prescribed medicine on your own. Ask your doctor or pharmacist whether a different time of day would suit your nights, and talk with them before you try any sleeping pills.",
+"When night pain needs a doctor.",
+"Tell your doctor soon if pain wakes you most nights, or if no position eases it. The same goes for a joint that turns hot, red or swollen, a fever, weight loss you can't explain, or night sweats. If your back is at its worst at night and first thing, then loosens up once you get moving, mention that too, especially if you're under 45. That pattern can point to an inflammatory kind of arthritis that does best when it's caught early. Hands that go numb or tingle at night are worth a check as well.",
+"These signs aren't here to frighten you. They're worth a proper look, and you deserve one, so ask.",
+"Some nights will still be long. You'll meet them with a plan now, and every better night makes the next morning easier. The warm-up in \"A safe daily routine\" picks up where this chapter leaves off."
+]
+},
+{
+"i": 460,
+"old": 430,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 15."
+]
+]
+},
+{
+"i": 461,
+"old": 431,
+"before": []
+},
+{
+"i": 462,
+"old": 432,
+"before": []
+},
+{
+"i": 463,
+"old": 433,
+"before": []
+},
+{
+"i": 464,
+"old": 434,
+"before": []
+},
+{
+"i": 465,
+"old": 435,
+"before": []
+},
+{
+"i": 466,
+"old": 436,
+"before": []
+},
+{
+"i": 467,
+"old": 437,
+"before": []
+},
+{
+"i": 468,
+"old": 438,
+"before": []
+},
+{
+"i": 469,
+"old": 439,
+"before": []
+},
+{
+"i": 470,
+"old": 440,
+"before": []
+},
+{
+"i": 471,
+"old": 441,
+"before": []
+},
+{
+"i": 472,
+"old": 442,
+"before": []
+},
+{
+"i": 473,
+"old": 443,
+"before": []
+},
+{
+"i": 474,
+"old": 444,
+"before": []
+},
+{
+"i": 475,
+"new": 69,
+"before": [],
+"texts": [
+"At work, at a desk or on your feet.",
+"At a desk, put the top of your screen at eye level, keep your wrists straight and your elbows close to your sides, and stand up for a minute every half hour. On bad hand days, voice typing saves your fingers.",
+"If you're on your feet all shift, wear cushioned shoes with a soft insole, and stand on a padded mat wherever you stay in one spot. Use your breaks to sit down and circle your ankles.",
+"Hold your phone with two hands or prop it up, and send voice messages when your thumbs are sore.",
+"In the US, the Americans with Disabilities Act may entitle you to reasonable changes at work, like a stool, a different schedule or voice software. The Job Accommodation Network (askjan.org) explains how to ask, for free."
+]
+},
+{
+"i": 480,
+"old": 445,
+"before": []
+},
+{
+"i": 481,
+"old": 446,
+"before": []
+},
+{
+"i": 482,
+"old": 447,
+"before": []
+},
+{
+"i": 483,
+"old": 448,
+"before": []
+},
+{
+"i": 484,
+"old": 449,
+"before": []
+},
+{
+"i": 485,
+"old": 450,
+"before": []
+},
+{
+"i": 486,
+"old": 451,
+"before": []
+},
+{
+"i": 487,
+"new": 70,
+"before": [
+[
+"pause",
+3.5
+]
+],
+"texts": [
+"Part three."
+]
+},
+{
+"i": 488,
+"old": 453,
+"before": [
+[
+"pause",
+1.5
+],
+[
+"say",
+"Chapter 16."
+]
+]
+},
+{
+"i": 489,
+"old": 454,
+"before": []
+},
+{
+"i": 490,
+"old": 455,
+"before": []
+},
+{
+"i": 491,
+"old": 456,
+"before": []
+},
+{
+"i": 492,
+"old": 457,
+"before": []
+},
+{
+"i": 493,
+"old": 458,
+"before": []
+},
+{
+"i": 494,
+"old": 459,
+"before": []
+},
+{
+"i": 495,
+"old": 460,
+"before": []
+},
+{
+"i": 496,
+"old": 461,
+"before": []
+},
+{
+"i": 497,
+"old": 462,
+"before": []
+},
+{
+"i": 498,
+"old": 463,
+"before": []
+},
+{
+"i": 499,
+"old": 464,
+"before": []
+},
+{
+"i": 500,
+"old": 465,
+"before": []
+},
+{
+"i": 501,
+"old": 466,
+"before": []
+},
+{
+"i": 502,
+"old": 467,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 17."
+]
+]
+},
+{
+"i": 503,
+"old": 468,
+"before": []
+},
+{
+"i": 504,
+"old": 469,
+"before": []
+},
+{
+"i": 505,
+"new": 71,
+"before": [],
+"texts": [
+"Before you stand, give your joints two minutes in bed: ten ankle pumps, ten slow knee bends under the covers and ten hand openings. Then sit on the edge of the bed for a moment before you get up."
+]
+},
+{
+"i": 506,
+"old": 470,
+"before": []
+},
+{
+"i": 507,
+"old": 471,
+"before": []
+},
+{
+"i": 508,
+"old": 472,
+"before": []
+},
+{
+"i": 509,
+"old": 473,
+"before": []
+},
+{
+"i": 510,
+"old": 474,
+"before": []
+},
+{
+"i": 511,
+"old": 475,
+"before": []
+},
+{
+"i": 512,
+"old": 476,
+"before": []
+},
+{
+"i": 513,
+"old": 477,
+"before": []
+},
+{
+"i": 514,
+"old": 478,
+"before": []
+},
+{
+"i": 515,
+"old": 479,
+"before": []
+},
+{
+"i": 516,
+"old": 480,
+"before": []
+},
+{
+"i": 517,
+"old": 481,
+"before": []
+},
+{
+"i": 518,
+"old": 482,
+"before": []
+},
+{
+"i": 519,
+"old": 483,
+"before": []
+},
+{
+"i": 520,
+"old": 484,
+"before": []
+},
+{
+"i": 521,
+"old": 485,
+"before": []
+},
+{
+"i": 522,
+"old": 486,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 18."
+]
+]
+},
+{
+"i": 523,
+"old": 487,
+"before": []
+},
+{
+"i": 524,
+"old": 488,
+"before": []
+},
+{
+"i": 525,
+"old": 489,
+"before": []
+},
+{
+"i": 526,
+"old": 490,
+"before": []
+},
+{
+"i": 527,
+"old": 491,
+"before": []
+},
+{
+"i": 528,
+"old": 492,
+"before": []
+},
+{
+"i": 529,
+"old": 493,
+"before": []
+},
+{
+"i": 530,
+"old": 494,
+"before": []
+},
+{
+"i": 531,
+"old": 495,
+"before": []
+},
+{
+"i": 532,
+"old": 496,
+"before": []
+},
+{
+"i": 533,
+"old": 497,
+"before": []
+},
+{
+"i": 534,
+"old": 498,
+"before": []
+},
+{
+"i": 535,
+"new": 72,
+"before": [],
+"texts": [
+"If a move hurts, make it smaller rather than skip it. Use a higher chair for sitting to stand, and push up with your hands. Lift your arms only as high as they go comfortably. On a day when standing is too much, do the seated moves and leave the rest for tomorrow. The soreness rules in \"Movement, your strongest medicine\" tell you when you've done enough."
+]
+},
+{
+"i": 536,
+"old": 499,
+"before": []
+},
+{
+"i": 537,
+"old": 500,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 19."
+]
+]
+},
+{
+"i": 538,
+"old": 501,
+"before": []
+},
+{
+"i": 539,
+"old": 502,
+"before": []
+},
+{
+"i": 540,
+"old": 503,
+"before": []
+},
+{
+"i": 541,
+"old": 504,
+"before": []
+},
+{
+"i": 542,
+"old": 505,
+"before": []
+},
+{
+"i": 543,
+"old": 506,
+"before": []
+},
+{
+"i": 544,
+"old": 507,
+"before": []
+},
+{
+"i": 545,
+"old": 508,
+"before": []
+},
+{
+"i": 546,
+"old": 509,
+"before": []
+},
+{
+"i": 547,
+"old": 510,
+"before": []
+},
+{
+"i": 548,
+"old": 511,
+"before": []
+},
+{
+"i": 549,
+"old": 512,
+"before": []
+},
+{
+"i": 550,
+"old": 513,
+"before": []
+},
+{
+"i": 551,
+"old": 514,
+"before": []
+},
+{
+"i": 552,
+"old": 515,
+"before": []
+},
+{
+"i": 553,
+"old": 516,
+"before": []
+},
+{
+"i": 554,
+"old": 517,
+"before": []
+},
+{
+"i": 555,
+"old": 518,
+"before": []
+},
+{
+"i": 556,
+"old": 519,
+"before": []
+},
+{
+"i": 557,
+"old": 520,
+"before": []
+},
+{
+"i": 558,
+"old": 521,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 20."
+]
+]
+},
+{
+"i": 559,
+"old": 522,
+"before": []
+},
+{
+"i": 560,
+"old": 523,
+"before": []
+},
+{
+"i": 561,
+"old": 524,
+"before": []
+},
+{
+"i": 562,
+"old": 525,
+"before": []
+},
+{
+"i": 563,
+"old": 526,
+"before": []
+},
+{
+"i": 564,
+"old": 527,
+"before": []
+},
+{
+"i": 565,
+"old": 528,
+"before": []
+},
+{
+"i": 566,
+"old": 529,
+"before": []
+},
+{
+"i": 567,
+"old": 530,
+"before": []
+},
+{
+"i": 568,
+"old": 531,
+"before": []
+},
+{
+"i": 569,
+"old": 532,
+"before": []
+},
+{
+"i": 570,
+"old": 533,
+"before": []
+},
+{
+"i": 571,
+"old": 534,
+"before": []
+},
+{
+"i": 572,
+"old": 535,
+"before": []
+},
+{
+"i": 573,
+"old": 536,
+"before": []
+},
+{
+"i": 574,
+"old": 537,
+"before": []
+},
+{
+"i": 575,
+"old": 538,
+"before": []
+},
+{
+"i": 576,
+"old": 539,
+"before": []
+},
+{
+"i": 577,
+"old": 540,
+"before": []
+},
+{
+"i": 578,
+"old": 541,
+"before": []
+},
+{
+"i": 579,
+"old": 542,
+"before": []
+},
+{
+"i": 580,
+"old": 543,
+"before": []
+},
+{
+"i": 581,
+"old": 544,
+"before": []
+},
+{
+"i": 582,
+"old": 545,
+"before": []
+},
+{
+"i": 583,
+"old": 546,
+"before": []
+},
+{
+"i": 584,
+"old": 547,
+"before": []
+},
+{
+"i": 585,
+"new": 73,
+"before": [
+[
+"pause",
+3.5
+]
+],
+"texts": [
+"Part four."
+]
+},
+{
+"i": 586,
+"old": 549,
+"before": [
+[
+"pause",
+1.5
+],
+[
+"say",
+"Chapter 21."
+]
+]
+},
+{
+"i": 587,
+"old": 550,
+"before": []
+},
+{
+"i": 588,
+"old": 551,
+"before": []
+},
+{
+"i": 589,
+"old": 552,
+"before": []
+},
+{
+"i": 590,
+"old": 553,
+"before": []
+},
+{
+"i": 591,
+"old": 554,
+"before": []
+},
+{
+"i": 592,
+"old": 555,
+"before": []
+},
+{
+"i": 593,
+"old": 556,
+"before": []
+},
+{
+"i": 594,
+"old": 557,
+"before": []
+},
+{
+"i": 595,
+"old": 558,
+"before": []
+},
+{
+"i": 596,
+"old": 559,
+"before": []
+},
+{
+"i": 597,
+"old": 560,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 22."
+]
+]
+},
+{
+"i": 598,
+"old": 561,
+"before": []
+},
+{
+"i": 599,
+"old": 562,
+"before": []
+},
+{
+"i": 600,
+"old": 563,
+"before": []
+},
+{
+"i": 601,
+"old": 564,
+"before": []
+},
+{
+"i": 602,
+"old": 565,
+"before": []
+},
+{
+"i": 603,
+"old": 566,
+"before": []
+},
+{
+"i": 604,
+"old": 567,
+"before": []
+},
+{
+"i": 605,
+"old": 568,
+"before": []
+},
+{
+"i": 606,
+"old": 569,
+"before": []
+},
+{
+"i": 607,
+"old": 570,
+"before": []
+},
+{
+"i": 608,
+"new": 74,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 23."
+]
+],
+"texts": [
+"Your weekly tracker.",
+"It takes two minutes each evening, and over a few weeks it shows you what helps your body. Copy these six lines into a notebook or the notes on your phone, and fill them in each night.",
+"Pain today, from 0 to 10.",
+"Morning stiffness, in minutes.",
+"Movement I did.",
+"How I slept.",
+"Something that helped.",
+"One thing I'm proud of.",
+"Be your own detective. Of all the habits in this book, this one may be the best. Look back at your history, notice your symptoms, change one thing, and watch how your body responds. Your tracker turns that into proof you can show your doctor.",
+"What to look for. After two weeks, read back through your notes. Which days were your best, and what did they have in common? That pattern is your own personal remedy, and no book could have told you what it is."
+]
+},
+{
+"i": 618,
+"new": 75,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 24."
+]
+],
+"texts": [
+"Your weekly action plan.",
+"The most studied idea in arthritis self-care is believing you can manage your arthritis, then proving it to yourself one small week at a time.",
+"Researchers at Stanford call it self-efficacy. In their long-running studies, building that belief did more for people's health than the changes in their habits did. It's the heart of The Arthritis Helpbook by Kate Lorig and James Fries, and it's simple to use.",
+"How to write one.",
+"Pick one small, specific thing. Instead of \"exercise more,\" try \"walk for ten minutes after lunch on Monday, Wednesday and Friday.\"",
+"Ask yourself how sure you are that you'll do it, from 0 to 10.",
+"If your answer is below 7, make the plan smaller until it's 7 or more.",
+"At the end of the week, look at how it went, and write next week's plan.",
+"Your pain toolbox.",
+"Warmth on a stiff joint before you get active.",
+"A wrapped cold pack on a hot, swollen joint, for up to 20 minutes.",
+"Slow breathing, distraction and mindfulness, which change how your brain handles pain signals.",
+"Massage from a trained therapist.",
+"Your medicines as prescribed, including anti-inflammatory gels for hands and knees.",
+"When tiredness is the problem.",
+"Split big jobs into short blocks with rests between them, and save the hard ones for your best time of day.",
+"Keep a regular bedtime, and ease your pain before you go to bed.",
+"Moving regularly builds energy over a few weeks, even though rest feels better in the moment.",
+"In rheumatoid or other inflammatory arthritis, deep tiredness can mean the disease is active. Tell your doctor."
+]
+},
+{
+"i": 637,
+"old": 573,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 25."
+]
+]
+},
+{
+"i": 638,
+"new": 76,
+"before": [],
+"texts": [
+"I'm in my 20s or 30s. Is this book for me?",
+"Yes. Arthritis can start at any age, and the steps in this book work the same way at 25 as at 75. Younger joints often respond faster, and the habits you build now protect you for decades. If you have long morning stiffness, back pain that's worst at night, or swollen joints, see a doctor early, because some kinds of arthritis that start young do best when they're treated early."
+]
+},
+{
+"i": 640,
+"old": 574,
+"before": []
+},
+{
+"i": 641,
+"old": 575,
+"before": []
+},
+{
+"i": 642,
+"old": 576,
+"before": []
+},
+{
+"i": 643,
+"old": 577,
+"before": []
+},
+{
+"i": 644,
+"old": 578,
+"before": []
+},
+{
+"i": 645,
+"old": 579,
+"before": []
+},
+{
+"i": 646,
+"old": 580,
+"before": []
+},
+{
+"i": 647,
+"old": 581,
+"before": []
+},
+{
+"i": 648,
+"old": 582,
+"before": []
+},
+{
+"i": 649,
+"old": 583,
+"before": []
+},
+{
+"i": 650,
+"old": 584,
+"before": []
+},
+{
+"i": 651,
+"old": 585,
+"before": []
+},
+{
+"i": 652,
+"old": 586,
+"before": []
+},
+{
+"i": 653,
+"old": 587,
+"before": []
+},
+{
+"i": 654,
+"old": 588,
+"before": []
+},
+{
+"i": 655,
+"old": 589,
+"before": []
+},
+{
+"i": 656,
+"old": 590,
+"before": []
+},
+{
+"i": 657,
+"old": 591,
+"before": []
+},
+{
+"i": 658,
+"old": 592,
+"before": []
+},
+{
+"i": 659,
+"old": 593,
+"before": []
+},
+{
+"i": 660,
+"old": 594,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 26."
+]
+]
+},
+{
+"i": 661,
+"old": 595,
+"before": []
+},
+{
+"i": 662,
+"old": 596,
+"before": []
+},
+{
+"i": 663,
+"old": 597,
+"before": []
+},
+{
+"i": 664,
+"old": 598,
+"before": []
+},
+{
+"i": 665,
+"old": 599,
+"before": []
+},
+{
+"i": 666,
+"old": 600,
+"before": []
+},
+{
+"i": 667,
+"old": 601,
+"before": []
+},
+{
+"i": 668,
+"old": 602,
+"before": []
+},
+{
+"i": 669,
+"old": 603,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 27."
+]
+]
+},
+{
+"i": 670,
+"old": 604,
+"before": []
+},
+{
+"i": 671,
+"old": 605,
+"before": []
+},
+{
+"i": 672,
+"old": 606,
+"before": []
+},
+{
+"i": 673,
+"old": 607,
+"before": []
+},
+{
+"i": 674,
+"old": 608,
+"before": []
+},
+{
+"i": 675,
+"old": 609,
+"before": []
+},
+{
+"i": 676,
+"old": 610,
+"before": []
+},
+{
+"i": 677,
+"old": 611,
+"before": []
+},
+{
+"i": 678,
+"old": 612,
+"before": []
+},
+{
+"i": 679,
+"old": 613,
+"before": []
+},
+{
+"i": 680,
+"old": 614,
+"before": []
+},
+{
+"i": 681,
+"old": 615,
+"before": []
+},
+{
+"i": 682,
+"old": 616,
+"before": []
+},
+{
+"i": 683,
+"old": 617,
+"before": []
+},
+{
+"i": 684,
+"old": 618,
+"before": []
+},
+{
+"i": 685,
+"old": 619,
+"before": []
+},
+{
+"i": 686,
+"old": 620,
+"before": []
+},
+{
+"i": 687,
+"old": 621,
+"before": []
+},
+{
+"i": 688,
+"old": 622,
+"before": []
+},
+{
+"i": 689,
+"old": 623,
+"before": []
+},
+{
+"i": 690,
+"old": 624,
+"before": []
+},
+{
+"i": 691,
+"old": 13,
+"before": []
+},
+{
+"i": 692,
+"old": 626,
+"before": [
+[
+"pause",
+3.0
+],
+[
+"say",
+"Chapter 28."
+]
+]
+},
+{
+"i": 693,
+"old": 627,
+"before": []
+},
+{
+"i": 694,
+"old": 628,
+"before": []
+},
+{
+"i": 695,
+"old": 629,
+"before": []
+},
+{
+"i": 696,
+"old": 630,
+"before": []
+},
+{
+"i": 697,
+"old": 631,
+"before": []
+},
+{
+"i": 698,
+"old": 632,
+"before": []
+},
+{
+"i": 699,
+"old": 633,
+"before": []
+},
+{
+"i": 700,
+"old": 634,
+"before": []
+},
+{
+"i": 701,
+"old": 635,
+"before": []
+},
+{
+"i": 702,
+"old": 636,
+"before": []
+},
+{
+"i": 703,
+"old": 637,
+"before": []
+},
+{
+"i": 704,
+"old": 638,
+"before": []
+},
+{
+"i": 705,
+"old": 639,
+"before": []
+},
+{
+"i": 706,
+"old": 640,
+"before": []
+},
+{
+"i": 707,
+"old": 641,
+"before": []
+},
+{
+"i": 708,
+"old": 642,
+"before": []
+},
+{
+"i": 709,
+"old": 643,
+"before": []
+},
+{
+"i": 710,
+"new": 77,
+"before": [],
+"texts": [
+"You’ll find it at hingewellco.com."
+]
+},
+{
+"i": 711,
+"old": 645,
+"before": []
+},
+{
+"i": 712,
+"old": 646,
+"before": []
+},
+{
+"i": 713,
+"old": 647,
+"before": []
+},
+{
+"i": 714,
+"old": 648,
+"before": []
+},
+{
+"i": 715,
+"old": 649,
+"before": []
+},
+{
+"i": 716,
+"old": 650,
+"before": []
+},
+{
+"i": 717,
+"old": 651,
+"before": []
+},
+{
+"i": 718,
+"old": 652,
+"before": []
+},
+{
+"i": 719,
+"old": 653,
+"before": []
+},
+{
+"i": 720,
+"new": 78,
+"before": [],
+"texts": [
+"Want company month after month? The Hingewell Club takes one part of arthritis life each month, like stiff hands or sore knees, and sends you one email every Sunday with small steps for the week. It's $9 a month, and you can cancel any time."
+]
+},
+{
+"i": 721,
+"old": 655,
+"before": []
+},
+{
+"i": 722,
+"old": 657,
+"before": []
+},
+{
+"i": 723,
+"old": 658,
+"before": []
+},
+{
+"i": 724,
+"old": 659,
+"before": []
+},
+{
+"i": 725,
+"old": 660,
+"before": [
+[
+"pause",
+3.0
+]
+]
+},
+{
+"i": 726,
+"old": 661,
+"before": []
+},
+{
+"i": 727,
+"old": 662,
+"before": []
+},
+{
+"i": 728,
+"old": 663,
+"before": []
+},
+{
+"i": 729,
+"old": 664,
+"before": []
+},
+{
+"i": 730,
+"old": 659,
+"before": []
+},
+{
+"i": 731,
+"old": 666,
+"before": [
+[
+"pause",
+3.0
+]
+]
+},
+{
+"i": 732,
+"old": 667,
+"before": []
+},
+{
+"i": 733,
+"old": 668,
+"before": []
+},
+{
+"i": 734,
+"old": 669,
+"before": []
+},
+{
+"i": 735,
+"old": 129,
+"before": []
+},
+{
+"i": 736,
+"old": 671,
+"before": []
+},
+{
+"i": 737,
+"old": 672,
+"before": []
+},
+{
+"i": 738,
+"old": 673,
+"before": []
+},
+{
+"i": 739,
+"old": 116,
+"before": []
+},
+{
+"i": 740,
+"old": 675,
+"before": []
+},
+{
+"i": 741,
+"old": 676,
+"before": []
+},
+{
+"i": 742,
+"old": 116,
+"before": []
+},
+{
+"i": 743,
+"old": 678,
+"before": []
+},
+{
+"i": 744,
+"old": 679,
+"before": []
+},
+{
+"i": 745,
+"old": 129,
+"before": []
+},
+{
+"i": 746,
+"old": 681,
+"before": []
+},
+{
+"i": 747,
+"old": 682,
+"before": []
+},
+{
+"i": 748,
+"old": 683,
+"before": []
+},
+{
+"i": 749,
+"old": 659,
+"before": []
+},
+{
+"i": 750,
+"old": 685,
+"before": [
+[
+"pause",
+3.0
+]
+]
+},
+{
+"i": 751,
+"old": 686,
+"before": []
+},
+{
+"i": 752,
+"old": 687,
+"before": []
+},
+{
+"i": 753,
+"old": 688,
+"before": []
+},
+{
+"i": 754,
+"old": 689,
+"before": []
+},
+{
+"i": 755,
+"old": 690,
+"before": []
+},
+{
+"i": 756,
+"old": 691,
+"before": []
+},
+{
+"i": 757,
+"old": 692,
+"before": []
+},
+{
+"i": 758,
+"old": 693,
+"before": []
+},
+{
+"i": 759,
+"old": 694,
+"before": []
+},
+{
+"i": 760,
+"old": 695,
+"before": []
+},
+{
+"i": 761,
+"old": 696,
+"before": []
+},
+{
+"i": 762,
+"old": 697,
+"before": []
+},
+{
+"i": 763,
+"old": 698,
+"before": []
+},
+{
+"i": 764,
+"old": 699,
+"before": []
+},
+{
+"i": 765,
+"old": 700,
+"before": []
+},
+{
+"i": 766,
+"old": 701,
+"before": []
+},
+{
+"i": 767,
+"old": 702,
+"before": []
+},
+{
+"i": 768,
+"new": 79,
+"before": [
+[
+"pause",
+3.0
+]
+],
+"texts": [
+"That's the end of The Joint Reset. Thank you for listening. Your copy of the book is in your email."
+]
+}
+]
+},
+"req": [
+{
+"book": "habits",
+"unit": 3,
+"texts": [
+"If that sounds like your mornings, you’re in good company. About 53 million American adults live with arthritis, and more than half of them are under 65, and many of us were never told which everyday habits make it worse. This book names seven. You’ll probably recognize a few, and that’s good news, because a habit you can see is a habit you can change."
+],
+"text": "If that sounds like your mornings, you’re in good company. About 53 million American adults live with arthritis, and more than half of them are under 65, and many of us were never told which everyday habits make it worse. This book names seven. You’ll probably recognize a few, and that’s good news, because a habit you can see is a habit you can change."
+},
+{
+"book": "habits",
+"unit": 9,
+"texts": [
+"“My knees are just old.” “My mother had it too.” You’ve probably said it to a doctor, a friend, or yourself in the mirror. Sometimes it’s a doctor who says it, and it’s easy to take that as the final word. It sounds sensible, and it lets the arthritis off the hook."
+],
+"text": "“My knees are just old.” “My mother had it too.” You’ve probably said it to a doctor, a friend, or yourself in the mirror. Sometimes it’s a doctor who says it, and it’s easy to take that as the final word. It sounds sensible, and it lets the arthritis off the hook."
+},
+{
+"book": "habits",
+"unit": 21,
+"texts": [
+"The hip aches, so you lie awake. You give up around five and run the day on coffee. Or you stay up late, because evening is the only time nothing hurts. Or the day goes fine, and the pain gets louder once the house goes quiet. Either way, a good night’s sleep has become something that happens to other people."
+],
+"text": "The hip aches, so you lie awake. You give up around five and run the day on coffee. Or you stay up late, because evening is the only time nothing hurts. Or the day goes fine, and the pain gets louder once the house goes quiet. Either way, a good night’s sleep has become something that happens to other people."
+},
+{
+"book": "habits",
+"unit": 54,
+"texts": [
+"Most of the fixes are small enough to start today."
+],
+"text": "Most of the fixes are small enough to start today."
+},
+{
+"book": "habits",
+"unit": 67,
+"texts": [
+"On a good day, resist the urge to catch up on everything at once. Break the big jobs into short blocks with real rests in between. And if a joint is clearly sorer two hours after moving than it was before, do a little less next time, but don’t stop. Muscles get stronger with regular exercise at any age, from your 20s to your 90s. It isn’t too late for you, and it’s never too early."
+],
+"text": "On a good day, resist the urge to catch up on everything at once. Break the big jobs into short blocks with real rests in between. And if a joint is clearly sorer two hours after moving than it was before, do a little less next time, but don’t stop. Muscles get stronger with regular exercise at any age, from your 20s to your 90s. It isn’t too late for you, and it’s never too early."
+},
+{
+"book": "habits",
+"unit": 72,
+"texts": [
+"Before bed, take a warm shower or put a warm pack on your stiffest joint so it loosens enough to let you rest, and tuck a pillow between or under your knees to take the strain off. Keep coffee and caffeinated tea to the morning. If pain wakes you, change position before anything else, and move your ankles and hands a little under the covers. If pain wakes you most nights, tell your doctor, because night pain can point to inflammation."
+],
+"text": "Before bed, take a warm shower or put a warm pack on your stiffest joint so it loosens enough to let you rest, and tuck a pillow between or under your knees to take the strain off. Keep coffee and caffeinated tea to the morning. If pain wakes you, change position before anything else, and move your ankles and hands a little under the covers. If pain wakes you most nights, tell your doctor, because night pain can point to inflammation."
+},
+{
+"book": "habits",
+"unit": 82,
+"texts": [
+"Keep fresh ginger tea going through the day, and cook with ginger, garlic and turmeric. On a blood thinner, or told to avoid ibuprofen? Ask your pharmacist which pain relievers and creams are safe with your medicines. If you still need a pain pill, take it with food and tell your doctor how often you use it. The same goes for supplements: one at a time, and only after speaking with your doctor. And if you take prescribed medicine for rheumatoid arthritis or gout, keep taking it. Change it only after speaking with your doctor."
+],
+"text": "Keep fresh ginger tea going through the day, and cook with ginger, garlic and turmeric. On a blood thinner, or told to avoid ibuprofen? Ask your pharmacist which pain relievers and creams are safe with your medicines. If you still need a pain pill, take it with food and tell your doctor how often you use it. The same goes for supplements: one at a time, and only after speaking with your doctor. And if you take prescribed medicine for rheumatoid arthritis or gout, keep taking it. Change it only after speaking with your doctor."
+},
+{
+"book": "habits",
+"unit": 87,
+"texts": [
+"Go in prepared. Jot down which joints hurt, when it started and how long your mornings take to loosen up, then ask plainly, “Which kind of arthritis could this be?” And don’t wait for an appointment at all if a single joint turns suddenly hot, red and very painful, especially with a fever. Get care the same day, because it can be an infection. And if anyone, even a doctor, tells you it’s just your age, it’s fair to ask, “What else could it be?” and “Could I see a specialist or a physical therapist?”"
+],
+"text": "Go in prepared. Jot down which joints hurt, when it started and how long your mornings take to loosen up, then ask plainly, “Which kind of arthritis could this be?” And don’t wait for an appointment at all if a single joint turns suddenly hot, red and very painful, especially with a fever. Get care the same day, because it can be an infection. And if anyone, even a doctor, tells you it’s just your age, it’s fair to ask, “What else could it be?” and “Could I see a specialist or a physical therapist?”"
+},
+{
+"book": "habits",
+"unit": 92,
+"texts": [
+"Then let someone in. Tell one person what a hard morning is really like. You may be surprised how much lighter it feels to say it out loud. And ask your local YMCA, community center or Area Agency on Aging about a free arthritis self-management workshop. Many now run online too, so you can join from home, where you’ll sit with people who know exactly what you mean."
+],
+"text": "Then let someone in. Tell one person what a hard morning is really like. You may be surprised how much lighter it feels to say it out loud. And ask your local YMCA, community center or Area Agency on Aging about a free arthritis self-management workshop. Many now run online too, so you can join from home, where you’ll sit with people who know exactly what you mean."
+},
+{
+"book": "habits",
+"unit": 103,
+"texts": [
+"What helps when pain keeps me up at night?"
+],
+"text": "What helps when pain keeps me up at night?"
+},
+{
+"book": "habits",
+"unit": 106,
+"texts": [
+"That’s less than one month of most joint supplements, and you keep it for good. You’ll find it at hingewellco.com."
+],
+"text": "That’s less than one month of most joint supplements, and you keep it for good. You’ll find it at hingewellco.com."
+},
+{
+"book": "habits",
+"unit": 110,
+"texts": [
+"That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+],
+"text": "That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+},
+{
+"book": "notbuy",
+"unit": 2,
+"texts": [
+"Open the cabinet and count. A bottle for cartilage. A copper sleeve that came with a good story. A box of “arthritis” pain pills that cost twice what the plain ones did. Maybe a clinic has even quoted you a few thousand dollars for a shot that’s supposed to grow your knee back. Years of trying, and the stairs still aren’t any easier."
+],
+"text": "Open the cabinet and count. A bottle for cartilage. A copper sleeve that came with a good story. A box of “arthritis” pain pills that cost twice what the plain ones did. Maybe a clinic has even quoted you a few thousand dollars for a shot that’s supposed to grow your knee back. Years of trying, and the stairs still aren’t any easier."
+},
+{
+"book": "notbuy",
+"unit": 4,
+"texts": [
+"This book comes in two halves. The first names seven things people with arthritis spend money on that research says don’t earn it. Read them all before you turn to the second half, which covers what does help. Most of it costs little or nothing.",
+"Before you go on, count the bottles you take for your joints. Keep the number in mind."
+],
+"text": "This book comes in two halves. The first names seven things people with arthritis spend money on that research says don’t earn it. Read them all before you turn to the second half, which covers what does help. Most of it costs little or nothing.\n\nBefore you go on, count the bottles you take for your joints. Keep the number in mind."
+},
+{
+"book": "notbuy",
+"unit": 6,
+"texts": [
+"Read these slowly. Notice each one you’ve bought, or are thinking about buying.",
+"None of them sounds silly in the store or on the screen. That’s how they sell. Each one comes with a confident label, a few happy stories, and a price that seems fair until you add up the months."
+],
+"text": "Read these slowly. Notice each one you’ve bought, or are thinking about buying.\n\nNone of them sounds silly in the store or on the screen. That’s how they sell. Each one comes with a confident label, a few happy stories, and a price that seems fair until you add up the months."
+},
+{
+"book": "notbuy",
+"unit": 9,
+"texts": [
+"It’s the best-selling joint supplement in America, and the bottle often promises to “support cartilage.” Plenty of people take it for years on hope alone. Some doctors now tell their patients plainly that it’s a waste of money.",
+"The biggest US study, the NIH’s GAIT trial, followed 1,583 people with knee arthritis. Overall, glucosamine, chondroitin or both did no better than a sugar pill. A two-year Dutch study of hip arthritis found the same thing, and US arthritis guidelines strongly recommend against glucosamine."
+],
+"text": "It’s the best-selling joint supplement in America, and the bottle often promises to “support cartilage.” Plenty of people take it for years on hope alone. Some doctors now tell their patients plainly that it’s a waste of money.\n\nThe biggest US study, the NIH’s GAIT trial, followed 1,583 people with knee arthritis. Overall, glucosamine, chondroitin or both did no better than a sugar pill. A two-year Dutch study of hip arthritis found the same thing, and US arthritis guidelines strongly recommend against glucosamine."
+},
+{
+"book": "notbuy",
+"unit": 13,
+"texts": [
+"Stem cell and “regenerative” shots.",
+"This is the most expensive item in the book. Clinics advertise shots of stem cells, or of PRP (platelet-rich plasma, made from your own blood), that will “regrow cartilage” and help you skip a knee replacement. People in their 70s and even 90s are being quoted $2,000 to $7,000, paid out of pocket, because insurance won’t cover it. Often there’s no guarantee.",
+"The FDA hasn’t approved any stem cell treatment for arthritis, and it has warned about unapproved stem cell shots causing infections and even blindness. US arthritis guidelines strongly recommend against both stem cell and PRP shots for knee and hip arthritis, because the studies so far don’t show they work."
+],
+"text": "Stem cell and “regenerative” shots.\n\nThis is the most expensive item in the book. Clinics advertise shots of stem cells, or of PRP (platelet-rich plasma, made from your own blood), that will “regrow cartilage” and help you skip a knee replacement. People in their 70s and even 90s are being quoted $2,000 to $7,000, paid out of pocket, because insurance won’t cover it. Often there’s no guarantee.\n\nThe FDA hasn’t approved any stem cell treatment for arthritis, and it has warned about unapproved stem cell shots causing infections and even blindness. US arthritis guidelines strongly recommend against both stem cell and PRP shots for knee and hip arthritis, because the studies so far don’t show they work."
+},
+{
+"book": "notbuy",
+"unit": 15,
+"texts": [
+"Thousands of dollars that could have paid for years of physical therapy, a good knee brace and a pool membership, with real risks on top."
+],
+"text": "Thousands of dollars that could have paid for years of physical therapy, a good knee brace and a pool membership, with real risks on top."
+},
+{
+"book": "notbuy",
+"unit": 17,
+"texts": [
+"Copper bracelets, gloves and sleeves.",
+"Copper used to mean a bracelet from the county fair. Now it’s copper gloves, copper knee sleeves and copper socks, usually sold with a story from someone who swears by theirs.",
+"In a University of York study, 70 people with rheumatoid arthritis wore copper bracelets and magnetic wrist straps for months. Pain, swelling and blood tests didn’t change any more than with dummy bracelets. Gloves fared no better: in a UK trial of about 200 people with inflammatory arthritis in their hands, snug compression gloves eased pain no more than loose gloves did.",
+"If a glove keeps your hands warm on a cold morning, enjoy the warmth. A plain pair of gloves does that too."
+],
+"text": "Copper bracelets, gloves and sleeves.\n\nCopper used to mean a bracelet from the county fair. Now it’s copper gloves, copper knee sleeves and copper socks, usually sold with a story from someone who swears by theirs.\n\nIn a University of York study, 70 people with rheumatoid arthritis wore copper bracelets and magnetic wrist straps for months. Pain, swelling and blood tests didn’t change any more than with dummy bracelets. Gloves fared no better: in a UK trial of about 200 people with inflammatory arthritis in their hands, snug compression gloves eased pain no more than loose gloves did.\n\nIf a glove keeps your hands warm on a cold morning, enjoy the warmth. A plain pair of gloves does that too."
+},
+{
+"book": "notbuy",
+"unit": 19,
+"texts": [
+"You pay extra for the word “copper,” while inflammation that needs real attention carries on."
+],
+"text": "You pay extra for the word “copper,” while inflammation that needs real attention carries on."
+},
+{
+"book": "notbuy",
+"unit": 21,
+"texts": [
+"Brand-name “arthritis” pain pills.",
+"The box says arthritis in big letters, and it costs more than the plain one on the shelf below. One woman in an arthritis group spent $15 on it and wrote that it didn’t work.",
+"Turn the box over. Tylenol 8 HR Arthritis Pain is 650 mg of extended-release acetaminophen, the same medicine as the store-brand “8 hour” or “arthritis pain” bottle, which often costs about half as much. The word on the front doesn’t change what’s inside.",
+"While you’re reading the back, check the other medicines you take. Many cold and sleep products also contain acetaminophen, and doubling up can harm your liver."
+],
+"text": "Brand-name “arthritis” pain pills.\n\nThe box says arthritis in big letters, and it costs more than the plain one on the shelf below. One woman in an arthritis group spent $15 on it and wrote that it didn’t work.\n\nTurn the box over. Tylenol 8 HR Arthritis Pain is 650 mg of extended-release acetaminophen, the same medicine as the store-brand “8 hour” or “arthritis pain” bottle, which often costs about half as much. The word on the front doesn’t change what’s inside.\n\nWhile you’re reading the back, check the other medicines you take. Many cold and sleep products also contain acetaminophen, and doubling up can harm your liver."
+},
+{
+"book": "notbuy",
+"unit": 23,
+"texts": [
+"Paying double for a name, every month, for the same pill."
+],
+"text": "Paying double for a name, every month, for the same pill."
+},
+{
+"book": "notbuy",
+"unit": 25,
+"texts": [
+"“Miracle” joint pills from TV, the internet and flea markets.",
+"Some come with a free trial on TV that turns into a new bottle and a new charge every month, often without much warning. Others turn up online, at flea markets and in small shops, promising fast, all-natural relief.",
+"The subscription ones are hard to stop, and the claims usually rest on small studies paid for by the company that sells them. The imported ones can be worse. The FDA has found that many of them secretly contain prescription drugs that aren’t on the label, like steroids and diclofenac. One brand, Artri King, was linked to serious side effects, including liver damage and dangerous withdrawal when people stopped taking it."
+],
+"text": "“Miracle” joint pills from TV, the internet and flea markets.\n\nSome come with a free trial on TV that turns into a new bottle and a new charge every month, often without much warning. Others turn up online, at flea markets and in small shops, promising fast, all-natural relief.\n\nThe subscription ones are hard to stop, and the claims usually rest on small studies paid for by the company that sells them. The imported ones can be worse. The FDA has found that many of them secretly contain prescription drugs that aren’t on the label, like steroids and diclofenac. One brand, Artri King, was linked to serious side effects, including liver damage and dangerous withdrawal when people stopped taking it."
+},
+{
+"book": "notbuy",
+"unit": 27,
+"texts": [
+"A charge on your card you never meant to keep paying, or hidden steroids with none of the checks that come with a prescription."
+],
+"text": "A charge on your card you never meant to keep paying, or hidden steroids with none of the checks that come with a prescription."
+},
+{
+"book": "notbuy",
+"unit": 29,
+"texts": [
+"TENS units and joint gadgets.",
+"TENS machines send small electric pulses through pads on your skin, and they’re sold everywhere for arthritis. So are vibration plates, massagers and light wands, each one shown on a smiling person who used to hurt.",
+"US arthritis guidelines strongly recommend against TENS for knee and hip arthritis, because the studies haven’t shown it helps. The other gadgets have even less behind them. One woman was told by her physical therapist that a vibration plate would be a waste of money, and she still felt drawn to buy one. That pull is exactly what the ads count on."
+],
+"text": "TENS units and joint gadgets.\n\nTENS machines send small electric pulses through pads on your skin, and they’re sold everywhere for arthritis. So are vibration plates, massagers and light wands, each one shown on a smiling person who used to hurt.\n\nUS arthritis guidelines strongly recommend against TENS for knee and hip arthritis, because the studies haven’t shown it helps. The other gadgets have even less behind them. One woman was told by her physical therapist that a vibration plate would be a waste of money, and she still felt drawn to buy one. That pull is exactly what the ads count on."
+},
+{
+"book": "notbuy",
+"unit": 31,
+"texts": [
+"Anywhere from $30 to several hundred dollars for a machine that ends up in the closet."
+],
+"text": "Anywhere from $30 to several hundred dollars for a machine that ends up in the closet."
+},
+{
+"book": "notbuy",
+"unit": 39,
+"texts": [
+"One to ask about first: CBD.",
+"Nearly 8 in 10 people in an Arthritis Foundation poll were using CBD, had used it or were thinking about it. The research so far is thin, and in a Danish trial of people with hand arthritis and psoriatic arthritis, CBD did no better than a dummy treatment. Products aren’t well regulated, so what’s in the bottle may not match the label, and CBD can clash with some medicines, including blood thinners. If you want to try it, ask your pharmacist first, and don’t let it replace medicine your doctor prescribed."
+],
+"text": "One to ask about first: CBD.\n\nNearly 8 in 10 people in an Arthritis Foundation poll were using CBD, had used it or were thinking about it. The research so far is thin, and in a Danish trial of people with hand arthritis and psoriatic arthritis, CBD did no better than a dummy treatment. Products aren’t well regulated, so what’s in the bottle may not match the label, and CBD can clash with some medicines, including blood thinners. If you want to try it, ask your pharmacist first, and don’t let it replace medicine your doctor prescribed."
+},
+{
+"book": "notbuy",
+"unit": 42,
+"texts": [
+"Americans have spent hundreds of millions of dollars a year on glucosamine and chondroitin alone, and the largest trials found no real benefit. One shot at a stem cell clinic can cost more than several years of those bottles.",
+"Now add up a year of your own: the bottles, the sleeves, the gadgets, maybe a clinic bill. Most people are surprised by the total, and their joints feel no different for it."
+],
+"text": "Americans have spent hundreds of millions of dollars a year on glucosamine and chondroitin alone, and the largest trials found no real benefit. One shot at a stem cell clinic can cost more than several years of those bottles.\n\nNow add up a year of your own: the bottles, the sleeves, the gadgets, maybe a clinic bill. Most people are surprised by the total, and their joints feel no different for it."
+},
+{
+"book": "notbuy",
+"unit": 51,
+"texts": [
+"Try tai chi or water exercise. In a Tufts study of 204 people with knee arthritis, tai chi helped as much as physical therapy. Many YMCAs and community centers run arthritis classes for little or nothing, and a free arthritis self-management workshop, in person or online, is one of the things the guidelines recommend most strongly."
+],
+"text": "Try tai chi or water exercise. In a Tufts study of 204 people with knee arthritis, tai chi helped as much as physical therapy. Many YMCAs and community centers run arthritis classes for little or nothing, and a free arthritis self-management workshop, in person or online, is one of the things the guidelines recommend most strongly."
+},
+{
+"book": "notbuy",
+"unit": 68,
+"texts": [
+"Let the right tools take the strain.",
+"These are the things people with arthritis say they’d buy again. An electric jar opener, or one mounted under the cabinet, so lids stop winning. An electric can opener. Foam or built-up handles on your spoons, pens and toothbrush, or an electric toothbrush. A long-handled reacher.",
+"For knees and hips, guidelines strongly recommend a cane when walking hurts. Hold it in the hand opposite the sore side. A fitted knee brace can help a knee that aches when you walk, and a thumb splint can ease arthritis at the base of the thumb. A physical or occupational therapist can fit them properly. And wear supportive shoes with a cushioned sole."
+],
+"text": "Let the right tools take the strain.\n\nThese are the things people with arthritis say they’d buy again. An electric jar opener, or one mounted under the cabinet, so lids stop winning. An electric can opener. Foam or built-up handles on your spoons, pens and toothbrush, or an electric toothbrush. A long-handled reacher.\n\nFor knees and hips, guidelines strongly recommend a cane when walking hurts. Hold it in the hand opposite the sore side. A fitted knee brace can help a knee that aches when you walk, and a thumb splint can ease arthritis at the base of the thumb. A physical or occupational therapist can fit them properly. And wear supportive shoes with a cushioned sole."
+},
+{
+"book": "notbuy",
+"unit": 71,
+"texts": [
+"Take every bottle to your pharmacist and ask which ones clash with your medicines, and which you can drop. Ask your doctor to check your vitamin D level before you buy more. If a clinic offers you a shot, ask your doctor, “Do the arthritis guidelines recommend this?”"
+],
+"text": "Take every bottle to your pharmacist and ask which ones clash with your medicines, and which you can drop. Ask your doctor to check your vitamin D level before you buy more. If a clinic offers you a shot, ask your doctor, “Do the arthritis guidelines recommend this?”"
+},
+{
+"book": "notbuy",
+"unit": 83,
+"texts": [
+"A stem cell or PRP shot.",
+"Copper bracelet, glove or sleeve.",
+"Brand-name “arthritis” pills.",
+"TV or imported “miracle” pills.",
+"TENS unit or joint gadget."
+],
+"text": "A stem cell or PRP shot.\n\nCopper bracelet, glove or sleeve.\n\nBrand-name “arthritis” pills.\n\nTV or imported “miracle” pills.\n\nTENS unit or joint gadget."
+},
+{
+"book": "notbuy",
+"unit": 85,
+"texts": [
+"CBD, without asking first."
+],
+"text": "CBD, without asking first."
+},
+{
+"book": "notbuy",
+"unit": 93,
+"texts": [
+"A jar opener that does the work.",
+"A cane, brace or splint, if you need one."
+],
+"text": "A jar opener that does the work.\n\nA cane, brace or splint, if you need one."
+},
+{
+"book": "notbuy",
+"unit": 99,
+"texts": [
+"What helps when pain keeps me up at night?"
+],
+"text": "What helps when pain keeps me up at night?"
+},
+{
+"book": "notbuy",
+"unit": 102,
+"texts": [
+"That’s less than one month of most joint supplements, and you keep it for good. You’ll find it at hingewellco.com."
+],
+"text": "That’s less than one month of most joint supplements, and you keep it for good. You’ll find it at hingewellco.com."
+},
+{
+"book": "notbuy",
+"unit": 106,
+"texts": [
+"That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+],
+"text": "That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+},
+{
+"book": "parent",
+"unit": 3,
+"texts": [
+"So you do what loving people do. You tell them they look great today. You send an article about turmeric. You say, “My knee’s been bad too.” You mean every word, and sometimes it lands as the opposite of what you meant.",
+"This book comes in two halves. The first names seven things almost every caring son or daughter says or does, and what each one can cost. Read them all before you turn to the second half, where each one gets something better to say and do. There’s no blame here. Most of us have said every one.",
+"If it’s your husband or wife who has arthritis, read it anyway. Every page works the same way at home, and in arthritis groups, a husband or wife who doesn’t quite get it comes up all the time."
+],
+"text": "So you do what loving people do. You tell them they look great today. You send an article about turmeric. You say, “My knee’s been bad too.” You mean every word, and sometimes it lands as the opposite of what you meant.\n\nThis book comes in two halves. The first names seven things almost every caring son or daughter says or does, and what each one can cost. Read them all before you turn to the second half, where each one gets something better to say and do. There’s no blame here. Most of us have said every one.\n\nIf it’s your husband or wife who has arthritis, read it anyway. Every page works the same way at home, and in arthritis groups, a husband or wife who doesn’t quite get it comes up all the time."
+},
+{
+"book": "parent",
+"unit": 9,
+"texts": [
+"“But you look fine.”",
+"What you mean: You seem better today, and I’m glad.",
+"What they may hear: I don’t believe how bad it gets.",
+"Arthritis comes and goes. Someone can wake up feeling all right and be in a flare by lunch, or be fine on Sunday and barely walk on Monday. On a good day they look like nothing is wrong, and that’s exactly when people decide the bad days must be exaggerated. “You were fine yesterday” stings for the same reason.",
+"This is the hurt people with arthritis bring up most. In one CreakyJoints survey of 692 people, nearly 9 in 10 said their friends and family don’t understand what it’s like."
+],
+"text": "“But you look fine.”\n\nWhat you mean: You seem better today, and I’m glad.\n\nWhat they may hear: I don’t believe how bad it gets.\n\nArthritis comes and goes. Someone can wake up feeling all right and be in a flare by lunch, or be fine on Sunday and barely walk on Monday. On a good day they look like nothing is wrong, and that’s exactly when people decide the bad days must be exaggerated. “You were fine yesterday” stings for the same reason.\n\nThis is the hurt people with arthritis bring up most. In one CreakyJoints survey of 692 people, nearly 9 in 10 said their friends and family don’t understand what it’s like."
+},
+{
+"book": "parent",
+"unit": 11,
+"texts": [
+"They stop telling you on the bad days, and “I’m fine” becomes the only answer you get."
+],
+"text": "They stop telling you on the bad days, and “I’m fine” becomes the only answer you get."
+},
+{
+"book": "parent",
+"unit": 16,
+"texts": [
+"Age raises the risk of arthritis, but it doesn’t decide the future. There are more than 100 kinds of arthritis, more than half of American adults with it are under 65, and some kinds do their damage early unless a doctor catches them. Sometimes a doctor says it too, which makes it even easier to believe."
+],
+"text": "Age raises the risk of arthritis, but it doesn’t decide the future. There are more than 100 kinds of arthritis, more than half of American adults with it are under 65, and some kinds do their damage early unless a doctor catches them. Sometimes a doctor says it too, which makes it even easier to believe."
+},
+{
+"book": "parent",
+"unit": 20,
+"texts": [
+"Sending the cure.",
+"What you mean: I found something that might help. I bought you a bottle to try.",
+"What they may hear: You haven’t tried hard enough. Here’s another job.",
+"Most people with arthritis have already been handed a hundred ideas: the turmeric post, the article, the bottle someone swore by. One more can feel like homework. And not everything sold for arthritis is safe. Some products secretly contain prescription drugs, some clash with medicines like blood thinners, and some programs tell people to stop their prescribed medicine. Glucosamine, the best-selling joint supplement in the country, did no better overall than a sugar pill in the largest study."
+],
+"text": "Sending the cure.\n\nWhat you mean: I found something that might help. I bought you a bottle to try.\n\nWhat they may hear: You haven’t tried hard enough. Here’s another job.\n\nMost people with arthritis have already been handed a hundred ideas: the turmeric post, the article, the bottle someone swore by. One more can feel like homework. And not everything sold for arthritis is safe. Some products secretly contain prescription drugs, some clash with medicines like blood thinners, and some programs tell people to stop their prescribed medicine. Glucosamine, the best-selling joint supplement in the country, did no better overall than a sugar pill in the largest study."
+},
+{
+"book": "parent",
+"unit": 22,
+"texts": [
+"A bottle that sits unopened can make a parent feel they’ve let you down. They tune out, including the next time you find something that really would help."
+],
+"text": "A bottle that sits unopened can make a parent feel they’ve let you down. They tune out, including the next time you find something that really would help."
+},
+{
+"book": "parent",
+"unit": 24,
+"texts": [
+"Telling them how to eat, weigh or move.",
+"What you mean: I want you to hurt less.",
+"What they may hear: This is your fault.",
+"“Have you tried losing weight?” “You should cut out gluten.” “You just need more exercise.” “You should really rest that.” Each one has some truth in it somewhere. Weight does matter for knees, food can matter, and movement helps.",
+"But your parent has almost certainly heard it already, often from a doctor. Coming from family, it sounds like blame. People with arthritis say weight comments are among the most hurtful things anyone says to them, and many say that if it were as simple as changing their diet, they’d have done it already."
+],
+"text": "Telling them how to eat, weigh or move.\n\nWhat you mean: I want you to hurt less.\n\nWhat they may hear: This is your fault.\n\n“Have you tried losing weight?” “You should cut out gluten.” “You just need more exercise.” “You should really rest that.” Each one has some truth in it somewhere. Weight does matter for knees, food can matter, and movement helps.\n\nBut your parent has almost certainly heard it already, often from a doctor. Coming from family, it sounds like blame. People with arthritis say weight comments are among the most hurtful things anyone says to them, and many say that if it were as simple as changing their diet, they’d have done it already."
+},
+{
+"book": "parent",
+"unit": 26,
+"texts": [
+"They feel judged at the dinner table, eat less with you and say less to you, and the real changes get harder, not easier."
+],
+"text": "They feel judged at the dinner table, eat less with you and say less to you, and the real changes get harder, not easier."
+},
+{
+"book": "parent",
+"unit": 28,
+"texts": [
+"Doing it for them, or fighting about the cane.",
+"What you mean: Let me carry that. You need a cane, just use it.",
+"What they may hear: You can’t anymore. You’re old now."
+],
+"text": "Doing it for them, or fighting about the cane.\n\nWhat you mean: Let me carry that. You need a cane, just use it.\n\nWhat they may hear: You can’t anymore. You’re old now."
+},
+{
+"book": "parent",
+"unit": 30,
+"texts": [
+"The cane is the same fight from the other side. Plenty of parents refuse a cane or walker because it makes them feel old, and the more family pushes, the harder they dig in."
+],
+"text": "The cane is the same fight from the other side. Plenty of parents refuse a cane or walker because it makes them feel old, and the more family pushes, the harder they dig in."
+},
+{
+"book": "parent",
+"unit": 32,
+"texts": [
+"Hands and knees that are used less get weaker, a parent who feels useless often stops trying, and a parent who won’t use the cane is more likely to fall."
+],
+"text": "Hands and knees that are used less get weaker, a parent who feels useless often stops trying, and a parent who won’t use the cane is more likely to fall."
+},
+{
+"book": "parent",
+"unit": 34,
+"texts": [
+"Comparing, or shrinking it.",
+"What you mean: I get it. My knee’s been bad too. At least it’s not something worse.",
+"What they may hear: Yours is no big deal.",
+"Matching their pain with yours feels like closeness. So does looking on the bright side. But “my hands hurt in this weather too” or “at least it isn’t cancer” tells them their pain is ordinary, and it ends the conversation before they’ve finished."
+],
+"text": "Comparing, or shrinking it.\n\nWhat you mean: I get it. My knee’s been bad too. At least it’s not something worse.\n\nWhat they may hear: Yours is no big deal.\n\nMatching their pain with yours feels like closeness. So does looking on the bright side. But “my hands hurt in this weather too” or “at least it isn’t cancer” tells them their pain is ordinary, and it ends the conversation before they’ve finished."
+},
+{
+"book": "parent",
+"unit": 36,
+"texts": [
+"They feel brushed off, and they’re less likely to tell you the next time something’s wrong."
+],
+"text": "They feel brushed off, and they’re less likely to tell you the next time something’s wrong."
+},
+{
+"book": "parent",
+"unit": 53,
+"texts": [
+"Instead of “you look fine,” believe the bad days.",
+"Take a good day as a good day, and a bad day as real, even if yesterday looked easy. Ask which kind of day it is before you make plans. And if they have to cancel, make it easy: “No problem, we’ll do it next week.” Guilt about cancelling is one of the reasons people start hiding their pain.",
+"Try saying: “Is today a good day or a hard one?”"
+],
+"text": "Instead of “you look fine,” believe the bad days.\n\nTake a good day as a good day, and a bad day as real, even if yesterday looked easy. Ask which kind of day it is before you make plans. And if they have to cancel, make it easy: “No problem, we’ll do it next week.” Guilt about cancelling is one of the reasons people start hiding their pain.\n\nTry saying: “Is today a good day or a hard one?”"
+},
+{
+"book": "parent",
+"unit": 60,
+"texts": [
+"Instead of sending the cure, do one thing together.",
+"Cook a pot of lentil soup with garlic and greens. Bring fresh ginger over for tea. If they want to try something new, offer to go with them to ask the pharmacist, so it’s their choice and someone checks it against their medicines."
+],
+"text": "Instead of sending the cure, do one thing together.\n\nCook a pot of lentil soup with garlic and greens. Bring fresh ginger over for tea. If they want to try something new, offer to go with them to ask the pharmacist, so it’s their choice and someone checks it against their medicines."
+},
+{
+"book": "parent",
+"unit": 63,
+"texts": [
+"Instead of advice, share the plate and the walk.",
+"You don’t need to say a word about weight or food. Cook a plant-rich meal and eat it together. Go for a short walk at their pace and call it a walk, not exercise. A walk is easier to keep up when someone’s walking with you. The hallway counts, and so does the end of the street and back."
+],
+"text": "Instead of advice, share the plate and the walk.\n\nYou don’t need to say a word about weight or food. Cook a plant-rich meal and eat it together. Go for a short walk at their pace and call it a walk, not exercise. A walk is easier to keep up when someone’s walking with you. The hallway counts, and so does the end of the street and back."
+},
+{
+"book": "parent",
+"unit": 67,
+"texts": [
+"Ask before you take over. Then share the job: you hold the bowl, they stir. An electric jar opener or a long-handled reacher keeps a job theirs.",
+"For the cane, stop arguing and change who brings it up. Families on caregiver forums say it worked better when a doctor or physical therapist suggested it, when the parent picked one they liked the look of, or when everyone just called it a walking stick."
+],
+"text": "Ask before you take over. Then share the job: you hold the bowl, they stir. An electric jar opener or a long-handled reacher keeps a job theirs.\n\nFor the cane, stop arguing and change who brings it up. Families on caregiver forums say it worked better when a doctor or physical therapist suggested it, when the parent picked one they liked the look of, or when everyone just called it a walking stick."
+},
+{
+"book": "parent",
+"unit": 70,
+"texts": [
+"Instead of comparing, stay with their story.",
+"Leave your own aches out of it for now. Say what you hear, then ask a question that lets them keep talking.",
+"Try saying: “That sounds really hard. What helps on days like this?”"
+],
+"text": "Instead of comparing, stay with their story.\n\nLeave your own aches out of it for now. Say what you hear, then ask a question that lets them keep talking.\n\nTry saying: “That sounds really hard. What helps on days like this?”"
+},
+{
+"book": "parent",
+"unit": 80,
+"texts": [
+"Try a class. Tai chi or water exercise at the YMCA, a community center or the senior center. Go with them the first time."
+],
+"text": "Try a class. Tai chi or water exercise at the YMCA, a community center or the senior center. Go with them the first time."
+},
+{
+"book": "parent",
+"unit": 87,
+"texts": [
+"What helps when pain keeps me up at night?"
+],
+"text": "What helps when pain keeps me up at night?"
+},
+{
+"book": "parent",
+"unit": 89,
+"texts": [
+"A gift they keep for good. Less than a bunch of flowers that’s gone in a week. You’ll find it at hingewellco.com."
+],
+"text": "A gift they keep for good. Less than a bunch of flowers that’s gone in a week. You’ll find it at hingewellco.com."
+},
+{
+"book": "parent",
+"unit": 93,
+"texts": [
+"That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+],
+"text": "That's the end of this book. Thank you for listening. Your copy of the book is in your email."
+},
+{
+"book": "the-joint-reset",
+"unit": 11,
+"texts": [
+"One thing before you go on. Choose something you'd love to do with more ease three months from now. Kneeling in the garden. Getting through a work shift without counting the hours. Walking to the corner store. Getting down on the floor with a child or a grandchild, and getting back up again. Hold on to that picture. We'll come back to it at the end of the book, and every chapter between here and there is a step toward it."
+],
+"text": "One thing before you go on. Choose something you'd love to do with more ease three months from now. Kneeling in the garden. Getting through a work shift without counting the hours. Walking to the corner store. Getting down on the floor with a child or a grandchild, and getting back up again. Hold on to that picture. We'll come back to it at the end of the book, and every chapter between here and there is a step toward it."
+},
+{
+"book": "the-joint-reset",
+"unit": 22,
+"texts": [
+"Can't take anti-inflammatory pills? If you take a blood thinner, have stomach or kidney trouble, or your doctor has told you to avoid ibuprofen and naproxen, everything above still works without them. Ask your pharmacist which pain relievers and creams are safe with your medicines, because some rub-on gels contain the same kind of drug."
+],
+"text": "Can't take anti-inflammatory pills? If you take a blood thinner, have stomach or kidney trouble, or your doctor has told you to avoid ibuprofen and naproxen, everything above still works without them. Ask your pharmacist which pain relievers and creams are safe with your medicines, because some rub-on gels contain the same kind of drug."
+},
+{
+"book": "the-joint-reset",
+"unit": 24,
+"texts": [
+"Part one."
+],
+"text": "Part one."
+},
+{
+"book": "the-joint-reset",
+"unit": 38,
+"texts": [
+"It isn't only an older person's illness. More than half of American adults with arthritis are of working age, between 18 and 64. Some kinds usually start young. Ankylosing spondylitis and related kinds tend to begin before 45, often as back pain that's worse at night and first thing, and eases once you move. Psoriatic arthritis most often starts between 30 and 55, and rheumatoid arthritis can begin at any age. If you're in your 20s or 30s and someone says you're too young for arthritis, that's a reason to ask more questions, not fewer. Everything in this book is written for you too."
+],
+"text": "It isn't only an older person's illness. More than half of American adults with arthritis are of working age, between 18 and 64. Some kinds usually start young. Ankylosing spondylitis and related kinds tend to begin before 45, often as back pain that's worse at night and first thing, and eases once you move. Psoriatic arthritis most often starts between 30 and 55, and rheumatoid arthritis can begin at any age. If you're in your 20s or 30s and someone says you're too young for arthritis, that's a reason to ask more questions, not fewer. Everything in this book is written for you too."
+},
+{
+"book": "the-joint-reset",
+"unit": 141,
+"texts": [
+"Part two."
+],
+"text": "Part two."
+},
+{
+"book": "the-joint-reset",
+"unit": 420,
+"texts": [
+"The simplest place to start is going to bed and getting up at the same times every day, weekends included. Your body settles into a rhythm faster than you'd think. The next chapter walks you through the rest of the night, from the hour before bed to what to do when pain wakes you."
+],
+"text": "The simplest place to start is going to bed and getting up at the same times every day, weekends included. Your body settles into a rhythm faster than you'd think. The next chapter walks you through the rest of the night, from the hour before bed to what to do when pain wakes you."
+},
+{
+"book": "the-joint-reset",
+"unit": 424,
+"texts": [
+"A two-minute calm. Sit comfortably and rest your hands in your lap. Breathe in through your nose for a count of four, and out through your mouth for a count of six. Do that ten times. A longer breath out tells your nervous system it's safe to soften. Try it now, before you go on."
+],
+"text": "A two-minute calm. Sit comfortably and rest your hands in your lap. Breathe in through your nose for a count of four, and out through your mouth for a count of six. Do that ten times. A longer breath out tells your nervous system it's safe to soften. Try it now, before you go on."
+},
+{
+"book": "the-joint-reset",
+"unit": 428,
+"texts": [
+"Nights, when pain keeps you awake.",
+"For some people the day is the easy part. You keep busy, you keep moving, and your joints mostly behave. Then the house goes quiet. There's nothing left to take your mind off it, and a knee or a shoulder you barely noticed at lunch starts to throb.",
+"Maybe you've started sleeping on the sofa because the bed hurts more. Maybe you lie awake at three in the morning, counting the hours until the alarm. It's easy to decide this is just how nights are now. They don't have to stay that way, and most of what helps is already in your home.",
+"Why the night hurts more.",
+"Several small things pile up after dark. A joint that stays still for hours stiffens, the way a door that hasn't been opened all day starts to stick. If you have rheumatoid arthritis or another inflammatory kind, inflammation tends to build overnight, which is a big part of why your mornings feel the way they do. A long day on your feet can leave a joint sore by bedtime. And in a dark, quiet room, your brain has nothing else to listen to, so the same pain sounds louder.",
+"None of that means your joints are getting worse while you sleep. It means the night needs a little planning, the same as the morning does.",
+"Start the night in the evening."
+],
+"text": "Nights, when pain keeps you awake.\n\nFor some people the day is the easy part. You keep busy, you keep moving, and your joints mostly behave. Then the house goes quiet. There's nothing left to take your mind off it, and a knee or a shoulder you barely noticed at lunch starts to throb.\n\nMaybe you've started sleeping on the sofa because the bed hurts more. Maybe you lie awake at three in the morning, counting the hours until the alarm. It's easy to decide this is just how nights are now. They don't have to stay that way, and most of what helps is already in your home.\n\nWhy the night hurts more.\n\nSeveral small things pile up after dark. A joint that stays still for hours stiffens, the way a door that hasn't been opened all day starts to stick. If you have rheumatoid arthritis or another inflammatory kind, inflammation tends to build overnight, which is a big part of why your mornings feel the way they do. A long day on your feet can leave a joint sore by bedtime. And in a dark, quiet room, your brain has nothing else to listen to, so the same pain sounds louder.\n\nNone of that means your joints are getting worse while you sleep. It means the night needs a little planning, the same as the morning does.\n\nStart the night in the evening."
+},
+{
+"book": "the-joint-reset",
+"unit": 430,
+"texts": [
+"Warm the joint that's stiffest. A warm shower or bath, or a heat pack for 15 to 20 minutes, loosens a joint enough to let you settle. If a joint is hot and swollen instead, a wrapped cold pack calms it.",
+"Move before you lie down. Sit on the edge of the bed and give each part of you a moment. Circle your ankles, straighten each knee a few times, open and close your hands, roll your shoulders, and turn your head slowly from side to side. A minute or two keeps your joints from setting for the night.",
+"Finish the heavy jobs by late afternoon. Laundry, gardening, the big shop, a long shift on your feet. The earlier they're done, the more time a sore joint has to calm down before bed.",
+"Keep coffee to the morning, and go easy on the nightcap. A drink can help you drift off, but alcohol breaks up sleep in the second half of the night, which is exactly when you need it most.",
+"Let your bed take some of the load."
+],
+"text": "Warm the joint that's stiffest. A warm shower or bath, or a heat pack for 15 to 20 minutes, loosens a joint enough to let you settle. If a joint is hot and swollen instead, a wrapped cold pack calms it.\n\nMove before you lie down. Sit on the edge of the bed and give each part of you a moment. Circle your ankles, straighten each knee a few times, open and close your hands, roll your shoulders, and turn your head slowly from side to side. A minute or two keeps your joints from setting for the night.\n\nFinish the heavy jobs by late afternoon. Laundry, gardening, the big shop, a long shift on your feet. The earlier they're done, the more time a sore joint has to calm down before bed.\n\nKeep coffee to the morning, and go easy on the nightcap. A drink can help you drift off, but alcohol breaks up sleep in the second half of the night, which is exactly when you need it most.\n\nLet your bed take some of the load."
+},
+{
+"book": "the-joint-reset",
+"unit": 432,
+"texts": [
+"A lot of night pain comes from a joint held at an awkward angle for hours. A pillow or two in the right place takes care of much of it.",
+"Knees. If you sleep on your side, put a pillow between your knees so the top one doesn't press on the bottom one. On your back, a small pillow under them eases the strain. Keep it small, so your knees aren't bent all night.",
+"Hips. Lie on the less sore side with a long pillow between your knees and ankles. It stops your top leg sliding forward and twisting the hip. If the hip you lie on aches against the mattress, a soft topper often helps.",
+"Shoulders. Keep off the sore one. Hug a pillow to your chest and rest your top arm on it. If you sleep on your back, a folded towel under the elbow takes the pull off the joint.",
+"Neck. Your pillow should keep your head level with your spine, neither propped up nor sagging. A pillow you can make thinner or thicker lets you find your own height.",
+"Lower back. Sleep with your knees slightly bent, with a pillow between them on your side or under them on your back.",
+"Hands and wrists. Many people curl their wrists in their sleep and wake up with aching hands. Ask your doctor or an occupational therapist about resting splints, which hold the wrist straight through the night. Some people find loose, warm gloves help too.",
+"As for the mattress, medium-firm suits most sore joints better than very soft or very hard, and a topper costs far less than a new bed. How you get in and out matters as well. Roll onto your side, let your legs swing over the edge, and push yourself up with your arms. Leave a small night light on along the way to the bathroom, so you're never feeling your way in the dark.",
+"When you wake in the night.",
+"First, don't lie there braced against it. Tension turns pain up, so change position before you do anything else. Then move a little under the covers. Pump your ankles, bend your knees slowly, and open and close your hands. A few small movements remind a stiff joint that it's allowed to move.",
+"Before you go to bed, put warmth within reach: a hot water bottle, or a heating pad that switches itself off. Never fall asleep on a pad without an automatic shut-off, because it can burn. When you wake, breathe in for a count of four and out for a count of six, ten times over. It's the same calming breath from earlier in the book, and it works just as well at three in the morning.",
+"Try not to look at the clock. It only starts the sums. If you're still awake after about 20 minutes, get up, sit somewhere comfortable in dim light, and do something quiet until you feel sleepy again. That way your bed stays linked with sleep.",
+"Your pain relief and the clock.",
+"If you take pain relief, when you take it can matter too. Some people sleep better with their dose closer to bedtime. Still, never change how or when you take a prescribed medicine on your own. Ask your doctor or pharmacist whether a different time of day would suit your nights, and talk with them before you try any sleeping pills.",
+"When night pain needs a doctor.",
+"Tell your doctor soon if pain wakes you most nights, or if no position eases it. The same goes for a joint that turns hot, red or swollen, a fever, weight loss you can't explain, or night sweats. If your back is at its worst at night and first thing, then loosens up once you get moving, mention that too, especially if you're under 45. That pattern can point to an inflammatory kind of arthritis that does best when it's caught early. Hands that go numb or tingle at night are worth a check as well.",
+"These signs aren't here to frighten you. They're worth a proper look, and you deserve one, so ask.",
+"Some nights will still be long. You'll meet them with a plan now, and every better night makes the next morning easier. The warm-up in \"A safe daily routine\" picks up where this chapter leaves off."
+],
+"text": "A lot of night pain comes from a joint held at an awkward angle for hours. A pillow or two in the right place takes care of much of it.\n\nKnees. If you sleep on your side, put a pillow between your knees so the top one doesn't press on the bottom one. On your back, a small pillow under them eases the strain. Keep it small, so your knees aren't bent all night.\n\nHips. Lie on the less sore side with a long pillow between your knees and ankles. It stops your top leg sliding forward and twisting the hip. If the hip you lie on aches against the mattress, a soft topper often helps.\n\nShoulders. Keep off the sore one. Hug a pillow to your chest and rest your top arm on it. If you sleep on your back, a folded towel under the elbow takes the pull off the joint.\n\nNeck. Your pillow should keep your head level with your spine, neither propped up nor sagging. A pillow you can make thinner or thicker lets you find your own height.\n\nLower back. Sleep with your knees slightly bent, with a pillow between them on your side or under them on your back.\n\nHands and wrists. Many people curl their wrists in their sleep and wake up with aching hands. Ask your doctor or an occupational therapist about resting splints, which hold the wrist straight through the night. Some people find loose, warm gloves help too.\n\nAs for the mattress, medium-firm suits most sore joints better than very soft or very hard, and a topper costs far less than a new bed. How you get in and out matters as well. Roll onto your side, let your legs swing over the edge, and push yourself up with your arms. Leave a small night light on along the way to the bathroom, so you're never feeling your way in the dark.\n\nWhen you wake in the night.\n\nFirst, don't lie there braced against it. Tension turns pain up, so change position before you do anything else. Then move a little under the covers. Pump your ankles, bend your knees slowly, and open and close your hands. A few small movements remind a stiff joint that it's allowed to move.\n\nBefore you go to bed, put warmth within reach: a hot water bottle, or a heating pad that switches itself off. Never fall asleep on a pad without an automatic shut-off, because it can burn. When you wake, breathe in for a count of four and out for a count of six, ten times over. It's the same calming breath from earlier in the book, and it works just as well at three in the morning.\n\nTry not to look at the clock. It only starts the sums. If you're still awake after about 20 minutes, get up, sit somewhere comfortable in dim light, and do something quiet until you feel sleepy again. That way your bed stays linked with sleep.\n\nYour pain relief and the clock.\n\nIf you take pain relief, when you take it can matter too. Some people sleep better with their dose closer to bedtime. Still, never change how or when you take a prescribed medicine on your own. Ask your doctor or pharmacist whether a different time of day would suit your nights, and talk with them before you try any sleeping pills.\n\nWhen night pain needs a doctor.\n\nTell your doctor soon if pain wakes you most nights, or if no position eases it. The same goes for a joint that turns hot, red or swollen, a fever, weight loss you can't explain, or night sweats. If your back is at its worst at night and first thing, then loosens up once you get moving, mention that too, especially if you're under 45. That pattern can point to an inflammatory kind of arthritis that does best when it's caught early. Hands that go numb or tingle at night are worth a check as well.\n\nThese signs aren't here to frighten you. They're worth a proper look, and you deserve one, so ask.\n\nSome nights will still be long. You'll meet them with a plan now, and every better night makes the next morning easier. The warm-up in \"A safe daily routine\" picks up where this chapter leaves off."
+},
+{
+"book": "the-joint-reset",
+"unit": 448,
+"texts": [
+"At work, at a desk or on your feet.",
+"At a desk, put the top of your screen at eye level, keep your wrists straight and your elbows close to your sides, and stand up for a minute every half hour. On bad hand days, voice typing saves your fingers.",
+"If you're on your feet all shift, wear cushioned shoes with a soft insole, and stand on a padded mat wherever you stay in one spot. Use your breaks to sit down and circle your ankles.",
+"Hold your phone with two hands or prop it up, and send voice messages when your thumbs are sore.",
+"In the US, the Americans with Disabilities Act may entitle you to reasonable changes at work, like a stool, a different schedule or voice software. The Job Accommodation Network (askjan.org) explains how to ask, for free."
+],
+"text": "At work, at a desk or on your feet.\n\nAt a desk, put the top of your screen at eye level, keep your wrists straight and your elbows close to your sides, and stand up for a minute every half hour. On bad hand days, voice typing saves your fingers.\n\nIf you're on your feet all shift, wear cushioned shoes with a soft insole, and stand on a padded mat wherever you stay in one spot. Use your breaks to sit down and circle your ankles.\n\nHold your phone with two hands or prop it up, and send voice messages when your thumbs are sore.\n\nIn the US, the Americans with Disabilities Act may entitle you to reasonable changes at work, like a stool, a different schedule or voice software. The Job Accommodation Network (askjan.org) explains how to ask, for free."
+},
+{
+"book": "the-joint-reset",
+"unit": 456,
+"texts": [
+"Part three."
+],
+"text": "Part three."
+},
+{
+"book": "the-joint-reset",
+"unit": 474,
+"texts": [
+"Before you stand, give your joints two minutes in bed: ten ankle pumps, ten slow knee bends under the covers and ten hand openings. Then sit on the edge of the bed for a moment before you get up."
+],
+"text": "Before you stand, give your joints two minutes in bed: ten ankle pumps, ten slow knee bends under the covers and ten hand openings. Then sit on the edge of the bed for a moment before you get up."
+},
+{
+"book": "the-joint-reset",
+"unit": 504,
+"texts": [
+"If a move hurts, make it smaller rather than skip it. Use a higher chair for sitting to stand, and push up with your hands. Lift your arms only as high as they go comfortably. On a day when standing is too much, do the seated moves and leave the rest for tomorrow. The soreness rules in \"Movement, your strongest medicine\" tell you when you've done enough."
+],
+"text": "If a move hurts, make it smaller rather than skip it. Use a higher chair for sitting to stand, and push up with your hands. Lift your arms only as high as they go comfortably. On a day when standing is too much, do the seated moves and leave the rest for tomorrow. The soreness rules in \"Movement, your strongest medicine\" tell you when you've done enough."
+},
+{
+"book": "the-joint-reset",
+"unit": 554,
+"texts": [
+"Part four."
+],
+"text": "Part four."
+},
+{
+"book": "the-joint-reset",
+"unit": 577,
+"texts": [
+"Your weekly tracker.",
+"It takes two minutes each evening, and over a few weeks it shows you what helps your body. Copy these six lines into a notebook or the notes on your phone, and fill them in each night.",
+"Pain today, from 0 to 10.",
+"Morning stiffness, in minutes.",
+"Movement I did.",
+"How I slept.",
+"Something that helped.",
+"One thing I'm proud of.",
+"Be your own detective. Of all the habits in this book, this one may be the best. Look back at your history, notice your symptoms, change one thing, and watch how your body responds. Your tracker turns that into proof you can show your doctor.",
+"What to look for. After two weeks, read back through your notes. Which days were your best, and what did they have in common? That pattern is your own personal remedy, and no book could have told you what it is."
+],
+"text": "Your weekly tracker.\n\nIt takes two minutes each evening, and over a few weeks it shows you what helps your body. Copy these six lines into a notebook or the notes on your phone, and fill them in each night.\n\nPain today, from 0 to 10.\n\nMorning stiffness, in minutes.\n\nMovement I did.\n\nHow I slept.\n\nSomething that helped.\n\nOne thing I'm proud of.\n\nBe your own detective. Of all the habits in this book, this one may be the best. Look back at your history, notice your symptoms, change one thing, and watch how your body responds. Your tracker turns that into proof you can show your doctor.\n\nWhat to look for. After two weeks, read back through your notes. Which days were your best, and what did they have in common? That pattern is your own personal remedy, and no book could have told you what it is."
+},
+{
+"book": "the-joint-reset",
+"unit": 578,
+"texts": [
+"Your weekly action plan.",
+"The most studied idea in arthritis self-care is believing you can manage your arthritis, then proving it to yourself one small week at a time.",
+"Researchers at Stanford call it self-efficacy. In their long-running studies, building that belief did more for people's health than the changes in their habits did. It's the heart of The Arthritis Helpbook by Kate Lorig and James Fries, and it's simple to use.",
+"How to write one.",
+"Pick one small, specific thing. Instead of \"exercise more,\" try \"walk for ten minutes after lunch on Monday, Wednesday and Friday.\"",
+"Ask yourself how sure you are that you'll do it, from 0 to 10.",
+"If your answer is below 7, make the plan smaller until it's 7 or more.",
+"At the end of the week, look at how it went, and write next week's plan.",
+"Your pain toolbox.",
+"Warmth on a stiff joint before you get active.",
+"A wrapped cold pack on a hot, swollen joint, for up to 20 minutes.",
+"Slow breathing, distraction and mindfulness, which change how your brain handles pain signals.",
+"Massage from a trained therapist.",
+"Your medicines as prescribed, including anti-inflammatory gels for hands and knees.",
+"When tiredness is the problem.",
+"Split big jobs into short blocks with rests between them, and save the hard ones for your best time of day.",
+"Keep a regular bedtime, and ease your pain before you go to bed.",
+"Moving regularly builds energy over a few weeks, even though rest feels better in the moment.",
+"In rheumatoid or other inflammatory arthritis, deep tiredness can mean the disease is active. Tell your doctor."
+],
+"text": "Your weekly action plan.\n\nThe most studied idea in arthritis self-care is believing you can manage your arthritis, then proving it to yourself one small week at a time.\n\nResearchers at Stanford call it self-efficacy. In their long-running studies, building that belief did more for people's health than the changes in their habits did. It's the heart of The Arthritis Helpbook by Kate Lorig and James Fries, and it's simple to use.\n\nHow to write one.\n\nPick one small, specific thing. Instead of \"exercise more,\" try \"walk for ten minutes after lunch on Monday, Wednesday and Friday.\"\n\nAsk yourself how sure you are that you'll do it, from 0 to 10.\n\nIf your answer is below 7, make the plan smaller until it's 7 or more.\n\nAt the end of the week, look at how it went, and write next week's plan.\n\nYour pain toolbox.\n\nWarmth on a stiff joint before you get active.\n\nA wrapped cold pack on a hot, swollen joint, for up to 20 minutes.\n\nSlow breathing, distraction and mindfulness, which change how your brain handles pain signals.\n\nMassage from a trained therapist.\n\nYour medicines as prescribed, including anti-inflammatory gels for hands and knees.\n\nWhen tiredness is the problem.\n\nSplit big jobs into short blocks with rests between them, and save the hard ones for your best time of day.\n\nKeep a regular bedtime, and ease your pain before you go to bed.\n\nMoving regularly builds energy over a few weeks, even though rest feels better in the moment.\n\nIn rheumatoid or other inflammatory arthritis, deep tiredness can mean the disease is active. Tell your doctor."
+},
+{
+"book": "the-joint-reset",
+"unit": 580,
+"texts": [
+"I'm in my 20s or 30s. Is this book for me?",
+"Yes. Arthritis can start at any age, and the steps in this book work the same way at 25 as at 75. Younger joints often respond faster, and the habits you build now protect you for decades. If you have long morning stiffness, back pain that's worst at night, or swollen joints, see a doctor early, because some kinds of arthritis that start young do best when they're treated early."
+],
+"text": "I'm in my 20s or 30s. Is this book for me?\n\nYes. Arthritis can start at any age, and the steps in this book work the same way at 25 as at 75. Younger joints often respond faster, and the habits you build now protect you for decades. If you have long morning stiffness, back pain that's worst at night, or swollen joints, see a doctor early, because some kinds of arthritis that start young do best when they're treated early."
+},
+{
+"book": "the-joint-reset",
+"unit": 651,
+"texts": [
+"You’ll find it at hingewellco.com."
+],
+"text": "You’ll find it at hingewellco.com."
+},
+{
+"book": "the-joint-reset",
+"unit": 661,
+"texts": [
+"Want company month after month? The Hingewell Club takes one part of arthritis life each month, like stiff hands or sore knees, and sends you one email every Sunday with small steps for the week. It's $9 a month, and you can cancel any time."
+],
+"text": "Want company month after month? The Hingewell Club takes one part of arthritis life each month, like stiff hands or sore knees, and sends you one email every Sunday with small steps for the week. It's $9 a month, and you can cancel any time."
+},
+{
+"book": "the-joint-reset",
+"unit": 709,
+"texts": [
+"That's the end of The Joint Reset. Thank you for listening. Your copy of the book is in your email."
+],
+"text": "That's the end of The Joint Reset. Thank you for listening. Your copy of the book is in your email."
+},
+{
+"book": "the-joint-reset",
+"unit": null,
+"texts": [
+"Chapter 28."
+],
+"text": "Chapter 28."
+}
+]
+}
