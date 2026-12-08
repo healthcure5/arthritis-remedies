@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+"How do I tell a real remedy from a good ad?"
+
+When something new shows up in your feed or a friend's kitchen, ask three questions.
+
+- Who tested it? A company's own study counts for less than a university or hospital trial.
+- Against what? The best trials compare it with a look-alike that does nothing, so people can't tell which one they have.
+- How many people? Twelve is a story. Hundreds is evidence.
+
+If the ad can't answer those, or answers with "thousands of happy customers," keep your wallet closed.
+
+And if a friend is the one selling it, you don't have to argue. "I'll look into it" is a complete answer.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

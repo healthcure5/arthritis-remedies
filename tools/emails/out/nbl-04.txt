@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Why pay $17 when it's all free on the internet?"
+
+A lot of it is. The trials I've written to you about are public. You could find them yourself, and I'd never talk you out of reading.
+
+What you won't find online is the order. Which thing to start with on Monday. What to add in week two. What to do the morning everything hurts. Which of the hundred tips to ignore. That's where most people get stuck, and it's usually where the money goes, on the next thing that promises to skip the work.
+
+The Joint Reset puts it in order, week by week for four weeks, starting with a morning routine you can do before you stand up. It also has a plain verdict on dozens of remedies, so you stop paying for the next promise.
+
+It's $17, paid once, and yours to keep. If it isn't for you, reply within 30 days and you get every cent back.
+
+Andre
+
+Get the book ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

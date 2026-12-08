@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Is there something I could give Mom that would actually help?"
+
+Many gifts for arthritis help with a single task. A jar opener opens jars. A heated blanket warms one evening.
+
+The Joint Reset is a plan for the whole day, adding a little more each week for four weeks. It starts with a morning routine she can do sitting on the edge of the bed. Then come moving, food, rest, a plan for flare days, and a plain verdict on dozens of remedies so she stops spending money guessing.
+
+Giving it is simple. Buy it with your own email, then forward the book email to her when you're ready. It reads on a phone with the text as big as she likes, and it prints well at home if she'd rather hold paper.
+
+It's $17, paid once, and hers to keep. If it isn't right, reply within 30 days and you get every cent back.
+
+Andre
+
+Give the book ($17): https://hingewellco.com/gift.html
+
+Unsubscribe: {$unsubscribe}

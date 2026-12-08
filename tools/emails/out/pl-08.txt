@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+These next letters are a little more about you, because the questions sons and daughters ask often turn out to be about themselves.
+
+"I work, I have kids, and I still feel guilty I'm not doing more for Mom."
+
+A lot of people feel that way, and it usually means you care a great deal. But guilt makes a poor planner. It tells you to do everything, so you end up tired and doing nothing well.
+
+Pick one thing you can keep doing. A call every Sunday. Driving her to appointments. Taking the trash out on your visits. Something small, done every time, means more to a parent than a big effort that burns out in a month.
+
+Then tell her it's your thing. "Sundays are mine. I'll call." She gets something to count on, and you get to stop carrying the rest.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

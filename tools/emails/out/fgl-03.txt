@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Why am I so stiff first thing, when I've just had a night's rest?"
+
+Because the rest is the problem. The cartilage at the ends of your bones has no blood supply of its own. It's fed by the fluid inside the joint, and that fluid moves when the joint moves. After seven or eight hours lying still, the joint has had nothing to drink, so it starts the day dry and stiff.
+
+That's why a minute of movement before you stand makes such a difference. Before your feet touch the floor, circle each ankle ten times, open and close your hands ten times, and bend each knee a few times under the covers. Then sit up.
+
+You're giving the joint its breakfast before you ask it to carry you.
+
+If you've been timing your mornings with the clock check, watch that number this week. It's usually the first thing to move.
+
+Andre
+
+Read: morning joint stiffness: https://hingewellco.com/morning-joint-stiffness.html
+
+Unsubscribe: {$unsubscribe}

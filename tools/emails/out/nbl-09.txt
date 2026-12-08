@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"If my knees are worn, won't walking wear them out faster?"
+
+It's one of the most common worries I hear, and it makes sense. A worn tire wears faster the more you drive it.
+
+But a knee isn't a tire. A Baylor College of Medicine study followed 1,212 people aged 50 and over with knee arthritis. The ones who walked for exercise were less likely to develop frequent knee pain than the ones who didn't. Walking also didn't speed up the damage on X-rays.
+
+Cartilage is fed by movement. A knee you use within reason stays better fed than one that's kept still.
+
+Start where you are. Five minutes is a real walk. Add a minute or two each week, and use the two-hour rule: if the knee hurts more for over two hours afterward, go a little shorter next time.
+
+Andre
+
+Read: will exercise make it worse?: https://hingewellco.com/will-exercise-make-arthritis-worse.html
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Everyone seems to swear by CBD cream. Should I buy some?"
+
+Here's what we know, which is less than the shelf suggests.
+
+In 2019 the Arthritis Foundation surveyed about 2,600 people with arthritis and found 79% were using CBD, had used it, or were thinking about it. So many people asked that the Foundation put out its own guidance that year. The short version: animal studies look hopeful, and good studies in people with arthritis are still missing.
+
+That leaves you with a product that varies a lot from bottle to bottle, and no good human trials behind it.
+
+If you want to try it anyway, three things. Talk to your doctor first, because CBD can interact with some arthritis medicines. Buy from a maker that shows lab test results for each batch. And never use it in place of a medicine you've been prescribed.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

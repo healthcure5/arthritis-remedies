@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"I've had this for years. Is it too late to get better?"
+
+I understand why people ask. When the stiffness has been there a long time, it starts to feel like part of you.
+
+But look at who's in the studies. In a Baylor College of Medicine study of 1,212 people with knee arthritis, everyone was 50 or older, and the ones who walked were less likely to develop frequent knee pain. In a Tufts trial of 204 people with painful knee arthritis, many of them older, slow tai chi helped as much as physical therapy. Again and again, people improve after starting late.
+
+The years you've had it are the reason to start, and they make the first small wins easier to notice.
+
+Read the full email: {$url}
+
+Andre
+
+Start the reset ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+So far we've looked at turmeric, CBD, vitamin D and heating pads. Here's the question underneath them all.
+
+"What would actually be worth my money?"
+
+Here's my answer. The things that help most cost little or nothing: moving every day, warmth in the morning, a few pounds less on the knees, better sleep. What people pay for, again and again, is a way to skip them. That's the bottle, the bracelet and the next cream.
+
+The Joint Reset is a plan for doing the cheap things well, in the right order, so the money you used to spend on the next bottle stays in your pocket. It costs less than a month of many joint supplements, and you only buy it once.
+
+It's $17 one time. If it doesn't earn its keep, write back within 30 days and I'll refund you in full.
+
+Andre
+
+Start the reset ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

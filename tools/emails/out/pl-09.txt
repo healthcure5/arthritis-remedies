@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+"Every time I visit there's a new bottle or gadget from a TV ad. How do I stop him wasting money?"
+
+Start by remembering why he's buying. He's in pain and he wants to do something about it. That's a good instinct aimed at the wrong shelf.
+
+So don't mock the bottle. Get curious with him. Three questions help:
+
+- Who tested it? A university trial counts for more than the company's own claims.
+- Against what? Good trials compare it with a look-alike that does nothing.
+- How many people? A few happy customers is a story, and hundreds in a trial is evidence.
+
+Ask them together, like you're both trying to figure it out. If the answers are thin, he'll often reach the conclusion himself, and that sticks far better than "Dad, that's a scam."
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

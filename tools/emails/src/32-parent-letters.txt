@@ -1,0 +1,290 @@
+key: pl-01
+group: parent
+subject: Arthritis, or just getting older?
+pre: Three signs worth mentioning to their doctor.
+button: Read: types of arthritis | https://hingewellco.com/types-of-arthritis.html
+---
+Hi {$name|default('there')},
+
+From here on I'll write every other day. Each letter answers one question sons and daughters ask about a parent with sore joints. Here's the one that comes up first.
+
+"How do I know if it's arthritis or just Dad getting older?"
+
+You can't diagnose it, and neither can I. But you can notice things worth passing to a doctor. Three to watch for:
+
+- Morning stiffness that lasts more than half an hour. Long, stubborn stiffness can point to an inflammatory kind of arthritis.
+- A joint that looks swollen, or feels warm to the touch.
+- The small give-ups. He stopped gardening, stopped taking the stairs, hands you the jar without a word.
+
+The last one is the one families miss, because it happens slowly. If you've noticed it, say so kindly: "I've noticed the stairs seem harder lately. Have you mentioned it to the doctor?"
+
+Andre
+====
+key: pl-02
+group: parent
+subject: Should you push Mom to exercise?
+pre: Invite her. Here's the difference.
+button: Read: will exercise make it worse? | https://hingewellco.com/will-exercise-make-arthritis-worse.html
+---
+Hi {$name|default('there')},
+
+"I know she should move more. How do I get her to do it without nagging?"
+
+Swap the push for an invitation. "You should walk more" sounds like a verdict. "Want to walk to the mailbox with me?" sounds like company.
+
+Moving really does help. In a Baylor College of Medicine study of 1,212 people aged 50 and over with knee arthritis, the ones who walked were less likely to develop frequent knee pain. But a parent who feels told what to do often digs in, and you end up arguing about the walk instead of taking it.
+
+Make it small and make it together. Five minutes after dinner. A slow lap of the store. Ankle circles while you watch the news.
+
+And let her set the pace. If she says it's enough, it's enough. Tomorrow's walk matters more than today's distance.
+
+Andre
+====
+key: pl-03
+group: parent
+subject: When you live far away
+pre: How to help from a few hundred miles off.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"I live far away. What can I actually do?"
+
+More than it feels like. Distance changes how you help. It doesn't stop you.
+
+Ask better questions on the phone. "How are you?" gets "Fine." Try "How were the stairs this week?" or "Did you get out to the garden?" Specific questions get real answers, and over a few calls you'll hear if something's changing.
+
+Send something useful. A long-handled reacher, a jar opener, a sock filled with rice that warms in the microwave for stiff hands.
+
+Learn the names. Who's their doctor? Who's the neighbor who checks in? One phone number in your contacts can save a lot of worry on a bad day.
+
+And when you visit, watch how they get out of a chair. That tells you more than a month of calls.
+
+Andre
+====
+key: pl-04
+group: parent
+subject: A gift for harder mornings
+pre: Something to help, from someone who noticed.
+cover: joint-reset
+button: Give the book · $17 | https://hingewellco.com/gift.html
+---
+Hi {$name|default('there')},
+
+"Is there something I could give Mom that would actually help?"
+
+Many gifts for arthritis help with a single task. A jar opener opens jars. A heated blanket warms one evening.
+
+The Joint Reset is a plan for the whole day, adding a little more each week for four weeks. It starts with a morning routine she can do sitting on the edge of the bed. Then come moving, food, rest, a plan for flare days, and a plain verdict on dozens of remedies so she stops spending money guessing.
+
+Giving it is simple. Buy it with your own email, then forward the book email to her when you're ready. It reads on a phone with the text as big as she likes, and it prints well at home if she'd rather hold paper.
+
+It's $17, paid once, and hers to keep. If it isn't right, reply within 30 days and you get every cent back.
+
+Andre
+====
+key: pl-05
+group: parent
+subject: Are the stairs safe?
+pre: One easy rule, and three things to add.
+button: Read: why stairs are so hard | https://hingewellco.com/why-are-stairs-so-hard-with-arthritis.html
+---
+Hi {$name|default('there')},
+
+"Dad's bedroom is upstairs and I worry every time I watch him climb."
+
+That worry is worth acting on, gently. Stairs are where knees and hips work hardest.
+
+The Arthritis Foundation teaches an easy rule: going up, lead with the stronger leg. Coming down, lead with the weaker one. "Up with the good, down with the bad" is how a lot of people remember it.
+
+Three things around the house help too:
+
+- A sturdy handrail on both sides, so he always has his stronger hand on one.
+- Good light at the top and bottom, with a switch at each end.
+- Nothing left on the steps. Laundry baskets and shoes cause more falls than people think.
+
+If the stairs are getting much harder, a physical therapist can help him get stronger for them. It's worth asking his doctor about.
+
+Andre
+====
+key: pl-06
+group: parent
+subject: Should you bring up their weight?
+pre: Probably not. Here's what to do instead.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"Her doctor says losing weight would help her knees. Should I say something?"
+
+The doctor is right about the knees. Researchers at Wake Forest University found that each pound lost takes about four pounds of pressure off each knee, with every step.
+
+But it usually goes badly coming from a son or daughter. She's heard it from the doctor. Hearing it from you too tends to feel like being ganged up on.
+
+So skip the words and change the setting. Cook together when you visit, and make it something good with plenty of vegetables. Suggest the walk after the meal. Bring fruit instead of cake when you drop by.
+
+If she brings it up herself, that's your opening. Then you can say, "Want to try something together?"
+
+Andre
+====
+key: pl-07
+group: parent
+subject: What to write in the card
+pre: The words matter as much as the gift.
+cover: joint-reset
+button: Give the book · $17 | https://hingewellco.com/gift.html
+---
+Hi {$name|default('there')},
+
+"If I give Dad something for his arthritis, won't he feel like I'm calling him old?"
+
+He might, if the card says "for your aches and pains." The words around a gift change how it lands.
+
+Write about what you want for him. "I want you back in the garden this spring." "I'd love another walk on the beach with you." "This is for easier mornings, because you deserve them."
+
+That turns the gift into a hope you share.
+
+The Joint Reset fits that kind of card. It's a four-week plan for the whole day, starting with a few minutes of morning moves before he even stands up. Send it to his inbox, or print it and tuck it in the card.
+
+It's $17 one time, and his to keep. If it isn't right for him, write back within 30 days and I'll refund you in full.
+
+Andre
+====
+key: pl-08
+group: parent
+subject: "I feel like I should be doing more"
+pre: Pick one thing. Then let yourself off the hook.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+These next letters are a little more about you, because the questions sons and daughters ask often turn out to be about themselves.
+
+"I work, I have kids, and I still feel guilty I'm not doing more for Mom."
+
+A lot of people feel that way, and it usually means you care a great deal. But guilt makes a poor planner. It tells you to do everything, so you end up tired and doing nothing well.
+
+Pick one thing you can keep doing. A call every Sunday. Driving her to appointments. Taking the trash out on your visits. Something small, done every time, means more to a parent than a big effort that burns out in a month.
+
+Then tell her it's your thing. "Sundays are mine. I'll call." She gets something to count on, and you get to stop carrying the rest.
+
+Andre
+====
+key: pl-09
+group: parent
+subject: When Dad keeps buying from TV ads
+pre: Three questions, and how to ask them kindly.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"Every time I visit there's a new bottle or gadget from a TV ad. How do I stop him wasting money?"
+
+Start by remembering why he's buying. He's in pain and he wants to do something about it. That's a good instinct aimed at the wrong shelf.
+
+So don't mock the bottle. Get curious with him. Three questions help:
+
+- Who tested it? A university trial counts for more than the company's own claims.
+- Against what? Good trials compare it with a look-alike that does nothing.
+- How many people? A few happy customers is a story, and hundreds in a trial is evidence.
+
+Ask them together, like you're both trying to figure it out. If the answers are thin, he'll often reach the conclusion himself, and that sticks far better than "Dad, that's a scam."
+
+Andre
+====
+key: pl-10
+group: parent
+subject: Will you get it too?
+pre: What runs in families, and what you can do now.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"Mom has it, Grandma had it. Am I next?"
+
+Maybe, and maybe not. Some kinds of arthritis do run in families, and arthritis is common: the CDC counts about 1 in 5 U.S. adults with it. Your genes are one part of the story. The rest is the years ahead, and a lot of that is yours to shape.
+
+The habits that help your parent help you too, and they work better the earlier you start. Keep your legs strong. Keep moving most days. Keep your weight in a comfortable range, since the knees feel every extra pound several times over.
+
+And pay attention early. If you notice morning stiffness that lasts, or a joint that swells, mention it to your doctor. Many of our parents waited years.
+
+Andre
+====
+key: pl-11
+group: parent
+subject: A gift they won't feel bad about
+pre: Practical, private, and theirs to use their way.
+cover: joint-reset
+button: Give the book · $17 | https://hingewellco.com/gift.html
+---
+Hi {$name|default('there')},
+
+"Mom hates feeling like a project. What can I give that doesn't make her feel managed?"
+
+Something she can use on her own terms. A gadget sits on the counter as a reminder. A book sits quietly until she opens it, and nobody checks whether she did.
+
+The Joint Reset works that way. It's hers to read in her own time, at her own pace: a morning routine first, then moving, food, rest and a flare-day plan, added a piece at a time over four weeks. There's no class to show up to and nobody watching.
+
+Pass it on by email, or print it out for her. It costs $17 once, and if it doesn't suit her, one reply within 30 days gets your money back.
+
+Andre
+====
+key: pl-12
+group: parent
+subject: Talk about what they want back
+pre: A better question than "How's the pain?"
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"Every conversation turns into a list of what hurts. How do I change that?"
+
+Ask about what they miss instead.
+
+My grandmother's arthritis started in her hip and moved down to her knees and ankles. She loved to garden, and for a while she couldn't. For a while the stairs were too much. What she talked about was what she couldn't do anymore.
+
+Asking about the things they miss gives a parent somewhere to go. "What would you most like to do again?" turns a list of complaints into a goal, and a goal is something you can help with.
+
+Try it on your next call. Then remember the answer, and bring it up again in a month.
+
+Andre
+====
+key: pl-13
+group: parent
+subject: Planning a day out together
+pre: Small changes that keep a good day good.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"When we take Dad out for the day, he's wiped out for the next two. Should we stop?"
+
+Keep going, and plan the day around his joints.
+
+- Start later. Mornings are often the stiffest part of the day, so a late-morning start can make the whole day easier.
+- Build in sitting. A bench every so often, a café stop, a chair at the table rather than a stool.
+- Park close, or drop him at the door. Save the walking for the part he came for.
+- Go home while he still has energy left. Ending on a good note beats one more shop.
+
+The next day, check in without making a fuss. "Good day yesterday. How are the knees?" If it was too much, trim the next one a little and try again.
+
+Andre
+====
+key: pl-14
+group: parent
+subject: What you can give them
+pre: Company, patience, and a plan.
+cover: joint-reset
+button: Give the book · $17 | https://hingewellco.com/gift.html
+---
+Hi {$name|default('there')},
+
+Over these letters we've covered the signs to notice, the walk together, the stairs, the card, the TV bottles, your own joints and the question about what they want back.
+
+Most of it comes down to three things you already have: company, patience and attention.
+
+If you'd like to add a plan, The Joint Reset is there. Four weeks of small daily steps, built so they can start the very next morning. It's $17, paid once. You can give it by email or on paper, and you have 30 days to see if it's right. If it isn't, I'll refund every cent.
+
+And whatever you decide, hit reply any time and tell me how your parent is doing. I read every one.
+
+Andre

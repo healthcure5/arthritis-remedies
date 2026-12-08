@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+"I live far away. What can I actually do?"
+
+More than it feels like. Distance changes how you help. It doesn't stop you.
+
+Ask better questions on the phone. "How are you?" gets "Fine." Try "How were the stairs this week?" or "Did you get out to the garden?" Specific questions get real answers, and over a few calls you'll hear if something's changing.
+
+Send something useful. A long-handled reacher, a jar opener, a sock filled with rice that warms in the microwave for stiff hands.
+
+Learn the names. Who's their doctor? Who's the neighbor who checks in? One phone number in your contacts can save a lot of worry on a bad day.
+
+And when you visit, watch how they get out of a chair. That tells you more than a month of calls.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

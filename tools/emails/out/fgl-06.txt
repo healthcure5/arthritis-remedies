@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+A lighter one today. "Does cracking my knuckles cause arthritis?"
+
+No. X-ray studies of hundreds of adults found no more hand arthritis in people who crack their knuckles. My favorite is Dr. Donald Unger, who cracked the knuckles of one hand and not the other for about 60 years. He found no arthritis in either hand and wrote it up in a medical journal in 1998.
+
+The pop is a small gas bubble forming in the fluid inside the joint. Harmless.
+
+The same goes for most creaks and clicks in the knee. Many knees creak, with or without arthritis, and a creak with no pain or swelling is no reason to stop moving.
+
+The ones to mention to your doctor: a joint that locks, gives way, or comes with new swelling or sharp pain.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

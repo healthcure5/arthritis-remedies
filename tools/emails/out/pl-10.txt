@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+"Mom has it, Grandma had it. Am I next?"
+
+Maybe, and maybe not. Some kinds of arthritis do run in families, and arthritis is common: the CDC counts about 1 in 5 U.S. adults with it. Your genes are one part of the story. The rest is the years ahead, and a lot of that is yours to shape.
+
+The habits that help your parent help you too, and they work better the earlier you start. Keep your legs strong. Keep moving most days. Keep your weight in a comfortable range, since the knees feel every extra pound several times over.
+
+And pay attention early. If you notice morning stiffness that lasts, or a joint that swells, mention it to your doctor. Many of our parents waited years.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

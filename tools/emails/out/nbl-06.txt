@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Which heating pad should I buy?"
+
+Maybe none. Heat is one of the most useful things for stiff joints, and one of the cheapest.
+
+Take a clean cotton sock, fill it about two-thirds with dry rice, and tie the top. Warm it in the microwave for about a minute. Shake it to spread the heat. It shapes itself around a knee or a hand, and it stays warm for a while.
+
+Test it on your inner wrist before it goes on a sore joint, and keep a thin cloth between it and your skin. If your skin has numb spots, be extra careful.
+
+A warm shower in the morning does a lot of the same work for free. Warm what's stiff, cool what's swollen, and keep your money for the things that need it.
+
+Andre
+
+Read: heat or ice for arthritis: https://hingewellco.com/heat-or-ice-for-arthritis.html
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+From this letter on, I'm answering the bigger questions, the ones people usually ask quietly. Here's the first.
+
+"Isn't this just what getting older feels like?"
+
+Partly. Arthritis gets much more common with age. But in the CDC's 2022 figures, about 4% of adults aged 18 to 34 already had it. Age raises the risk. It doesn't explain everything, and it doesn't mean nothing can be done.
+
+Here's why the question matters. If you believe it's just age, you stop looking. You accept the stairs, the jar you hand to someone else, the walk you skip. And every one of those small give-ups makes the next one easier.
+
+Treat it as something you can work on, and you start noticing what helps: the warm shower, the morning moves, the day you walked further than last week.
+
+That second way of seeing it is where getting better starts.
+
+Andre
+
+Read: types of arthritis: https://hingewellco.com/types-of-arthritis.html
+
+Unsubscribe: {$unsubscribe}

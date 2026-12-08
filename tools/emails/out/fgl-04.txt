@@ -1,0 +1,23 @@
+Hi {$name|default('there')},
+
+"What would I actually get in The Joint Reset?"
+
+Fair question before you spend anything. Here's my plain answer.
+
+You get a plan that tells you what to do and when, so the guessing stops. Here's what that gives you back:
+
+- Mornings that start sooner, thanks to a routine you do before you stand up.
+- No more standing at the pharmacy shelf wondering. You get a plain verdict on dozens of remedies.
+- A calm plan for flare days, and a clear line on when to call your doctor.
+- Easier meals, with food swaps toward plants and recipes that go easy on sore hands.
+- Proof you can see. A simple tracker shows you what's helping.
+
+It's laid out over four weeks, one piece at a time, so it fits into the life you already have.
+
+Read the full email: {$url}
+
+Andre
+
+Get the book ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

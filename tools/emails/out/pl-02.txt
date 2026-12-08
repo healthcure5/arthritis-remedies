@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"I know she should move more. How do I get her to do it without nagging?"
+
+Swap the push for an invitation. "You should walk more" sounds like a verdict. "Want to walk to the mailbox with me?" sounds like company.
+
+Moving really does help. In a Baylor College of Medicine study of 1,212 people aged 50 and over with knee arthritis, the ones who walked were less likely to develop frequent knee pain. But a parent who feels told what to do often digs in, and you end up arguing about the walk instead of taking it.
+
+Make it small and make it together. Five minutes after dinner. A slow lap of the store. Ankle circles while you watch the news.
+
+And let her set the pace. If she says it's enough, it's enough. Tomorrow's walk matters more than today's distance.
+
+Andre
+
+Read: will exercise make it worse?: https://hingewellco.com/will-exercise-make-arthritis-worse.html
+
+Unsubscribe: {$unsubscribe}

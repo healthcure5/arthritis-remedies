@@ -1,0 +1,293 @@
+key: fgl-01
+group: free
+subject: Should you move on a bad day?
+pre: The two-hour rule a lot of physical therapists use.
+button: Read: will exercise make it worse? | https://hingewellco.com/will-exercise-make-arthritis-worse.html
+---
+Hi {$name|default('there')},
+
+From here on I'll write every other day, and each letter answers one question people with arthritis ask all the time. I'll start with the one I see most.
+
+"On a bad day, should I move or rest?"
+
+Usually, move. Just less. A bad day is a day for the smallest version of your routine: ankle circles in bed, a slow walk to the kitchen, hands in warm water. Full rest for days tends to leave joints stiffer and muscles weaker, and the next good day starts further back.
+
+How do you know if you overdid it? A lot of physical therapists use a simple rule. If a joint hurts more for longer than about two hours after you moved, do a bit less next time. If it settles within two hours, you're in the right range.
+
+A joint that's hot, red or very swollen is different. Rest that one and call your doctor.
+
+Andre
+====
+key: fgl-02
+group: free
+subject: Heat or ice?
+pre: One rule, and how long to use each.
+button: Read: heat or ice for arthritis | https://hingewellco.com/heat-or-ice-for-arthritis.html
+---
+Hi {$name|default('there')},
+
+"Should I use heat or ice?"
+
+Here's the rule I'd tape to the fridge: warm what's stiff, cool what's swollen.
+
+Stiff and achy, the everyday kind, likes heat. A warm shower, a heat pack or a warm towel for 15 to 20 minutes relaxes the muscles around the joint, and the first moves afterward come easier.
+
+Hot, puffy and angry, the flare kind, likes cold. A cold pack wrapped in a thin cloth for about 15 minutes calms the swelling and dulls the pain.
+
+Two safety notes. Never fall asleep on a heating pad, and always keep a cloth between ice and skin. If your skin has numb patches, check the temperature with a part that can feel it.
+
+Try the right one tomorrow and notice your first ten steps. That's usually where you feel it.
+
+Andre
+====
+key: fgl-03
+group: free
+subject: Why mornings are the worst
+pre: What happens to a joint overnight, and the minute that helps.
+button: Read: morning joint stiffness | https://hingewellco.com/morning-joint-stiffness.html
+---
+Hi {$name|default('there')},
+
+"Why am I so stiff first thing, when I've just had a night's rest?"
+
+Because the rest is the problem. The cartilage at the ends of your bones has no blood supply of its own. It's fed by the fluid inside the joint, and that fluid moves when the joint moves. After seven or eight hours lying still, the joint has had nothing to drink, so it starts the day dry and stiff.
+
+That's why a minute of movement before you stand makes such a difference. Before your feet touch the floor, circle each ankle ten times, open and close your hands ten times, and bend each knee a few times under the covers. Then sit up.
+
+You're giving the joint its breakfast before you ask it to carry you.
+
+If you've been timing your mornings with the clock check, watch that number this week. It's usually the first thing to move.
+
+Andre
+====
+key: fgl-04
+group: free
+subject: What $17 actually gets you
+pre: People ask, so here it is plainly.
+cover: joint-reset
+button: Get the book · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+"What would I actually get in The Joint Reset?"
+
+Fair question before you spend anything. Here's my plain answer.
+
+You get a plan that tells you what to do and when, so the guessing stops. Here's what that gives you back:
+
+- Mornings that start sooner, thanks to a routine you do before you stand up.
+- No more standing at the pharmacy shelf wondering. You get a plain verdict on dozens of remedies.
+- A calm plan for flare days, and a clear line on when to call your doctor.
+- Easier meals, with food swaps toward plants and recipes that go easy on sore hands.
+- Proof you can see. A simple tracker shows you what's helping.
+
+It's laid out over four weeks, one piece at a time, so it fits into the life you already have.
+
+It's $17, paid once, and it's yours to keep. Read it on your phone with the text as big as you like, or print it. If it isn't for you, reply within 30 days and I'll send every cent back.
+
+Andre
+====
+key: fgl-05
+group: free
+subject: Can your knees really tell the weather?
+pre: 13,000 people and five million reports.
+button: Read: does cold weather make it worse? | https://hingewellco.com/does-cold-weather-make-arthritis-worse.html
+---
+Hi {$name|default('there')},
+
+"Is it in my head, or do my joints really know when rain is coming?"
+
+It isn't in your head. A UK study called Cloudy with a Chance of Pain signed up more than 13,000 people and collected over five million daily pain reports through a phone app.
+
+Damp, windy days with low air pressure were linked to more pain. Cold on its own wasn't. The effect was real but modest: if your chance of a painful day was 5 in 100 on an average day, it rose to about 6 in 100 on a damp, windy one.
+
+So the weather nudges things, and it doesn't decide them. On grey, damp days, give yourself an extra five minutes of warmth and movement before you start: a warm shower, then your morning moves. You can't change the forecast, but you can change how ready your joints are for it.
+
+Andre
+====
+key: fgl-06
+group: free
+subject: Is cracking your knuckles bad?
+pre: One doctor tested it on himself for about 60 years.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+A lighter one today. "Does cracking my knuckles cause arthritis?"
+
+No. X-ray studies of hundreds of adults found no more hand arthritis in people who crack their knuckles. My favorite is Dr. Donald Unger, who cracked the knuckles of one hand and not the other for about 60 years. He found no arthritis in either hand and wrote it up in a medical journal in 1998.
+
+The pop is a small gas bubble forming in the fluid inside the joint. Harmless.
+
+The same goes for most creaks and clicks in the knee. Many knees creak, with or without arthritis, and a creak with no pain or swelling is no reason to stop moving.
+
+The ones to mention to your doctor: a joint that locks, gives way, or comes with new swelling or sharp pain.
+
+Andre
+====
+key: fgl-07
+group: free
+subject: "Is it too late for me?"
+pre: What the research says about starting late.
+cover: joint-reset
+button: Start the reset · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+"I've had this for years. Is it too late to get better?"
+
+I understand why people ask. When the stiffness has been there a long time, it starts to feel like part of you.
+
+But look at who's in the studies. In a Baylor College of Medicine study of 1,212 people with knee arthritis, everyone was 50 or older, and the ones who walked were less likely to develop frequent knee pain. In a Tufts trial of 204 people with painful knee arthritis, many of them older, slow tai chi helped as much as physical therapy. Again and again, people improve after starting late.
+
+The years you've had it are the reason to start, and they make the first small wins easier to notice.
+
+The Joint Reset starts where you are, with a morning routine you can do sitting on the edge of the bed, and adds one small piece each week for four weeks. It's $17, paid once. If it isn't for you, write back within 30 days and I'll refund you in full.
+
+Andre
+====
+key: fgl-08
+group: free
+subject: "Is this just my age?"
+pre: Partly true, and nowhere near the whole story.
+button: Read: types of arthritis | https://hingewellco.com/types-of-arthritis.html
+---
+Hi {$name|default('there')},
+
+From this letter on, I'm answering the bigger questions, the ones people usually ask quietly. Here's the first.
+
+"Isn't this just what getting older feels like?"
+
+Partly. Arthritis gets much more common with age. But in the CDC's 2022 figures, about 4% of adults aged 18 to 34 already had it. Age raises the risk. It doesn't explain everything, and it doesn't mean nothing can be done.
+
+Here's why the question matters. If you believe it's just age, you stop looking. You accept the stairs, the jar you hand to someone else, the walk you skip. And every one of those small give-ups makes the next one easier.
+
+Treat it as something you can work on, and you start noticing what helps: the warm shower, the morning moves, the day you walked further than last week.
+
+That second way of seeing it is where getting better starts.
+
+Andre
+====
+key: fgl-09
+group: free
+subject: "Will I end up needing a new knee?"
+pre: What a five-year trial found.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"Am I headed for surgery?"
+
+Nobody can promise you an answer to that, and your doctor knows your knees in a way I never will. But surgery is far from the only road, and for some knee problems it isn't the first one anymore.
+
+In the Netherlands, a trial called ESCAPE followed 321 people aged 45 to 70 with a worn meniscus, the cushion inside the knee. Half had keyhole surgery. Half did an exercise program with a physical therapist. After five years, the exercise group did about as well as the surgery group.
+
+That doesn't mean surgery is never right. It means strong muscles around a knee can do a lot of the work, and they're worth building whatever happens next.
+
+If surgery comes up, it's fair to ask: "Is there something I should try first? What would tell us it's time?"
+
+Andre
+====
+key: fgl-10
+group: free
+subject: "Why am I so tired all the time?"
+pre: Pain and sleep feed each other. Here's where to break in.
+button: Read: arthritis pain at night | https://hingewellco.com/arthritis-pain-at-night.html
+---
+Hi {$name|default('there')},
+
+"I sleep, but I wake up worn out. Is that the arthritis?"
+
+It can be. At Johns Hopkins, researchers studied 208 people with knee arthritis using sleep diaries, wrist monitors and overnight sleep tests. People with knee arthritis and insomnia showed the most signs of central sensitization, which is when the nervous system turns the volume up on pain.
+
+So it can run both ways. Pain makes sleep worse, and poor sleep makes pain louder.
+
+The good news is that you can break in from the sleep side. Try going to bed and getting up at the same time for one week, weekends included. Keep the bedroom cool and dark. And move a little in the day, because a body that's done something sleeps better.
+
+If you snore loudly, wake up gasping or feel exhausted after a full night, tell your doctor. Sleep apnea is common and treatable.
+
+Andre
+====
+key: fgl-11
+group: free
+subject: "Can I do this without a gym?"
+pre: Yes. You're probably sitting in the equipment.
+cover: joint-reset
+button: Get the book · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+"Do I need a gym, a trainer or special equipment to get better?"
+
+No. A sturdy kitchen chair, a counter to hold, a bowl of warm water and a hallway will do most of it.
+
+Chair stands build the legs that carry you out of the car. Heel raises at the counter steady your balance. A slow walk down the hall feeds your knees. None of it needs a membership, and all of it can be done in a bathrobe.
+
+What most people need is the order: what to do first, what to add next week, and what to do on the morning everything hurts. That's what The Joint Reset gives you. It builds week by week for four weeks, all of it at home, with things you already own.
+
+It costs $17 one time, with no subscription. And if it doesn't suit you, one reply within 30 days gets your money back.
+
+Andre
+====
+key: fgl-12
+group: free
+subject: "How do I tell my family what I need?"
+pre: Ask for one thing. Here's how.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"My family wants to help, but they either do everything or nothing."
+
+This one comes up a lot, and it's usually a sign of love on both sides. They don't know what helps, and you don't want to be a bother.
+
+Try asking for one specific thing. Leave the general "I could use some help" aside and make it small and clear: "Could you carry the laundry up on Sundays?" or "Would you walk with me after dinner on Tuesdays?"
+
+A specific ask is easy to say yes to, and it tells them exactly where they're useful. It also keeps the rest of the day yours, which matters. Joints that stop being used get stiffer, so you want help with the hardest job and room to keep doing the others.
+
+Pick your one thing today, and ask this week.
+
+Andre
+====
+key: fgl-13
+group: free
+subject: Three questions for your next appointment
+pre: Appointments go fast. A short list helps.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+"What should I actually ask my doctor?"
+
+Appointments go quickly, and most of us remember our best question in the car on the way home. So write three down before you go. Here are three that tend to help:
+
+- "What kind of arthritis do you think this is, and how sure are we?"
+- "What should I do on a flare day, and when should I call you?"
+- "Is there a physical therapist you'd send me to?"
+
+Bring your morning numbers too, the time from getting up to moving easily. "About 40 minutes, down from an hour" tells a doctor far more than "it's been bad."
+
+And if you're thinking about a supplement or a new kind of exercise, ask about it there, especially if you take a blood thinner or other daily medicines.
+
+Andre
+====
+key: fgl-14
+group: free
+subject: What would you want back?
+pre: Pick one thing. Then start there.
+cover: joint-reset
+button: Start the reset · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+Over these letters you've had the bad-day rule, heat or ice, the morning minute, the weather study, the sleep fix and the doctor questions.
+
+Here's the question under all of them: what would you want back?
+
+The garden. The stairs without counting them. A whole afternoon out without paying for it the next day. Pick one, and keep it in mind.
+
+The Joint Reset is built to get you there, a little at a time. Four weeks: the morning routine first, then moving, food, rest and a plan for flare days, each step small enough to keep. It's $17, and you have 30 days to decide. If it doesn't help, reply and I'll refund every cent.
+
+Whatever you decide, hit reply any time and tell me what you'd want back. I read every one.
+
+Andre

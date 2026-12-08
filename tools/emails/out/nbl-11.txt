@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+"I've been burned before. How do I know this will work for me?"
+
+You don't, yet. Nobody can promise you that, and I'd be wary of anyone who did.
+
+What I can promise is how The Joint Reset is built. Everything in it is cheap or free to do: moving, warmth, food, rest and a plan for flare days. Nothing in it needs a product. And it comes with a simple tracker, so after a few weeks you'll know from your own numbers whether it's helping.
+
+Here's how to try it without risk. Buy it, start the morning routine, and watch your mornings for a couple of weeks. If it doesn't suit you, one reply within 30 days gets every cent of the $17 back. You keep what you learned.
+
+Andre
+
+Get the book ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+From here on I'll write every other day, and each letter answers one question people with arthritis ask all the time. I'll start with the one I see most.
+
+"On a bad day, should I move or rest?"
+
+Usually, move. Just less. A bad day is a day for the smallest version of your routine: ankle circles in bed, a slow walk to the kitchen, hands in warm water. Full rest for days tends to leave joints stiffer and muscles weaker, and the next good day starts further back.
+
+How do you know if you overdid it? A lot of physical therapists use a simple rule. If a joint hurts more for longer than about two hours after you moved, do a bit less next time. If it settles within two hours, you're in the right range.
+
+A joint that's hot, red or very swollen is different. Rest that one and call your doctor.
+
+Andre
+
+Read: will exercise make it worse?: https://hingewellco.com/will-exercise-make-arthritis-worse.html
+
+Unsubscribe: {$unsubscribe}

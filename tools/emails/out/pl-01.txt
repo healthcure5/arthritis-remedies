@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+From here on I'll write every other day. Each letter answers one question sons and daughters ask about a parent with sore joints. Here's the one that comes up first.
+
+"How do I know if it's arthritis or just Dad getting older?"
+
+You can't diagnose it, and neither can I. But you can notice things worth passing to a doctor. Three to watch for:
+
+- Morning stiffness that lasts more than half an hour. Long, stubborn stiffness can point to an inflammatory kind of arthritis.
+- A joint that looks swollen, or feels warm to the touch.
+- The small give-ups. He stopped gardening, stopped taking the stairs, hands you the jar without a word.
+
+The last one is the one families miss, because it happens slowly. If you've noticed it, say so kindly: "I've noticed the stairs seem harder lately. Have you mentioned it to the doctor?"
+
+Andre
+
+Read: types of arthritis: https://hingewellco.com/types-of-arthritis.html
+
+Unsubscribe: {$unsubscribe}

@@ -60,7 +60,7 @@
   "group": "free",
   "subject": "Knowing what helps is the easy part",
   "pre": "The hard part is a cold morning after a bad night.",
-  "words": 213
+  "words": 209
  },
  {
   "key": "nb-del",
@@ -114,7 +114,7 @@
   "group": "notbuy",
   "subject": "What I'd spend $17 on",
   "pre": "One plain recommendation, after a week of free ones.",
-  "words": 178
+  "words": 180
  },
  {
   "key": "nb-d6",
@@ -124,5 +124,383 @@
   "subject": "Save more than you spend",
   "pre": "The book pays for itself the first time it saves you a bottle.",
   "words": 168
+ },
+ {
+  "key": "fgl-01",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "Should you move on a bad day?",
+  "pre": "The two-hour rule a lot of physical therapists use.",
+  "words": 163
+ },
+ {
+  "key": "fgl-02",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "Heat or ice?",
+  "pre": "One rule, and how long to use each.",
+  "words": 146
+ },
+ {
+  "key": "fgl-03",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "Why mornings are the worst",
+  "pre": "What happens to a joint overnight, and the minute that helps.",
+  "words": 164
+ },
+ {
+  "key": "fgl-04",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "What $17 actually gets you",
+  "pre": "People ask, so here it is plainly.",
+  "words": 187
+ },
+ {
+  "key": "fgl-05",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "Can your knees really tell the weather?",
+  "pre": "13,000 people and five million reports.",
+  "words": 158
+ },
+ {
+  "key": "fgl-06",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "Is cracking your knuckles bad?",
+  "pre": "One doctor tested it on himself for about 60 years.",
+  "words": 140
+ },
+ {
+  "key": "fgl-07",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "\"Is it too late for me?\"",
+  "pre": "What the research says about starting late.",
+  "words": 187
+ },
+ {
+  "key": "fgl-08",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "\"Is this just my age?\"",
+  "pre": "Partly true, and nowhere near the whole story.",
+  "words": 161
+ },
+ {
+  "key": "fgl-09",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "\"Will I end up needing a new knee?\"",
+  "pre": "What a five-year trial found.",
+  "words": 153
+ },
+ {
+  "key": "fgl-10",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "\"Why am I so tired all the time?\"",
+  "pre": "Pain and sleep feed each other. Here's where to break in.",
+  "words": 154
+ },
+ {
+  "key": "fgl-11",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "\"Can I do this without a gym?\"",
+  "pre": "Yes. You're probably sitting in the equipment.",
+  "words": 160
+ },
+ {
+  "key": "fgl-12",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "\"How do I tell my family what I need?\"",
+  "pre": "Ask for one thing. Here's how.",
+  "words": 148
+ },
+ {
+  "key": "fgl-13",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "Three questions for your next appointment",
+  "pre": "Appointments go fast. A short list helps.",
+  "words": 141
+ },
+ {
+  "key": "fgl-14",
+  "auto": null,
+  "step": null,
+  "group": "free",
+  "subject": "What would you want back?",
+  "pre": "Pick one thing. Then start there.",
+  "words": 146
+ },
+ {
+  "key": "nbl-01",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Is turmeric worth trying?",
+  "pre": "What a 12-week trial found, and the fine print.",
+  "words": 174
+ },
+ {
+  "key": "nbl-02",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "What about CBD?",
+  "pre": "What the Arthritis Foundation told people in 2019.",
+  "words": 153
+ },
+ {
+  "key": "nbl-03",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Should you take vitamin D?",
+  "pre": "A 25,000-person trial, and what it did and didn't test.",
+  "words": 147
+ },
+ {
+  "key": "nbl-04",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "\"Can't I find all this free online?\"",
+  "pre": "A fair question. Here's my honest answer.",
+  "words": 174
+ },
+ {
+  "key": "nbl-05",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "The pound that counts four times",
+  "pre": "What Wake Forest found about weight and knees.",
+  "words": 146
+ },
+ {
+  "key": "nbl-06",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "A heat pack for the cost of a sock",
+  "pre": "No need to spend $40 on stiffness.",
+  "words": 142
+ },
+ {
+  "key": "nbl-07",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "The cheapest month of your year",
+  "pre": "What one more bottle costs, against what lasts.",
+  "words": 155
+ },
+ {
+  "key": "nbl-08",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Why we keep buying the next thing",
+  "pre": "It's hope. Here's how to spend it better.",
+  "words": 149
+ },
+ {
+  "key": "nbl-09",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Does walking wear out your knees?",
+  "pre": "What happened to 1,212 people who walked.",
+  "words": 155
+ },
+ {
+  "key": "nbl-10",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Is tai chi worth a try?",
+  "pre": "A Tufts trial put it against physical therapy.",
+  "words": 132
+ },
+ {
+  "key": "nbl-11",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "\"Will it work for me?\"",
+  "pre": "Here's how to find out without risking a cent.",
+  "words": 142
+ },
+ {
+  "key": "nbl-12",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Three questions for any miracle",
+  "pre": "Ask them before you buy anything for your joints.",
+  "words": 124
+ },
+ {
+  "key": "nbl-13",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "Change one thing at a time",
+  "pre": "The only way to know what's working.",
+  "words": 143
+ },
+ {
+  "key": "nbl-14",
+  "auto": null,
+  "step": null,
+  "group": "notbuy",
+  "subject": "What I'd want you to keep",
+  "pre": "Your money, and a plan that works.",
+  "words": 151
+ },
+ {
+  "key": "pl-01",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Arthritis, or just getting older?",
+  "pre": "Three signs worth mentioning to their doctor.",
+  "words": 157
+ },
+ {
+  "key": "pl-02",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Should you push Mom to exercise?",
+  "pre": "Invite her. Here's the difference.",
+  "words": 152
+ },
+ {
+  "key": "pl-03",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "When you live far away",
+  "pre": "How to help from a few hundred miles off.",
+  "words": 146
+ },
+ {
+  "key": "pl-04",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "A gift for harder mornings",
+  "pre": "Something to help, from someone who noticed.",
+  "words": 165
+ },
+ {
+  "key": "pl-05",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Are the stairs safe?",
+  "pre": "One easy rule, and three things to add.",
+  "words": 145
+ },
+ {
+  "key": "pl-06",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Should you bring up their weight?",
+  "pre": "Probably not. Here's what to do instead.",
+  "words": 134
+ },
+ {
+  "key": "pl-07",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "What to write in the card",
+  "pre": "The words matter as much as the gift.",
+  "words": 160
+ },
+ {
+  "key": "pl-08",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "\"I feel like I should be doing more\"",
+  "pre": "Pick one thing. Then let yourself off the hook.",
+  "words": 151
+ },
+ {
+  "key": "pl-09",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "When Dad keeps buying from TV ads",
+  "pre": "Three questions, and how to ask them kindly.",
+  "words": 149
+ },
+ {
+  "key": "pl-10",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Will you get it too?",
+  "pre": "What runs in families, and what you can do now.",
+  "words": 134
+ },
+ {
+  "key": "pl-11",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "A gift they won't feel bad about",
+  "pre": "Practical, private, and theirs to use their way.",
+  "words": 136
+ },
+ {
+  "key": "pl-12",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Talk about what they want back",
+  "pre": "A better question than \"How's the pain?\"",
+  "words": 126
+ },
+ {
+  "key": "pl-13",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "Planning a day out together",
+  "pre": "Small changes that keep a good day good.",
+  "words": 139
+ },
+ {
+  "key": "pl-14",
+  "auto": null,
+  "step": null,
+  "group": "parent",
+  "subject": "What you can give them",
+  "pre": "Company, patience, and a plan.",
+  "words": 133
  }
 ]

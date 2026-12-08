@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Does losing weight really help, or is that just what doctors say?"
+
+It really helps, and the numbers are bigger than people expect. Researchers at Wake Forest University found that each pound you lose takes about four pounds of pressure off each knee, with every step you take.
+
+So ten pounds lighter means about forty pounds less on each knee, on every step, all day. Over a few thousand steps, that adds up fast.
+
+And it costs nothing. No product, no membership, no subscription. Small changes kept up beat a big diet that lasts two weeks: a smaller plate at dinner, water instead of soda, a walk after lunch.
+
+If weight isn't part of your picture, skip this one with a clear conscience. If it is, start with one swap this week, and let it settle before you add another.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

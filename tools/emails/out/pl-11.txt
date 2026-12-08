@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+"Mom hates feeling like a project. What can I give that doesn't make her feel managed?"
+
+Something she can use on her own terms. A gadget sits on the counter as a reminder. A book sits quietly until she opens it, and nobody checks whether she did.
+
+The Joint Reset works that way. It's hers to read in her own time, at her own pace: a morning routine first, then moving, food, rest and a flare-day plan, added a piece at a time over four weeks. There's no class to show up to and nobody watching.
+
+Pass it on by email, or print it out for her. It costs $17 once, and if it doesn't suit her, one reply within 30 days gets your money back.
+
+Andre
+
+Give the book ($17): https://hingewellco.com/gift.html
+
+Unsubscribe: {$unsubscribe}

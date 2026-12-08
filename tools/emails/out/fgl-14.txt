@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+Over these letters you've had the bad-day rule, heat or ice, the morning minute, the weather study, the sleep fix and the doctor questions.
+
+Here's the question under all of them: what would you want back?
+
+The garden. The stairs without counting them. A whole afternoon out without paying for it the next day. Pick one, and keep it in mind.
+
+The Joint Reset is built to get you there, a little at a time. Four weeks: the morning routine first, then moving, food, rest and a plan for flare days, each step small enough to keep. It's $17, and you have 30 days to decide. If it doesn't help, reply and I'll refund every cent.
+
+Whatever you decide, hit reply any time and tell me what you'd want back. I read every one.
+
+Andre
+
+Start the reset ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

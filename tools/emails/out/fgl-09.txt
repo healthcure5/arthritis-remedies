@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Am I headed for surgery?"
+
+Nobody can promise you an answer to that, and your doctor knows your knees in a way I never will. But surgery is far from the only road, and for some knee problems it isn't the first one anymore.
+
+In the Netherlands, a trial called ESCAPE followed 321 people aged 45 to 70 with a worn meniscus, the cushion inside the knee. Half had keyhole surgery. Half did an exercise program with a physical therapist. After five years, the exercise group did about as well as the surgery group.
+
+That doesn't mean surgery is never right. It means strong muscles around a knee can do a lot of the work, and they're worth building whatever happens next.
+
+If surgery comes up, it's fair to ask: "Is there something I should try first? What would tell us it's time?"
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

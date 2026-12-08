@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Do I need a gym, a trainer or special equipment to get better?"
+
+No. A sturdy kitchen chair, a counter to hold, a bowl of warm water and a hallway will do most of it.
+
+Chair stands build the legs that carry you out of the car. Heel raises at the counter steady your balance. A slow walk down the hall feeds your knees. None of it needs a membership, and all of it can be done in a bathrobe.
+
+What most people need is the order: what to do first, what to add next week, and what to do on the morning everything hurts. That's what The Joint Reset gives you. It builds week by week for four weeks, all of it at home, with things you already own.
+
+It costs $17 one time, with no subscription. And if it doesn't suit you, one reply within 30 days gets your money back.
+
+Andre
+
+Get the book ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

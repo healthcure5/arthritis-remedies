@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+"What should I actually ask my doctor?"
+
+Appointments go quickly, and most of us remember our best question in the car on the way home. So write three down before you go. Here are three that tend to help:
+
+- "What kind of arthritis do you think this is, and how sure are we?"
+- "What should I do on a flare day, and when should I call you?"
+- "Is there a physical therapist you'd send me to?"
+
+Bring your morning numbers too, the time from getting up to moving easily. "About 40 minutes, down from an hour" tells a doctor far more than "it's been bad."
+
+And if you're thinking about a supplement or a new kind of exercise, ask about it there, especially if you take a blood thinner or other daily medicines.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

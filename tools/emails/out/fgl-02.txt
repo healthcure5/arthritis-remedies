@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+"Should I use heat or ice?"
+
+Here's the rule I'd tape to the fridge: warm what's stiff, cool what's swollen.
+
+Stiff and achy, the everyday kind, likes heat. A warm shower, a heat pack or a warm towel for 15 to 20 minutes relaxes the muscles around the joint, and the first moves afterward come easier.
+
+Hot, puffy and angry, the flare kind, likes cold. A cold pack wrapped in a thin cloth for about 15 minutes calms the swelling and dulls the pain.
+
+Two safety notes. Never fall asleep on a heating pad, and always keep a cloth between ice and skin. If your skin has numb patches, check the temperature with a part that can feel it.
+
+Try the right one tomorrow and notice your first ten steps. That's usually where you feel it.
+
+Andre
+
+Read: heat or ice for arthritis: https://hingewellco.com/heat-or-ice-for-arthritis.html
+
+Unsubscribe: {$unsubscribe}

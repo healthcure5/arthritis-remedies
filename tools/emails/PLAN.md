@@ -23,3 +23,15 @@ Done so far (Dec 8):
 - Parent E5: repeated phrase replaced. Member B8: "keep the money" restored; B2 + reader A10 plain synced. Challenge alt text fixed in all 7.
 - Club Dec 13 campaign: "Do arthritis gloves help?" + NHS line restored, overreach removed, rescheduled 13:00 UTC Dec 13.
 NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 each, every other day, letters-and-questions voice, 2 offers per 7), then create groups + automations + hook end of existing follow-ups. Then pass 2 and pass 3.
+
+## Dec 8 (later): letters series live
+- New groups: Letters 7 Bad Habits 206293723288438770, Letters 7 Things 206293723979449517, Letters parent 206293724535194931.
+- New automations (live, every other day, 08:00 subscriber time, exclude buyers, exit if removed from group):
+  - fgl 01-14 (src/30-fg-letters.txt): 206293758202873712
+  - nbl 01-14 (src/31-nb-letters.txt): 206293782532982491
+  - pl 01-14 (src/32-parent-letters.txt): 206293813853947075
+- Hand-offs: copy_to_group added at end of Free Guide, 7T follow-ups and Parent follow-ups.
+- Buyers: remove_from_group (all 3 letters groups) added at start of JR welcome, Program welcome, PJP delivery.
+- Fixed live: fg-e7 bullet ("One rough day that doesn't undo a good week."), nb-d5 flare bullet + stale plain text.
+- Passes 2 and 3 done on all new letters (value framing in offers, varied guarantee lines, repeat-phrase scan, rhythm scan, fact check against club/site sources).
+- OPEN: Morning Coffee still mentioned in Club welcome and member B13 offer; another chat removed it from sales pages. Ask Mardochee.

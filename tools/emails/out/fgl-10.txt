@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"I sleep, but I wake up worn out. Is that the arthritis?"
+
+It can be. At Johns Hopkins, researchers studied 208 people with knee arthritis using sleep diaries, wrist monitors and overnight sleep tests. People with knee arthritis and insomnia showed the most signs of central sensitization, which is when the nervous system turns the volume up on pain.
+
+So it can run both ways. Pain makes sleep worse, and poor sleep makes pain louder.
+
+The good news is that you can break in from the sleep side. Try going to bed and getting up at the same time for one week, weekends included. Keep the bedroom cool and dark. And move a little in the day, because a body that's done something sleeps better.
+
+If you snore loudly, wake up gasping or feel exhausted after a full night, tell your doctor. Sleep apnea is common and treatable.
+
+Andre
+
+Read: arthritis pain at night: https://hingewellco.com/arthritis-pain-at-night.html
+
+Unsubscribe: {$unsubscribe}

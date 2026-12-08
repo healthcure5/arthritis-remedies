@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+"Is it in my head, or do my joints really know when rain is coming?"
+
+It isn't in your head. A UK study called Cloudy with a Chance of Pain signed up more than 13,000 people and collected over five million daily pain reports through a phone app.
+
+Damp, windy days with low air pressure were linked to more pain. Cold on its own wasn't. The effect was real but modest: if your chance of a painful day was 5 in 100 on an average day, it rose to about 6 in 100 on a damp, windy one.
+
+So the weather nudges things, and it doesn't decide them. On grey, damp days, give yourself an extra five minutes of warmth and movement before you start: a warm shower, then your morning moves. You can't change the forecast, but you can change how ready your joints are for it.
+
+Andre
+
+Read: does cold weather make it worse?: https://hingewellco.com/does-cold-weather-make-arthritis-worse.html
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Should I be taking vitamin D for my joints?"
+
+The best evidence comes from VITAL, one of the largest supplement trials ever run in the U.S. More than 25,000 adults, average age 67, took vitamin D or a dummy pill for about five years.
+
+In 2022 the BMJ reported that the vitamin D group had 22% fewer new autoimmune diseases, rheumatoid arthritis among them. That's a real finding.
+
+But read what it tested. It was about preventing new disease in people who didn't have it. It didn't show that vitamin D eases arthritis you already have.
+
+So here's the money-wise move. Ask your doctor to check your level at your next blood test. If it's low, they'll tell you how much to take. If it's fine, you've saved yourself a bottle.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

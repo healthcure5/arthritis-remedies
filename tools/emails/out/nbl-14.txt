@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+Over these letters we've gone through turmeric, CBD and vitamin D, the rice sock, walking, tai chi, the three questions and the one-change rule.
+
+If I had to boil it down: the things that help most are things you do, and they cost very little. The hard part is doing them in the right order and sticking with them long enough to see a change.
+
+That's what The Joint Reset is for. It walks you through them week by week, with a tracker so you can see for yourself what's working. It's $17, and you have 30 days to make up your mind. If it doesn't help, I'll refund every cent.
+
+Either way, I'll still be here. Hit reply any time with something you're thinking of buying, and I'll tell you what I know about it.
+
+Andre
+
+Start the reset ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

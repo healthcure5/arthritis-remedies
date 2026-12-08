@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+From here on I'll write every other day. Each letter takes one thing people spend money on, or think about spending money on, and gives you a straight answer. First up, the one I'm asked about most.
+
+"Is turmeric worth buying?"
+
+Maybe, for some knees. In 2020 the University of Tasmania tested a turmeric extract on 70 people with painful knee arthritis and some swelling inside the knee. After 12 weeks, the turmeric group had less knee pain than the group on look-alike capsules, and used fewer pain pills.
+
+Now the fine print. The trial was small and short. The extract didn't shrink the swelling on scans or change the cartilage. And the spice in your kitchen isn't the same thing as a measured extract.
+
+Read the full email: {$url}
+
+Andre
+
+Read: does turmeric help arthritis?: https://hingewellco.com/does-glucosamine-or-turmeric-help-arthritis.html
+
+Unsubscribe: {$unsubscribe}

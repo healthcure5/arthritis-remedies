@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+Over these letters we've covered the signs to notice, the walk together, the stairs, the card, the TV bottles, your own joints and the question about what they want back.
+
+Most of it comes down to three things you already have: company, patience and attention.
+
+If you'd like to add a plan, The Joint Reset is there. Four weeks of small daily steps, built so they can start the very next morning. It's $17, paid once. You can give it by email or on paper, and you have 30 days to see if it's right. If it isn't, I'll refund every cent.
+
+And whatever you decide, hit reply any time and tell me how your parent is doing. I read every one.
+
+Andre
+
+Give the book ($17): https://hingewellco.com/gift.html
+
+Unsubscribe: {$unsubscribe}

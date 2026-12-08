@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"I started a new supplement and a new stretch at once. How do I know which one helped?"
+
+You can't, and it's the most common way people waste money. Something helps, they don't know which thing it was, so they keep paying for all of it.
+
+Try it the other way. Change one thing, keep everything else the same, and give it two to four weeks. Write down one number before you start, like how long it takes you to move easily in the morning, and check it once a week.
+
+If the number moves, keep it. If it doesn't, drop it and try the next thing.
+
+It's slower at the start. It's much cheaper by the end, and you finish with a short list of things you know work for you.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

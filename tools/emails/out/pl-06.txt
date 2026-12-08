@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+"Her doctor says losing weight would help her knees. Should I say something?"
+
+The doctor is right about the knees. Researchers at Wake Forest University found that each pound lost takes about four pounds of pressure off each knee, with every step.
+
+But it usually goes badly coming from a son or daughter. She's heard it from the doctor. Hearing it from you too tends to feel like being ganged up on.
+
+So skip the words and change the setting. Cook together when you visit, and make it something good with plenty of vegetables. Suggest the walk after the meal. Bring fruit instead of cake when you drop by.
+
+If she brings it up herself, that's your opening. Then you can say, "Want to try something together?"
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

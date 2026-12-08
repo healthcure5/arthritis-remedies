@@ -1,0 +1,21 @@
+Hi {$name|default('there')},
+
+"Dad's bedroom is upstairs and I worry every time I watch him climb."
+
+That worry is worth acting on, gently. Stairs are where knees and hips work hardest.
+
+The Arthritis Foundation teaches an easy rule: going up, lead with the stronger leg. Coming down, lead with the weaker one. "Up with the good, down with the bad" is how a lot of people remember it.
+
+Three things around the house help too:
+
+- A sturdy handrail on both sides, so he always has his stronger hand on one.
+- Good light at the top and bottom, with a switch at each end.
+- Nothing left on the steps. Laundry baskets and shoes cause more falls than people think.
+
+If the stairs are getting much harder, a physical therapist can help him get stronger for them. It's worth asking his doctor about.
+
+Andre
+
+Read: why stairs are so hard: https://hingewellco.com/why-are-stairs-so-hard-with-arthritis.html
+
+Unsubscribe: {$unsubscribe}

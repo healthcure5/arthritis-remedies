@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+For the next few letters, fewer products and more of the questions behind them.
+
+"Why do I keep falling for these things?"
+
+You're hoping, and hope is a good thing to have. A new bottle feels like doing something. It's quick, it fits in a cupboard, and for a week or two it gives you a reason to feel better.
+
+The trouble is where the hope goes. It goes into the thing, so when the thing doesn't work, the hope goes too, and you're back at the shelf.
+
+Try putting it somewhere else. Put it into something you do: the morning moves, the walk after lunch, the warm shower. Those don't run out, and when they help, you know why.
+
+Next time an ad catches you, ask one question before you click: "What would I do every day instead?"
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

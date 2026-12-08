@@ -1,0 +1,18 @@
+Hi {$name|default('there')},
+
+"When we take Dad out for the day, he's wiped out for the next two. Should we stop?"
+
+Keep going, and plan the day around his joints.
+
+- Start later. Mornings are often the stiffest part of the day, so a late-morning start can make the whole day easier.
+- Build in sitting. A bench every so often, a café stop, a chair at the table rather than a stool.
+- Park close, or drop him at the door. Save the walking for the part he came for.
+- Go home while he still has energy left. Ending on a good note beats one more shop.
+
+The next day, check in without making a fuss. "Good day yesterday. How are the knees?" If it was too much, trim the next one a little and try again.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}
