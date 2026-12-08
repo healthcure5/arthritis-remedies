@@ -6,5 +6,6 @@ Disallow: /b/
 Disallow: /guide-files/
 Disallow: /read/
 Disallow: /t/
+Disallow: /ff-test/
 
 Sitemap: https://www.hingewellco.com/sitemap.xml
