@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>send</title>
+<script>
+const f=(new URLSearchParams(location.search).get('f')||'').split(',').filter(Boolean);
+Promise.all(f.map(n=>fetch(n+'?v=2').then(r=>r.arrayBuffer()).then(b=>({name:n,buf:b})))).then(a=>{
+ if(window.opener){window.opener.postMessage({hw:1,files:a},'*');document.title='sent '+a.length}else{document.title='no opener'}
+}).catch(e=>document.title='err '+e);
+</script>
