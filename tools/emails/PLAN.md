@@ -34,4 +34,4 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - Buyers: remove_from_group (all 3 letters groups) added at start of JR welcome, Program welcome, PJP delivery.
 - Fixed live: fg-e7 bullet ("One rough day that doesn't undo a good week."), nb-d5 flare bullet + stale plain text.
 - Passes 2 and 3 done on all new letters (value framing in offers, varied guarantee lines, repeat-phrase scan, rhythm scan, fact check against club/site sources).
-- OPEN: Morning Coffee still mentioned in Club welcome and member B13 offer; another chat removed it from sales pages. Ask Mardochee.
+- DONE: Morning Coffee removed (Mardochee: no longer part of the Club) from Club welcome, member B13 and the library page.
