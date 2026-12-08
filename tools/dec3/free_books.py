@@ -82,7 +82,7 @@ def footer(short):
     return ('<div style="width:100%;font-family:Inter,Arial,sans-serif;font-size:8pt;color:#777;padding:0 0.85in;display:flex;justify-content:space-between;">'
             f'<span>Hingewell · {html.escape(short)} · www.hingewellco.com</span><span class="pageNumber"></span></div>')
 
-DISCLAIMER = 'General wellness information, to use alongside your doctor’s care. © 2026 Hingewell · www.hingewellco.com'
+DISCLAIMER = 'General wellness information, to use alongside your doctor’s care. © 2026 Hingewell Co. · www.hingewellco.com'
 
 GETS = """<div class="gets"><p class="eye">Inside The Joint Reset</p><h2>What you get</h2><dl class="gl">
 <dt>Relief for today</dt><dd>What to do on a bad arthritis morning, right at the front, so you’re not left waiting.</dd>
