@@ -35,3 +35,10 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - Fixed live: fg-e7 bullet ("One rough day that doesn't undo a good week."), nb-d5 flare bullet + stale plain text.
 - Passes 2 and 3 done on all new letters (value framing in offers, varied guarantee lines, repeat-phrase scan, rhythm scan, fact check against club/site sources).
 - DONE: Morning Coffee removed (Mardochee: no longer part of the Club) from Club welcome, member B13 and the library page.
+
+## Dec 8 evening: F Formula pass (sections 1-5 done, live)
+- Free Guide (7), 7 Things follow-ups (2 touched), parent follow-ups (6 rewritten fuller: src/21-parent-followups.txt, order fixed to match live steps), letters (jokes in fgl-05, pl-09; thank-you gift = free Club sample week in fgl-13, nbl-13, pl-13).
+- Book: welcome gift (sample week), touches in A1, A3, A4, A7, A9, A14.
+- Program: welcome offers a personal reply pointing to the right lessons; touches in B1, B2, B3, B7, B14.
+- Book/Program/member edits were done live only (no src files for those series).
+- NEXT: Section 6, Club welcome + Sunday campaigns (tools/club/month1.json, build_club.py, ml_campaign.py).
