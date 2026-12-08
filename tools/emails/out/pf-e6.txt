@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+When we love someone, it's tempting to do everything for them. Carry every bag, open every jar, drive them everywhere.
+
+With arthritis, that often backfires. Joints that stop moving get stiffer, and a parent who stops doing things can start to feel like a guest in their own life.
+
+So offer help with the one thing that's hardest for them, like carrying the laundry upstairs, and leave the rest to them. Walk with them instead of driving them. Let them win the jar some days, even if it takes a while.
+
+It feels backwards at first. It's one of the kindest things you can do.
+
+Andre
+
+Read more for families: https://hingewellco.com/help-parent-with-arthritis.html
+
+Unsubscribe: {$unsubscribe}

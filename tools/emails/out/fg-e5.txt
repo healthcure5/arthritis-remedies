@@ -2,7 +2,7 @@ Hi {$name|default('there')},
 
 A few days ago I asked what you want back by spring. Here's how you start getting it.
 
-First, a quick count. How many bottles in your cupboard did you buy for your joints? Now, how many would you swear are doing something? For most people the second number is smaller. That gap is money, every month, and it's time spent waiting for a bottle to do the work.
+First, a quick count. How many bottles in your cupboard did you buy for your joints? No judgment. I've seen cupboards that could open a small pharmacy. Now, how many would you swear are doing something? For most people the second number is smaller. That gap is money, every month, and it's time spent waiting for a bottle to do the work.
 
 Most of us treat arthritis one ache at a time. A cream for the knee, a pill for the bad night, rest for the flare. The ache settles, nothing else changes, so it comes back.
 

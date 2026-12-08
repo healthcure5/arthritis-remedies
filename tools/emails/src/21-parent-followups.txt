@@ -1,0 +1,120 @@
+key: pf-e1
+auto: 205897023895897260
+step: 0
+group: parent
+subject: When they say "I'm fine"
+pre: How to ask without making it a big deal.
+button: Read more for families | https://hingewellco.com/help-parent-with-arthritis.html
+---
+Hi {$name|default('there')},
+
+Most parents with stiff joints say "I'm fine" in a voice that ends the conversation. It's a very efficient sentence. Two words, and the subject is closed.
+
+Usually it doesn't mean they're fine. It means they don't want to worry you, or they don't want to sound old, or they're tired of talking about it.
+
+So try a different question. Instead of "How are your knees?" ask "What's the hardest part of your morning?" It's easier to answer, it sounds like curiosity instead of a check-up, and you'll learn more in one reply than in a month of "fine."
+
+Then listen. You don't have to fix anything on that call. Hearing the answer is the help.
+
+Andre
+====
+key: pf-e2
+auto: 205897023895897260
+step: 1
+group: parent
+subject: Go to one appointment
+pre: You don't have to say a word. Just take notes.
+button: Read more for families | https://hingewellco.com/help-parent-with-arthritis.html
+---
+Hi {$name|default('there')},
+
+If you can, go with them to one doctor's visit. Just one.
+
+Before you go, sit down together and write a short list of questions. Three is plenty. What's helping, what isn't, and what to do on a bad day.
+
+In the room, you don't need to speak for them. Sit, listen and take notes. Most people forget half of what the doctor said by the time they're back in the car, and the half they remember is usually the scary part.
+
+Afterward, get a coffee together and go over the notes. That half hour may turn out to be the most useful part of the whole visit.
+
+Andre
+====
+key: pf-e3
+auto: 205897023895897260
+step: 2
+group: parent
+subject: Small changes around the house
+pre: Three things to look for on your next visit.
+button: Read more for families | https://hingewellco.com/help-parent-with-arthritis.html
+---
+Hi {$name|default('there')},
+
+Next time you visit, play house detective for ten minutes. Look for three small things:
+
+- A jar opener in the kitchen drawer.
+- A sturdy chair with arms they can push up from.
+- A night light between the bed and the bathroom.
+
+None of them cost much. Each one takes a hard moment out of the day, and night lights in particular help prevent falls on the way to the bathroom.
+
+If they're missing, don't make a speech about it. Just bring one next time. "I saw this and thought of you" goes over far better than "You need this."
+
+Andre
+====
+key: pf-e4
+auto: 205897023895897260
+step: 3
+group: parent
+subject: A gift that helps their world grow back
+pre: For the hardest part of watching a parent with arthritis.
+cover: joint-reset
+button: Give The Joint Reset · $17 | https://hingewellco.com/gift.html
+---
+Hi {$name|default('there')},
+
+The hardest part of watching a parent with arthritis is watching their world shrink. The garden goes first, then the long walks, then the trips, and each one gets explained away as "not worth the bother."
+
+If you're looking for something to give, The Joint Reset is a plan for growing it back. It walks them through small daily changes, starting with their mornings and adding a little each week, so their joints can heal and their days open up again.
+
+There's no app to learn and no password to forget. They can read it on a phone or tablet with the text as big as they like, or print it at home.
+
+It's $17. Buy it with your own email, then forward the book email to them whenever you like. If it isn't right, reply within 30 days and you get every cent back.
+
+Andre
+====
+key: pf-e5
+auto: 205897023895897260
+step: 4
+group: parent
+subject: Nothing has to ship
+pre: A gift you can give on any ordinary Tuesday.
+button: Give the book · $17 | https://hingewellco.com/gift.html
+---
+Hi {$name|default('there')},
+
+The Joint Reset arrives by email, so you can give it any day: a birthday, a holiday, or a plain Tuesday that could use a lift.
+
+Here's the part I like best. Buy it, print the free gift card at hingewellco.com/shop/gift-card.html, and write one line on it in your own handwriting. Something like "For more mornings in the garden." Then hand it over, or tuck it in a card.
+
+That handwritten line often means more than the book itself. It says you noticed, and that you're on their side.
+
+Andre
+====
+key: pf-e6
+auto: 205897023895897260
+step: 5
+group: parent
+subject: Help that doesn't take over
+pre: Why doing everything for them can backfire.
+button: Read more for families | https://hingewellco.com/help-parent-with-arthritis.html
+---
+Hi {$name|default('there')},
+
+When we love someone, it's tempting to do everything for them. Carry every bag, open every jar, drive them everywhere.
+
+With arthritis, that often backfires. Joints that stop moving get stiffer, and a parent who stops doing things can start to feel like a guest in their own life.
+
+So offer help with the one thing that's hardest for them, like carrying the laundry upstairs, and leave the rest to them. Walk with them instead of driving them. Let them win the jar some days, even if it takes a while.
+
+It feels backwards at first. It's one of the kindest things you can do.
+
+Andre

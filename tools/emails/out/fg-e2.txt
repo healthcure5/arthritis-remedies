@@ -1,6 +1,6 @@
 Hi {$name|default('there')},
 
-Here's the check I promised. You need a clock and two glances.
+Here's the check I promised. You need a clock and two glances. No gadget, no batteries, no monthly fee. It may be the cheapest health check you ever do.
 
 Tomorrow, note the time when you get out of bed. Note it again when moving stops feeling like work.
 

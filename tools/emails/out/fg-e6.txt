@@ -1,6 +1,6 @@
 Hi {$name|default('there')},
 
-If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
+If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet, which did no better than a fake one in a University of York trial, though it does look nice. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
 
 I'm not going to argue with that feeling. It's earned.
 

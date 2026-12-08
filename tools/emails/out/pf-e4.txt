@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+The hardest part of watching a parent with arthritis is watching their world shrink. The garden goes first, then the long walks, then the trips, and each one gets explained away as "not worth the bother."
+
+If you're looking for something to give, The Joint Reset is a plan for growing it back. It walks them through small daily changes, starting with their mornings and adding a little each week, so their joints can heal and their days open up again.
+
+There's no app to learn and no password to forget. They can read it on a phone or tablet with the text as big as they like, or print it at home.
+
+It's $17. Buy it with your own email, then forward the book email to them whenever you like. If it isn't right, reply within 30 days and you get every cent back.
+
+Andre
+
+Give The Joint Reset ($17): https://hingewellco.com/gift.html
+
+Unsubscribe: {$unsubscribe}

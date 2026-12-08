@@ -14,7 +14,7 @@ Your copy of 7 Bad Habits for Arthritis is at the bottom of this email, with the
 
 Habit two fools almost everyone. You rest a sore joint for days because it feels like the sensible thing. Then a good day comes, you catch up on everything at once, and you spend the next two days paying for it.
 
-If you've ever given a good Saturday to the garden and spent Sunday on the couch, that one's yours.
+If you've ever given a good Saturday to the garden and spent Sunday on the couch, that one's yours. The garden wins that round every time. It doesn't have to.
 
 Here's the part I want you to hold on to. None of the seven is a life sentence. Every one of them can be turned around, and the second half of the book shows you how. Change one or two, and the days start coming back.
 
@@ -35,7 +35,7 @@ pre: Ten seconds and two numbers.
 ---
 Hi {$name|default('there')},
 
-Here's the check I promised. You need a clock and two glances.
+Here's the check I promised. You need a clock and two glances. No gadget, no batteries, no monthly fee. It may be the cheapest health check you ever do.
 
 Tomorrow, note the time when you get out of bed. Note it again when moving stops feeling like work.
 
@@ -92,7 +92,7 @@ Quick question, and I'd like a real answer: what's one thing you want to do more
 
 Kneeling in the garden. Getting down on the floor with a grandchild, and back up without hunting for something to hold. Carrying the laundry upstairs in one trip.
 
-Write yours on a sticky note and put it on the fridge. Habits stick better when you can see what they're for.
+Write yours on a sticky note and put it on the fridge. Habits stick better when you can see what they're for. If you've been writing down your clock times, put them up there too. Your fridge is about to become the most useful wall in the house.
 
 Then tonight, give your pain a number from 0 to 10 and write it under the note. A week from now you'll know whether what you're trying is working, instead of guessing.
 
@@ -115,7 +115,7 @@ Hi {$name|default('there')},
 
 A few days ago I asked what you want back by spring. Here's how you start getting it.
 
-First, a quick count. How many bottles in your cupboard did you buy for your joints? Now, how many would you swear are doing something? For most people the second number is smaller. That gap is money, every month, and it's time spent waiting for a bottle to do the work.
+First, a quick count. How many bottles in your cupboard did you buy for your joints? No judgment. I've seen cupboards that could open a small pharmacy. Now, how many would you swear are doing something? For most people the second number is smaller. That gap is money, every month, and it's time spent waiting for a bottle to do the work.
 
 Most of us treat arthritis one ache at a time. A cream for the knee, a pill for the bad night, rest for the flare. The ache settles, nothing else changes, so it comes back.
 
@@ -141,7 +141,7 @@ button: Get the book · $17 | https://hingewellco.com/shop/book-checkout.html
 ---
 Hi {$name|default('there')},
 
-If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
+If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet, which did no better than a fake one in a University of York trial, though it does look nice. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
 
 I'm not going to argue with that feeling. It's earned.
 
@@ -166,6 +166,8 @@ pre: The hard part is a cold morning after a bad night.
 button: See the Program | https://hingewellco.com/course-info.html
 ---
 Hi {$name|default('there')},
+
+If you're reading this with stiff hands, go hold a warm mug first. This email will wait.
 
 You've picked up a lot about stiff joints over the last two weeks. Knowing what helps is the easy part.
 

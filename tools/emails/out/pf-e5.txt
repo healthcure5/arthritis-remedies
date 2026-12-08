@@ -1,0 +1,13 @@
+Hi {$name|default('there')},
+
+The Joint Reset arrives by email, so you can give it any day: a birthday, a holiday, or a plain Tuesday that could use a lift.
+
+Here's the part I like best. Buy it, print the free gift card at hingewellco.com/shop/gift-card.html, and write one line on it in your own handwriting. Something like "For more mornings in the garden." Then hand it over, or tuck it in a card.
+
+That handwritten line often means more than the book itself. It says you noticed, and that you're on their side.
+
+Andre
+
+Give the book ($17): https://hingewellco.com/gift.html
+
+Unsubscribe: {$unsubscribe}

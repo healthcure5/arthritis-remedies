@@ -6,7 +6,7 @@
   "group": "free",
   "subject": "Your free book, and the habit that fools everyone",
   "pre": "It's at the bottom. Read this part first.",
-  "words": 216
+  "words": 228
  },
  {
   "key": "fg-e2",
@@ -15,7 +15,7 @@
   "group": "free",
   "subject": "Look at the clock tomorrow morning",
   "pre": "Ten seconds and two numbers.",
-  "words": 219
+  "words": 236
  },
  {
   "key": "fg-e3",
@@ -33,7 +33,7 @@
   "group": "free",
   "subject": "What do you want back by spring?",
   "pre": "Write it on a sticky note tonight.",
-  "words": 155
+  "words": 182
  },
  {
   "key": "fg-e5",
@@ -42,7 +42,7 @@
   "group": "free",
   "subject": "How to start getting your days back",
   "pre": "First, a quick count of your cupboard.",
-  "words": 243
+  "words": 255
  },
  {
   "key": "fg-e6",
@@ -51,7 +51,7 @@
   "group": "free",
   "subject": "\"I've tried everything\"",
   "pre": "Fair enough. Here's my honest answer.",
-  "words": 237
+  "words": 256
  },
  {
   "key": "fg-e7",
@@ -60,7 +60,7 @@
   "group": "free",
   "subject": "Knowing what helps is the easy part",
   "pre": "The hard part is a cold morning after a bad night.",
-  "words": 209
+  "words": 227
  },
  {
   "key": "nb-del",
@@ -78,7 +78,7 @@
   "group": "notbuy",
   "subject": "The cheapest thing that helps",
   "pre": "It's already in your kitchen.",
-  "words": 117
+  "words": 133
  },
  {
   "key": "nb-d2",
@@ -87,7 +87,7 @@
   "group": "notbuy",
   "subject": "How to read a supplement label",
   "pre": "Three things to check before you pay.",
-  "words": 166
+  "words": 176
  },
  {
   "key": "nb-d3",
@@ -124,6 +124,60 @@
   "subject": "Save more than you spend",
   "pre": "The book pays for itself the first time it saves you a bottle.",
   "words": 168
+ },
+ {
+  "key": "pf-e1",
+  "auto": "205897023895897260",
+  "step": "0",
+  "group": "parent",
+  "subject": "When they say \"I'm fine\"",
+  "pre": "How to ask without making it a big deal.",
+  "words": 133
+ },
+ {
+  "key": "pf-e2",
+  "auto": "205897023895897260",
+  "step": "1",
+  "group": "parent",
+  "subject": "Go to one appointment",
+  "pre": "You don't have to say a word. Just take notes.",
+  "words": 118
+ },
+ {
+  "key": "pf-e3",
+  "auto": "205897023895897260",
+  "step": "2",
+  "group": "parent",
+  "subject": "Small changes around the house",
+  "pre": "Three things to look for on your next visit.",
+  "words": 106
+ },
+ {
+  "key": "pf-e4",
+  "auto": "205897023895897260",
+  "step": "3",
+  "group": "parent",
+  "subject": "A gift that helps their world grow back",
+  "pre": "For the hardest part of watching a parent with arthritis.",
+  "words": 154
+ },
+ {
+  "key": "pf-e5",
+  "auto": "205897023895897260",
+  "step": "4",
+  "group": "parent",
+  "subject": "Nothing has to ship",
+  "pre": "A gift you can give on any ordinary Tuesday.",
+  "words": 101
+ },
+ {
+  "key": "pf-e6",
+  "auto": "205897023895897260",
+  "step": "5",
+  "group": "parent",
+  "subject": "Help that doesn't take over",
+  "pre": "Why doing everything for them can backfire.",
+  "words": 113
  },
  {
   "key": "fgl-01",

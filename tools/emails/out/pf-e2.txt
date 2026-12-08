@@ -1,0 +1,15 @@
+Hi {$name|default('there')},
+
+If you can, go with them to one doctor's visit. Just one.
+
+Before you go, sit down together and write a short list of questions. Three is plenty. What's helping, what isn't, and what to do on a bad day.
+
+In the room, you don't need to speak for them. Sit, listen and take notes. Most people forget half of what the doctor said by the time they're back in the car, and the half they remember is usually the scary part.
+
+Afterward, get a coffee together and go over the notes. That half hour may turn out to be the most useful part of the whole visit.
+
+Andre
+
+Read more for families: https://hingewellco.com/help-parent-with-arthritis.html
+
+Unsubscribe: {$unsubscribe}
