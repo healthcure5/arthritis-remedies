@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>send2</title>
+<script>
+const ids=(new URLSearchParams(location.search).get('ids')||'').split(',').filter(Boolean);
+Promise.all(ids.map(id=>fetch('https://images.pexels.com/photos/'+id+'/pexels-photo-'+id+'.jpeg?auto=compress&cs=tinysrgb&w=2600').then(r=>{if(!r.ok)throw r.status;return r.arrayBuffer()}).then(b=>({name:'pexels-'+id+'.jpg',buf:b})))).then(a=>{
+ if(window.opener){window.opener.postMessage({hw:1,files:a},'*');document.title='sent '+a.length}else{document.title='no opener'}
+}).catch(e=>document.title='err '+e);
+</script>
