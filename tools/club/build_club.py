@@ -170,8 +170,7 @@ def page():
 <label for="aq">Your question</label><textarea id="aq" name="Question" required></textarea>
 <button class="b b1" type="submit">Send my question</button></form>
 <p class="fine">This is general information, not personal medical advice. For anything urgent, please call your doctor.</p></section>
-<div class="more noprint"><div class="box"><h3>Morning Coffee</h3><p>The members' chat, where you can say hello, share a win or ask other members what helps them. We check it every weekday.</p><a class="b b2" href="https://whop.com/hingewell/" target="_blank" rel="noopener">Open Morning Coffee</a></div>
-<div class="box"><h3>Need a break?</h3><p>Life gets busy, and some months are hard. Reply PAUSE to any Club email and we'll hold your spot. To change or cancel your membership, open your Whop account.</p><a class="b b2" href="https://whop.com/@me/settings/memberships/" target="_blank" rel="noopener">Manage membership</a></div></div></div>
+<div class="more noprint"><div class="box"><h3>Need a break?</h3><p>Life gets busy, and some months are hard. Reply PAUSE to any Club email and we'll hold your spot. To change or cancel your membership, open your Whop account.</p><a class="b b2" href="https://whop.com/@me/settings/memberships/" target="_blank" rel="noopener">Manage membership</a></div></div></div>
 <p class="fine" style="margin-top:30px">This is general information, not personal medical advice. Be kind to yourself today, and check with your doctor before you try anything new.</p>
 </div></main><script>%s</script></body></html>""" % (CSS, '<div id="month">%s</div>' % ''.join(month_html(m) for m in months), items_html(), len(lib), FORM, LIB_URL, JS)
 
@@ -225,7 +224,7 @@ def welcome_email(m):
     b += p('Each month has its own focus. This month it\'s <b>%s</b>, and your first Sunday email arrives this weekend.' % e(m['theme']))
     b += p('You also get your members\' library. It has this month\'s plan and a tracker you can print, every routine, recipe and challenge from the Club so far, and the short version of every Sunday letter. You can start there today.')
     b += '<p style="margin:0 0 24px"><a href="%s" style="%s">Open your library &rarr;</a></p>' % (LIB_URL, BTN)
-    b += p('Got a question about your own joints? Use Ask Hingewell at the bottom of the library page, and you\'ll get your own answer back by email. And Morning Coffee, the members\' chat, is open on Whop whenever you\'d like company.')
+    b += p('Got a question about your own joints? Use Ask Hingewell at the bottom of the library page, and you\'ll get your own answer back by email.')
     b += p('One tip: save the library page to your phone\'s home screen, so it\'s one tap away on a stiff morning.')
     return shell('Your library is open, and your first Sunday email arrives this weekend.', 'Welcome', 'Welcome to the Club', b)
 
