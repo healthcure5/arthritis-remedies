@@ -1,0 +1,183 @@
+key: fg-e1
+auto: 203767797390510004
+step: 0
+group: free
+subject: Your free book, and the habit that fools everyone
+pre: It's at the bottom. Read this part first.
+cover: habits
+button: Open your free book | https://hingewellco.com/guide-files/7-bad-habits-that-keep-you-stuck.pdf
+button: 🎧 Listen to the audiobook | https://d2ol7oe51mr4n9.cloudfront.net/user_3LEItPPXyE9nIyHVmOAD1tXaTYL/bb4fd4f9-c7fe-4fc3-a912-66c88660d8b8.mp3
+---
+Hi {$name|default('there')},
+
+Your copy of 7 Bad Habits for Arthritis is at the bottom of this email, with the audiobook. Before you scroll, one thing.
+
+Habit two fools almost everyone. You rest a sore joint for days because it feels like the sensible thing. Then a good day comes, you catch up on everything at once, and you spend the next two days paying for it.
+
+If you've ever given a good Saturday to the garden and spent Sunday on the couch, that one's yours.
+
+Here's the part I want you to hold on to. None of the seven is a life sentence. Every one of them can be turned around, and the second half of the book shows you how. Change one or two, and the days start coming back.
+
+Read it with a cup of tea, then hit reply and tell me which of the seven you caught yourself doing. Most people find two. I read every reply.
+
+Tomorrow I'll send you a check you can do with a clock. It takes ten seconds and tells you something about your mornings most people never notice.
+
+One small thing: if this landed in your Promotions tab, drag it to your main inbox so tomorrow's note finds you.
+
+Andre
+====
+key: fg-e2
+auto: 203767797390510004
+step: 1
+group: free
+subject: Look at the clock tomorrow morning
+pre: Ten seconds and two numbers.
+---
+Hi {$name|default('there')},
+
+Here's the check I promised. You need a clock and two glances.
+
+Tomorrow, note the time when you get out of bed. Note it again when moving stops feeling like work.
+
+If the gap is under about **30 minutes**, it usually points to osteoarthritis, the kind that gets more common with age. Warmth and moving around tend to shorten it.
+
+If it runs longer, or a joint is warm and sore even while you're resting, that points to inflammation. Rheumatoid arthritis, psoriatic arthritis and gout can start this way, and they do much of their damage early. That kind needs a doctor, and soon.
+
+Write both times down for a few mornings. Doctors ask about morning stiffness, and most of us answer with a shrug. You'll walk in with real numbers.
+
+Keep the habit going, too. That gap is the first place getting better shows up. Watching 40 minutes become 25, then 15, tells you you're heading the right way long before anyone else can see it. Reply with your two times if you like. I'm curious what you find.
+
+If it's your mom's or dad's mornings you worry about, forward this. "How long does the stiffness last?" is an easier question than "Are you okay?"
+
+Andre
+====
+key: fg-e3
+auto: 203767797390510004
+step: 2
+group: free
+subject: My grandmother's kitchen table
+pre: Why I started all this.
+lead: If you'd like to see what's in it:
+button: See how the reset works | https://hingewellco.com/book.html
+---
+Hi {$name|default('there')},
+
+A couple of years ago I was living with my grandmother while arthritis took more and more of her days.
+
+It started in her hip. Over time it worked its way down into her knees and her ankles. She didn't talk about it often, but when she did, it was about what she couldn't do anymore. She loved her garden, and for a while she couldn't garden at all. For a stretch, even the stairs were too much.
+
+That's what arthritis takes, on top of the pain. It takes days. The walk you put off, the visit you cancel, the thing you quietly decide isn't for you anymore.
+
+I wanted to help and had no idea how. The pharmacy shelf had an answer for everything, and nobody could tell us which of those answers were worth the money.
+
+So I started reading. Studies, old remedy books, and people in patient forums who had found their way back to easier days. Most of them hadn't found one magic thing. They'd changed small things about their days, a little at a time, until their bodies started working with them again.
+
+That's what The Joint Reset is: the plan I wish had been on her kitchen table. One you can start on a Monday, built to help you heal and get back to the things arthritis has been taking.
+
+I'm telling you this so you know who's on the other end of these emails. It's me, and I read what you send back.
+
+Andre
+====
+key: fg-e4
+auto: 203767797390510004
+step: 3
+group: free
+subject: What do you want back by spring?
+pre: Write it on a sticky note tonight.
+button: See the four-week plan | https://hingewellco.com/book.html
+---
+Hi {$name|default('there')},
+
+Quick question, and I'd like a real answer: what's one thing you want to do more easily by spring?
+
+Kneeling in the garden. Getting down on the floor with a grandchild, and back up without hunting for something to hold. Carrying the laundry upstairs in one trip.
+
+Write yours on a sticky note and put it on the fridge. Habits stick better when you can see what they're for.
+
+Then tonight, give your pain a number from 0 to 10 and write it under the note. A week from now you'll know whether what you're trying is working, instead of guessing.
+
+That's how the first week of The Joint Reset starts, by the way. Each week adds one small layer, so by the end of the month the routine is yours.
+
+Hit reply and tell me what's on your note. I mean it.
+
+Andre
+====
+key: fg-e5
+auto: 203767797390510004
+step: 4
+group: free
+subject: How to start getting your days back
+pre: First, a quick count of your cupboard.
+cover: joint-reset
+button: Get the book · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+A few days ago I asked what you want back by spring. Here's how you start getting it.
+
+First, a quick count. How many bottles in your cupboard did you buy for your joints? Now, how many would you swear are doing something? For most people the second number is smaller. That gap is money, every month, and it's time spent waiting for a bottle to do the work.
+
+Most of us treat arthritis one ache at a time. A cream for the knee, a pill for the bad night, rest for the flare. The ache settles, nothing else changes, so it comes back.
+
+The Joint Reset works on the whole day instead: how you move, what you eat, how you rest and how you live. Change those together, a little each week, and your body gets a real chance to heal.
+
+- Getting out of bed and into your day sooner.
+- A plan for flare days, and a clear line on when to call your doctor.
+- Meals that feed your joints and go easy on sore hands.
+- Knowing which remedies are worth keeping, so the guessing stops.
+- Four weeks, one small layer at a time, so the change sticks.
+
+It's $17, paid once. That's less than a month of many joint supplements, and it's yours to keep. If it isn't for you, reply within 30 days and you get every cent back.
+
+Andre
+====
+key: fg-e6
+auto: 203767797390510004
+step: 5
+group: free
+subject: "I've tried everything"
+pre: Fair enough. Here's my honest answer.
+button: Get the book · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
+
+I'm not going to argue with that feeling. It's earned.
+
+What I will say is this. Most people try ten things at once, so they never find out which one helped. And each of those things lands on a day that otherwise stays exactly the same.
+
+The Joint Reset goes the other way. It starts with the day itself: how you get out of bed, how you move, what goes on your plate, what you do when a joint flares. Then it adds one small layer a week, so you can tell which changes are helping you get better.
+
+People also ask if they can use it instead of their medicine. Any change to a medicine happens only after speaking with your doctor. The book works alongside your doctor's care, and it'll help you walk into your next visit with better questions.
+
+If you try it and it doesn't earn its place, reply within 30 days and I'll refund you. Your free book is yours either way.
+
+And if you tried one of the fixes from the free book, tell me how it went, good or bad.
+
+Andre
+====
+key: fg-e7
+auto: 203767797390510004
+step: 6
+group: free
+subject: Knowing what helps is the easy part
+pre: The hard part is a cold morning after a bad night.
+button: See the Program | https://hingewellco.com/course-info.html
+---
+Hi {$name|default('there')},
+
+You've picked up a lot about stiff joints over the last two weeks. Knowing what helps is the easy part.
+
+The hard part is a cold Tuesday after a bad night, when the warm-up feels like one more chore. A flare comes, the good habits slip, and getting back feels like starting over.
+
+That gap is what the Hingewell Program is for. It takes what you've read and walks you through doing it, a day at a time, built around your kind of arthritis. Each day asks for one small thing, and the small things add up to a body that heals and a life that opens back up.
+
+- Mornings that start with moving instead of waiting for your body to catch up.
+- Help that fits your kind of arthritis, so you stop trying everything at once.
+- A bad day that stays one bad day, instead of undoing a good week.
+- Saying yes again: the walk, the trip, the grandkids on the floor.
+
+It's $97, paid once, or $77 if you have the book. That's about $4 a lesson, and it's yours to keep. Try it for 30 days, and if it isn't right, you get your money back. Nothing renews.
+
+Andre

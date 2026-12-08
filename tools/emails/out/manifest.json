@@ -1,0 +1,128 @@
+[
+ {
+  "key": "fg-e1",
+  "auto": "203767797390510004",
+  "step": "0",
+  "group": "free",
+  "subject": "Your free book, and the habit that fools everyone",
+  "pre": "It's at the bottom. Read this part first.",
+  "words": 216
+ },
+ {
+  "key": "fg-e2",
+  "auto": "203767797390510004",
+  "step": "1",
+  "group": "free",
+  "subject": "Look at the clock tomorrow morning",
+  "pre": "Ten seconds and two numbers.",
+  "words": 219
+ },
+ {
+  "key": "fg-e3",
+  "auto": "203767797390510004",
+  "step": "2",
+  "group": "free",
+  "subject": "My grandmother's kitchen table",
+  "pre": "Why I started all this.",
+  "words": 266
+ },
+ {
+  "key": "fg-e4",
+  "auto": "203767797390510004",
+  "step": "3",
+  "group": "free",
+  "subject": "What do you want back by spring?",
+  "pre": "Write it on a sticky note tonight.",
+  "words": 155
+ },
+ {
+  "key": "fg-e5",
+  "auto": "203767797390510004",
+  "step": "4",
+  "group": "free",
+  "subject": "How to start getting your days back",
+  "pre": "First, a quick count of your cupboard.",
+  "words": 243
+ },
+ {
+  "key": "fg-e6",
+  "auto": "203767797390510004",
+  "step": "5",
+  "group": "free",
+  "subject": "\"I've tried everything\"",
+  "pre": "Fair enough. Here's my honest answer.",
+  "words": 237
+ },
+ {
+  "key": "fg-e7",
+  "auto": "203767797390510004",
+  "step": "6",
+  "group": "free",
+  "subject": "Knowing what helps is the easy part",
+  "pre": "The hard part is a cold morning after a bad night.",
+  "words": 213
+ },
+ {
+  "key": "nb-del",
+  "auto": "204884739190949614",
+  "step": "0",
+  "group": "notbuy",
+  "subject": "Your free book: 7 Things Not to Buy",
+  "pre": "Count your bottles first.",
+  "words": 207
+ },
+ {
+  "key": "nb-d1",
+  "auto": "205895938920678802",
+  "step": "0",
+  "group": "notbuy",
+  "subject": "The cheapest thing that helps",
+  "pre": "It's already in your kitchen.",
+  "words": 117
+ },
+ {
+  "key": "nb-d2",
+  "auto": "205895938920678802",
+  "step": "1",
+  "group": "notbuy",
+  "subject": "How to read a supplement label",
+  "pre": "Three things to check before you pay.",
+  "words": 166
+ },
+ {
+  "key": "nb-d3",
+  "auto": "205895938920678802",
+  "step": "2",
+  "group": "notbuy",
+  "subject": "The bracelet, the magnet and the cream",
+  "pre": "Two that failed, and a cheap one that works.",
+  "words": 181
+ },
+ {
+  "key": "nb-d4",
+  "auto": "205895938920678802",
+  "step": "3",
+  "group": "notbuy",
+  "subject": "The move that keeps you independent",
+  "pre": "Five chair stands. Slow up, slow down.",
+  "words": 146
+ },
+ {
+  "key": "nb-d5",
+  "auto": "205895938920678802",
+  "step": "4",
+  "group": "notbuy",
+  "subject": "What I'd spend $17 on",
+  "pre": "One plain recommendation, after a week of free ones.",
+  "words": 178
+ },
+ {
+  "key": "nb-d6",
+  "auto": "205895938920678802",
+  "step": "5",
+  "group": "notbuy",
+  "subject": "Save more than you spend",
+  "pre": "The book pays for itself the first time it saves you a bottle.",
+  "words": 168
+ }
+]

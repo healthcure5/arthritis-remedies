@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+Think about the moves you'd least want to lose. Getting out of a chair. Out of the car. Up from the couch without anyone's hand.
+
+They're all the same move, and you can practice it today: the chair stand.
+
+Sit near the front of a sturdy chair with your feet flat. Lean forward a little and stand up slowly. Sit down just as slowly. Five times. Use the armrests if you need them.
+
+Strong legs take weight off your knees and hips, and they're what lets you keep doing things for yourself. Five a day this week. Six next week, if five starts to feel easy.
+
+There's nothing to buy, and it does more for your knees than most of what's on the pharmacy shelf. You're probably sitting in the only equipment you need.
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+If you've lived with sore joints for a while, you've probably tried a lot. Creams. A copper bracelet. The supplement your neighbor swore by. After enough of that, trying one more thing gets tiring all by itself.
+
+I'm not going to argue with that feeling. It's earned.
+
+What I will say is this. Most people try ten things at once, so they never find out which one helped. And each of those things lands on a day that otherwise stays exactly the same.
+
+The Joint Reset goes the other way. It starts with the day itself: how you get out of bed, how you move, what goes on your plate, what you do when a joint flares. Then it adds one small layer a week, so you can tell which changes are helping you get better.
+
+Read the full email: {$url}
+
+Andre
+
+Get the book ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

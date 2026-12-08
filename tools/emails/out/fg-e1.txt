@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+Your copy of 7 Bad Habits for Arthritis is at the bottom of this email, with the audiobook. Before you scroll, one thing.
+
+Habit two fools almost everyone. You rest a sore joint for days because it feels like the sensible thing. Then a good day comes, you catch up on everything at once, and you spend the next two days paying for it.
+
+If you've ever given a good Saturday to the garden and spent Sunday on the couch, that one's yours.
+
+Here's the part I want you to hold on to. None of the seven is a life sentence. Every one of them can be turned around, and the second half of the book shows you how. Change one or two, and the days start coming back.
+
+Read the full email: {$url}
+
+Andre
+
+Open your free book: https://hingewellco.com/guide-files/7-bad-habits-that-keep-you-stuck.pdf
+
+Listen to the audiobook: https://d2ol7oe51mr4n9.cloudfront.net/user_3LEItPPXyE9nIyHVmOAD1tXaTYL/bb4fd4f9-c7fe-4fc3-a912-66c88660d8b8.mp3
+
+Unsubscribe: {$unsubscribe}

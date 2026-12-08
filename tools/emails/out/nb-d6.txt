@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+Think about the last bottle, cream or gadget that didn't help. For most people it cost more than $17.
+
+That's the plain money case for The Joint Reset. Read the verdict before you buy the next thing, and it pays for itself the first time it saves you a bottle.
+
+The bigger return shows up a year from now. Picture an ordinary morning next December.
+
+In one version, not much changed. The stiffness takes a little longer to wear off, and you say no to a few more things.
+
+In the other, you started. You're up and moving sooner. You carry your own groceries in. You get down on the floor with a grandchild and get back up without thinking about it.
+
+The Joint Reset is the plan that gets you to the second one, a little at a time. It's $17, paid once, and if it isn't for you, reply within 30 days for every cent back.
+
+Andre
+
+Start the reset ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

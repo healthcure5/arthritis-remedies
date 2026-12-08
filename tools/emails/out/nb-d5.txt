@@ -1,0 +1,20 @@
+Hi {$name|default('there')},
+
+If you're going to spend money on your joints this year, here's what I'd spend $17 on.
+
+This week you've had warm water for your hands, a label check, a cream that's actually been tested, and chair stands. Each one is small. Done together, they're the start of getting better.
+
+The Joint Reset is the book I wrote to put those pieces into one plan, so your joints get a real chance to heal. Four weeks, one small layer at a time:
+
+- A morning routine, so you're up and into your day sooner.
+- Food swaps toward plants that go easy on sore hands.
+- A plan for flare days, so a bad day stays one bad day.
+- A plain verdict on dozens of remedies, so you stop paying for maybes.
+
+It's $17, paid once, and yours to keep. That's less than a lot of the bottles on that shelf. If it isn't for you, reply within 30 days and you get every cent back.
+
+Andre
+
+Get the book ($17): https://hingewellco.com/shop/book-checkout.html
+
+Unsubscribe: {$unsubscribe}

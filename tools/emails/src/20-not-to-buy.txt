@@ -1,0 +1,170 @@
+key: nb-del
+auto: 204884739190949614
+step: 0
+group: notbuy
+subject: Your free book: 7 Things Not to Buy
+pre: Count your bottles first.
+cover: money
+button: Open your free book | https://hingewellco.com/guide-files/7-things-not-to-buy-for-arthritis.pdf
+button: 🎧 Listen to the audiobook | https://d2ol7oe51mr4n9.cloudfront.net/user_3LEItPPXyE9nIyHVmOAD1tXaTYL/dc77ebcf-35fa-411c-9cd6-ebc5cdd627d8.mp3
+---
+Hi {$name|default('there')},
+
+Your copy of 7 Things Not to Buy for Arthritis is at the bottom, with the audiobook. Do one thing before you open it.
+
+Go to your bathroom shelf and count the bottles you bought for your joints. Then count the ones you'd swear are doing something. Keep both numbers in your head while you read.
+
+For most people the second number is smaller. A bottle here, a gadget there. I understand why. When you hurt, you want something you can hold.
+
+Money waster one is the best seller: glucosamine and chondroitin. In the biggest U.S. trial, run by the National Institutes of Health, most people did no better than with a sugar pill. That one stings a little.
+
+The second half is the reason I wrote it. Once the shelf is clear, you can put your money and your hope where they pay off: the daily things that help your joints heal and give you your days back. Most of them cost little or nothing.
+
+Over the next few days I'll send you one of those at a time, starting with your hands.
+
+Know someone with a cupboard full of joint pills? Forward this. The book is free.
+
+Andre
+====
+key: nb-d1
+auto: 205895938920678802
+step: 0
+group: notbuy
+subject: The cheapest thing that helps
+pre: It's already in your kitchen.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+The book was about what not to buy. Here's the other side: what helps and costs almost nothing.
+
+Fill a bowl with warm water. Rest your hands in it for five minutes before the jobs that hurt: the jar lid, the coat buttons, the key in the lock. Then touch your thumb to each fingertip, one at a time.
+
+Warmth loosens stiff fingers, and moving them while they're warm helps them open again. No gadget, no subscription.
+
+Do it every morning this week and notice which job gets easier first. Small things done often are how joints start to get better.
+
+Hit reply and tell me which one it was.
+
+Andre
+====
+key: nb-d2
+auto: 205895938920678802
+step: 1
+group: notbuy
+subject: How to read a supplement label
+pre: Three things to check before you pay.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+Before you buy any joint supplement, turn the bottle around and look for three things.
+
+First, how much of the main ingredient is in each pill, in milligrams. "Proprietary blend" with no numbers means you can't tell.
+
+Second, whether an outside lab has checked it. Look for a USP or NSF seal.
+
+Third, the price per day, not per bottle. A bottle that looks cheap can cost more than the one next to it once you count the pills you're told to take.
+
+If a label won't tell you the first one, put it back.
+
+And if a bottle passes all three, treat it as a small helper on top of the basics: moving a little every day, warmth on stiff joints, more plants on your plate. Those do most of the work, and they're free or close to it.
+
+Check with your doctor or pharmacist before you start a supplement, especially if you take other medicines.
+
+Andre
+====
+key: nb-d3
+auto: 205895938920678802
+step: 2
+group: notbuy
+subject: The bracelet, the magnet and the cream
+pre: Two that failed, and a cheap one that works.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+Copper bracelets did no better than a fake bracelet in a 2013 University of York trial. Magnetic wrist straps were tested in the same trial, with the same result.
+
+Some creams are a different story. Capsaicin cream, made from chili peppers, has decent research behind it for knee pain when it's used three or four times a day for a week or two. It's cheap at any pharmacy. Wash your hands after, and keep it away from your eyes.
+
+I don't really blame the bracelet. I blame the idea behind it: that one object, worn on a day that doesn't change, can undo what months of days helped build.
+
+Joints get better the way they got worse. Slowly, from what you do over and over. So spend on what's been tested, skip what hasn't, and put most of your effort into daily habits.
+
+Tomorrow, before your feet touch the floor, circle each ankle ten times. Small, repeated, a little boring. That's what getting better usually looks like up close.
+
+Andre
+====
+key: nb-d4
+auto: 205895938920678802
+step: 3
+group: notbuy
+subject: The move that keeps you independent
+pre: Five chair stands. Slow up, slow down.
+button: Read more free articles | https://hingewellco.com/articles.html
+---
+Hi {$name|default('there')},
+
+Think about the moves you'd least want to lose. Getting out of a chair. Out of the car. Up from the couch without anyone's hand.
+
+They're all the same move, and you can practice it today: the chair stand.
+
+Sit near the front of a sturdy chair with your feet flat. Lean forward a little and stand up slowly. Sit down just as slowly. Five times. Use the armrests if you need them.
+
+Strong legs take weight off your knees and hips, and they're what lets you keep doing things for yourself. Five a day this week. Six next week, if five starts to feel easy.
+
+There's nothing to buy, and it does more for your knees than most of what's on the pharmacy shelf. You're probably sitting in the only equipment you need.
+
+Andre
+====
+key: nb-d5
+auto: 205895938920678802
+step: 4
+group: notbuy
+subject: What I'd spend $17 on
+pre: One plain recommendation, after a week of free ones.
+cover: joint-reset
+button: Get the book · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+If you're going to spend money on your joints this year, here's what I'd spend $17 on.
+
+This week you've had warm water for your hands, a label check, a cream that's actually been tested, and chair stands. Each one is small. Done together, they're the start of getting better.
+
+The Joint Reset is the book I wrote to put those pieces into one plan, so your joints get a real chance to heal. Four weeks, one small layer at a time:
+
+- A morning routine, so you're up and into your day sooner.
+- Food swaps toward plants that go easy on sore hands.
+- A plan for flare days, so a bad day stays one bad day.
+- A plain verdict on dozens of remedies, so you stop paying for maybes.
+
+It's $17, paid once, and yours to keep. That's less than a lot of the bottles on that shelf. If it isn't for you, reply within 30 days and you get every cent back.
+
+Andre
+====
+key: nb-d6
+auto: 205895938920678802
+step: 5
+group: notbuy
+subject: Save more than you spend
+pre: The book pays for itself the first time it saves you a bottle.
+cover: joint-reset
+button: Start the reset · $17 | https://hingewellco.com/shop/book-checkout.html
+---
+Hi {$name|default('there')},
+
+Think about the last bottle, cream or gadget that didn't help. For most people it cost more than $17.
+
+That's the plain money case for The Joint Reset. Read the verdict before you buy the next thing, and it pays for itself the first time it saves you a bottle.
+
+The bigger return shows up a year from now. Picture an ordinary morning next December.
+
+In one version, not much changed. The stiffness takes a little longer to wear off, and you say no to a few more things.
+
+In the other, you started. You're up and moving sooner. You carry your own groceries in. You get down on the floor with a grandchild and get back up without thinking about it.
+
+The Joint Reset is the plan that gets you to the second one, a little at a time. It's $17, paid once, and if it isn't for you, reply within 30 days for every cent back.
+
+Andre

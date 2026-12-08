@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+Copper bracelets did no better than a fake bracelet in a 2013 University of York trial. Magnetic wrist straps were tested in the same trial, with the same result.
+
+Some creams are a different story. Capsaicin cream, made from chili peppers, has decent research behind it for knee pain when it's used three or four times a day for a week or two. It's cheap at any pharmacy. Wash your hands after, and keep it away from your eyes.
+
+I don't really blame the bracelet. I blame the idea behind it: that one object, worn on a day that doesn't change, can undo what months of days helped build.
+
+Joints get better the way they got worse. Slowly, from what you do over and over. So spend on what's been tested, skip what hasn't, and put most of your effort into daily habits.
+
+Read the full email: {$url}
+
+Andre
+
+Read more free articles: https://hingewellco.com/articles.html
+
+Unsubscribe: {$unsubscribe}

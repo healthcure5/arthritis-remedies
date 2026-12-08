@@ -1,0 +1,19 @@
+Hi {$name|default('there')},
+
+Your copy of 7 Things Not to Buy for Arthritis is at the bottom, with the audiobook. Do one thing before you open it.
+
+Go to your bathroom shelf and count the bottles you bought for your joints. Then count the ones you'd swear are doing something. Keep both numbers in your head while you read.
+
+For most people the second number is smaller. A bottle here, a gadget there. I understand why. When you hurt, you want something you can hold.
+
+Money waster one is the best seller: glucosamine and chondroitin. In the biggest U.S. trial, run by the National Institutes of Health, most people did no better than with a sugar pill. That one stings a little.
+
+Read the full email: {$url}
+
+Andre
+
+Open your free book: https://hingewellco.com/guide-files/7-things-not-to-buy-for-arthritis.pdf
+
+Listen to the audiobook: https://d2ol7oe51mr4n9.cloudfront.net/user_3LEItPPXyE9nIyHVmOAD1tXaTYL/dc77ebcf-35fa-411c-9cd6-ebc5cdd627d8.mp3
+
+Unsubscribe: {$unsubscribe}

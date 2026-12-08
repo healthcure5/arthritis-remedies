@@ -1,0 +1,17 @@
+Hi {$name|default('there')},
+
+A couple of years ago I was living with my grandmother while arthritis took more and more of her days.
+
+It started in her hip. Over time it worked its way down into her knees and her ankles. She didn't talk about it often, but when she did, it was about what she couldn't do anymore. She loved her garden, and for a while she couldn't garden at all. For a stretch, even the stairs were too much.
+
+That's what arthritis takes, on top of the pain. It takes days. The walk you put off, the visit you cancel, the thing you quietly decide isn't for you anymore.
+
+I wanted to help and had no idea how. The pharmacy shelf had an answer for everything, and nobody could tell us which of those answers were worth the money.
+
+Read the full email: {$url}
+
+Andre
+
+See how the reset works: https://hingewellco.com/book.html
+
+Unsubscribe: {$unsubscribe}

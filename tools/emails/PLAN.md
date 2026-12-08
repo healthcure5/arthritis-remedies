@@ -1,0 +1,25 @@
+# Email improvement plan (Dec 8) - working notes
+Mardochee's decisions (pop-ups, Dec 8):
+- Keep what was working; change angle without changing the plan. Emails exist to build trust, give value (some how, never the whole how), be there for them, and nudge up the ladder (free -> $17 book -> $77/$97 Program -> $9 Club / $247 plan).
+- Each set feels like a fresh voice/new person now and then; new topic, new side the reader didn't see; feels like we keep learning, but never like we're bad at our job.
+- Ask him with pop-up questions whenever unsure.
+- 7 Things follow-ups: BLEND (money-saving door first: bottle count, label check, cheap cream that works, pays for itself; then into getting better and the book).
+- Restore old lines: cupboard count + "less than a month of pills" (FG5, 7T welcome), "ten things at once" (FG6), "pays for itself" (7T last), Club Dec 13 title "Do arthritis gloves help?".
+- Boomerang: "doesn't matter".
+- Plan day 12 Barbara O'Neill video: LEAVE IT.
+- Heal: keep as is.
+- New free-reader emails: THREE SEPARATE series (one per free book), 14 each, EVERY OTHER DAY, voice "Letters and questions", 2 of every 7 are honest offers (the $17 book; parent series = book as gift).
+- Grandmother detail (real, from Mardochee): she talked about what she couldn't do anymore; she loved to garden and couldn't garden for a while; for a while she couldn't walk up the stairs; it started in her hip and moved down to her knees and ankles.
+- Fix all: live bugs, lost details, repeated phrases ("move, eat, rest and live", "bad day stays one bad day": max once per series), banned not-X-but-Y shapes, carry-overs (except day 12), plain-text sync.
+- Then pass 2 (re-read skills fully, review all) and pass 3 (re-read skills, review all), target 9/10.
+- At the end DELETE project doc claude/email-rating-old-vs-new-dec8.md.
+
+Done so far (Dec 8):
+- 7T delivery: bottle count restored (HTML). Plain text still to sync.
+- FG E1: Promotions tip back in body (HTML). Plain to sync (also remove stale P.S. in plain).
+- Challenge follow-up: "A couple of days ago I told you about the Hingewell Program" + plain synced; alt text "gentle stretch" -> "slow stretch" (other challenge emails still have "gentle stretch" in alt text: fix all).
+- Pass 1 pushed (Dec 8): FG E3 (grandmother details + pharmacy-shelf line), E5 (cupboard count, less than a month of pills, flare-plan bullet), E6 (ten things at once, no slogans); FG plain texts synced (1000-char cap: trimmed + "Read the full email: {$url}").
+- 7T delivery + D1-D6 blended and pushed with subjects back to originals (The cheapest thing that helps / How to read a supplement label / The bracelet, the magnet and the cream / The move that keeps you independent / What I'd spend $17 on / Save more than you spend).
+- Parent E5: repeated phrase replaced. Member B8: "keep the money" restored; B2 + reader A10 plain synced. Challenge alt text fixed in all 7.
+- Club Dec 13 campaign: "Do arthritis gloves help?" + NHS line restored, overreach removed, rescheduled 13:00 UTC Dec 13.
+NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 each, every other day, letters-and-questions voice, 2 offers per 7), then create groups + automations + hook end of existing follow-ups. Then pass 2 and pass 3.
