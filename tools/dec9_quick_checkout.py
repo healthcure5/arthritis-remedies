@@ -31,10 +31,15 @@ for k, p in ns["PAGES"].items():
     ret = re.search(r'returnUrl: "([^"]+)"', page).group(1)
     cfg[k] = dict(plan=plan, ret=ret, head=HEAD[k])
 
-css = ".hwq-mount{min-height:460px}"
+css = ".hwq-mount{min-height:460px;max-width:100%}.hwq-mount iframe{max-width:100%!important}"
 css += """
-.hwq-sheet{position:fixed;inset:0;z-index:9990;background:#FAFAF7;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;opacity:0;pointer-events:none;transform:translateY(24px);transition:opacity .28s ease,transform .28s ease}
-.hwq-sheet.on{opacity:1;pointer-events:auto;transform:none}
+/* hidden: parked off to the side but still rendering, so Whop loads */
+.hwq-sheet{position:fixed;left:0;top:0;width:100%;height:100vh;overflow:hidden;z-index:-1;background:#FAFAF7;opacity:0;pointer-events:none}
+/* open: a normal part of the page, so the page itself scrolls (phones won't scroll a box around Whop's frame) */
+.hwq-sheet.on{position:relative;height:auto;min-height:100vh;overflow:visible;z-index:1;opacity:1;pointer-events:auto;animation:hwqin .25s ease}
+html.hwq-open body>:not(.hwq-sheet.on){display:none!important}
+html.hwq-open,html.hwq-open body{overflow-x:hidden}
+@keyframes hwqin{from{opacity:0}to{opacity:1}}
 .hwq-top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e8e0d0;display:flex;align-items:center;justify-content:space-between;padding:8px 12px 8px 18px}
 .hwq-top span{display:inline-flex;align-items:center;gap:10px;color:#0B3B44;font:700 20px/1 "Plus Jakarta Sans",Inter,system-ui,sans-serif}
 .hwq-x{min-height:44px;padding:0 14px;border:1px solid #d9d2c3;border-radius:10px;background:#fff;color:#1E2A2C;font:600 16px/1 Inter,system-ui,sans-serif;cursor:pointer}
@@ -42,7 +47,6 @@ css += """
 .hwq-in{max-width:640px;margin:0 auto;padding:20px 18px 60px}
 .hwq-h{font:800 clamp(26px,5.5vw,34px)/1.15 "Plus Jakarta Sans",Inter,system-ui,sans-serif;color:#1E2A2C;margin:.1em 0 .25em}
 .hwq-note{margin:0;font:400 16px/1.5 Inter,system-ui,sans-serif;color:#5b6660}
-html.hwq-lock,html.hwq-lock body{overflow:hidden}
 """
 
 JS = r"""/* Hingewell quick checkout: built by tools/dec9_quick_checkout.py
@@ -53,7 +57,7 @@ function keyOf(a){var h=a.getAttribute('href')||'',m=h.match(/shop\/([a-z0-9]+)-
 var links=[].slice.call(document.querySelectorAll('a[href*="checkout"]')).filter(keyOf);
 if(!links.length)return;
 var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
-var S={},openK=null,waiting=[],loading=false,order=[];
+var S={},openK=null,waiting=[],loading=false,order=[],backY=0;
 links.forEach(function(a){var k=keyOf(a);if(order.indexOf(k)<0)order.push(k)});
 function withWhop(cb){if(window.WhopElements)return cb();waiting.push(cb);if(loading)return;loading=true;var s=document.createElement('script');s.src='https://cdn.whop.com/elements/amber/elements.js';s.setAttribute('data-whop-elements','');s.onload=function(){var q=waiting;waiting=[];q.forEach(function(f){try{f()}catch(e){}})};document.head.appendChild(s)}
 function build(k,done){if(S[k]){if(done)done();return S[k]}var c=C[k],d=document.createElement('div');d.className='hwq-sheet';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Checkout');d.setAttribute('aria-hidden','true');d.inert=true;
@@ -63,8 +67,8 @@ d.querySelector('.hwq-x').addEventListener('click',function(){close(true)});
 var fired=false;function fin(){if(fired)return;fired=true;if(done)done()}setTimeout(fin,30000);
 withWhop(function(){var el=window.WhopElements().checkout.create({plan:c.plan,quantity:1,returnUrl:c.ret,locale:'en',onLoadingChange:function(l){if(!l)fin()}});el.create('checkout').mount('#hwq-m-'+k)});
 S[k]=d;return d}
-function open(k){var d=build(k);openK=k;d.inert=false;d.setAttribute('aria-hidden','false');d.scrollTop=0;d.classList.add('on');document.documentElement.classList.add('hwq-lock');try{history.pushState({hwq:k},'')}catch(e){}setTimeout(function(){var x=d.querySelector('.hwq-x');if(x)x.focus({preventScroll:true})},50);if(window.gtag)gtag('event','begin_checkout',{item_name:C[k].head})}
-function close(fromBtn){if(!openK)return;var d=S[openK];openK=null;d.classList.remove('on');d.setAttribute('aria-hidden','true');d.inert=true;document.documentElement.classList.remove('hwq-lock');if(fromBtn&&history.state&&history.state.hwq){try{history.back()}catch(e){}}}
+function open(k){var d=build(k);openK=k;d.inert=false;d.setAttribute('aria-hidden','false');backY=window.pageYOffset||0;d.classList.add('on');document.documentElement.classList.add('hwq-open');window.scrollTo(0,0);try{history.pushState({hwq:k},'')}catch(e){}setTimeout(function(){var x=d.querySelector('.hwq-x');if(x)x.focus({preventScroll:true})},50);if(window.gtag)gtag('event','begin_checkout',{item_name:C[k].head})}
+function close(fromBtn){if(!openK)return;var d=S[openK];openK=null;d.classList.remove('on');d.setAttribute('aria-hidden','true');d.inert=true;document.documentElement.classList.remove('hwq-open');window.scrollTo(0,backY);if(fromBtn&&history.state&&history.state.hwq){try{history.back()}catch(e){}}}
 window.addEventListener('popstate',function(){if(openK)close(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK)close(true)});
 links.forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(keyOf(a))})});
@@ -82,6 +86,6 @@ for f in ["book.html", "course-info.html", "club.html", "personal-plan.html", "i
     p = ROOT / f
     h = p.read_text()
     if "hw-quick-checkout.js" not in h:
-        h = h.replace("</body>", '<script src="/hw-quick-checkout.js?v=2" defer></script>\n</body>', 1)
+        h = h.replace("</body>", '<script src="/hw-quick-checkout.js?v=3" defer></script>\n</body>', 1)
         p.write_text(h)
         print("added to", f)
