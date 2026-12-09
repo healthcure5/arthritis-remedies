@@ -59,7 +59,7 @@ CSS = """<style id="hw-skel-css">
 .sk-chev{width:6px;height:6px;border-right:1.3px solid #666;border-bottom:1.3px solid #666;transform:rotate(45deg);margin:-4px 4px 0 0}
 .sk-brands{margin-left:auto;display:flex;gap:2px}.sk-brands i{width:12px;height:16px;border-radius:2px;display:block}
 .sk-pm{border:1px solid #e3e3e3;border-radius:8px;margin-top:32px;overflow:hidden}
-.sk-opt{display:flex;align-items:center;gap:16px;padding:0 16px;height:50px;font-size:14px;color:#3b3b3b}
+.sk-opt .sk-rad{margin-right:9px}.sk-opt{display:flex;align-items:center;gap:8px;padding:0 16px;height:50px;font-size:14px;color:#3b3b3b}
 .sk-opt+.sk-opt,.sk-cardbody+.sk-opt{border-top:1px solid #e3e3e3}
 .sk-opt.on{font-weight:600;color:#1f1f1f;height:50px}
 .sk-rad{width:18px;height:18px;border-radius:50%;border:1.5px solid #8a8a8a;box-sizing:border-box;flex:0 0 18px}
@@ -98,7 +98,7 @@ def skeleton(p):
 <div class="sk-btn">Join</div>
 <p class="sk-fine">By {p['verb']}, you agree to Hingewell&rsquo;s policies: Terms of Service, Privacy Policy, and Return Policy.</p>
 <p class="sk-fine">By continuing, you agree to Whop&rsquo;s Buyer Terms of Service and Privacy Policy.</p>
-<p class="sk-pow">Powered by Whop</p>
+<p class="sk-pow">Powered by <b style="font-weight:600;color:#888;letter-spacing:-.2px">Whop</b></p>
 </div></div><div id="hw-wait" role="status" aria-live="polite"></div>"""
 
 
