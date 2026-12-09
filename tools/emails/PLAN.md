@@ -53,3 +53,10 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 ## Dec 8: Easier Mornings Challenge F Formula pass (live, 204873280085034566)
 - One personal line added before "Andre" on the invitation and Days 1 to 5 (HTML and plain text). The follow-up email was left as is.
 - Invitation: the "side-eye" line for people who have tried everything. Day 1: offer to swap a move by reply (Andre answers these). Day 2: warm-water joke. Day 3: credit for the stands. Day 4: fridge joke. Day 5: "you showed up" affirmation.
+
+## Dec 8 evening: one-offs F Formula pass (live)
+- 7 Things delivery (204884739190949614): "labels are very good at hope" line; plain text shortened and the audiobook link fixed to match the HTML (2c0c5288).
+- Parent delivery (204884747555439969): caregiver affirmation line.
+- Program (204521847128065833): day 10 adds "no lecture... I'll write back with the single lesson I'd open first"; Plan offer adds "Someone else does the planning, and you do the moving"; day 45 adds "weeks of real attention" affirmation.
+- Book (204521844701660717) day 14 check-in: offer of one small thing to try first, by reply.
+- Inbox assistant instructions updated to answer these two new promises (signed Andre).
