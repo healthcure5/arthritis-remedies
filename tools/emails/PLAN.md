@@ -80,3 +80,9 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - 21 new short campaigns, Dec 14 to Jan 29, same calendar dates for every member, 05:00 subscriber time. Source: tools/club/tips.py, build_tips.py, out/tips/index.json (campaign ids).
 - Written with the hyperskill (ghostwriter, happy-writer, experienced-copywriter, sales-page research, anti-ai-writing last, business-shared-rules).
 - Old Sunday-letter and Mon-Wed-Fri automations stay off.
+
+## Dec 9: standing send time is 8 am (subscriber time) for every email
+- All 131 weekday wait steps across 12 automations moved from 05:00 to 08:00 (verified). Sabbath pause unchanged (Sun to Fri only).
+- All 28 Club member campaigns (Dec 13 to Jan 29) rescheduled to 08:00 timezone-based.
+- Rule for all future emails and campaigns: 8 am in the reader's time zone, Sunday to Friday, never Friday sundown to Saturday sundown.
+- Exceptions by design: purchase deliveries and first welcome emails send right away.
