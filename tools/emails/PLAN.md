@@ -60,3 +60,9 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - Program (204521847128065833): day 10 adds "no lecture... I'll write back with the single lesson I'd open first"; Plan offer adds "Someone else does the planning, and you do the moving"; day 45 adds "weeks of real attention" affirmation.
 - Book (204521844701660717) day 14 check-in: offer of one small thing to try first, by reply.
 - Inbox assistant instructions updated to answer these two new promises (signed Andre).
+
+## Dec 9: send times and Sabbath pause (live)
+- Every series delay that lands an email now waits for 5:00 a.m. subscriber time, Sunday to Friday only (next_weekday Mon-Fri+Sun, hour 5). Saturday emails roll to Sunday 5 a.m.
+- Fixed waits (Free Guide Series, Book day 14, Program day 10/plan offer/day 45, Challenge follow-up) were converted to hours (24N-20) with a 5 a.m. Sun-Fri step added after each, so spacing stays the same.
+- Instant emails (deliveries, welcomes, "Your plan is ready") still send the moment someone signs up or buys.
+- All 7 Club Sunday letters (Dec 13 to Jan 24) rescheduled to 5:00 a.m. in each reader's time zone.
