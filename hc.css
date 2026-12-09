@@ -544,7 +544,7 @@ main .hero .btns .b3,main .hero .btns .b3:hover{background:transparent!important
 .js .finale.in .rush .w3{animation:hcrush 3s cubic-bezier(.16,.84,.3,1) .6s forwards,hcflow 42s linear 3.6s infinite}
 .js .finale .rush .w4{transform:translateX(100%)}
 .js .finale.in .rush .w4{animation:hcrush 3.3s cubic-bezier(.16,.84,.3,1) .8s forwards,hcflow 52s linear 4.1s infinite reverse}
-@keyframes hcflow{0%{transform:translateX(-25%)}50%{transform:translateX(-50%)}50.001%{transform:translateX(0)}100%{transform:translateX(-25%)}}
+@keyframes hcflow{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .finale.still .rush *,.finale.away .rush *,.finale.still .sun,.finale.away .sun{animation-play-state:paused!important}
 .fin-pause{position:absolute;z-index:2;right:16px;bottom:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
 .fin-pause svg{width:16px;height:16px;fill:currentColor}
