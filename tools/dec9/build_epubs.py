@@ -61,6 +61,7 @@ def joint_reset_html():
     main = src[src.find('<main>') + 6: src.find('</main>')]
     main = re.sub(r'<div class="hero">.*?</div>(?=<section)', '', main, count=1, flags=re.S)
     main = re.sub(r'<section id="contents">.*?</section>', '', main, count=1, flags=re.S)
+    main = main.replace('<p>Andre</p>', '<p>Hingewell Co</p>')  # never show a personal name
     out, last_part = [], None
     for m in re.finditer(r'<section id="([^"]+)">(.*?)</section>', main, re.S):
         sid, body = m.group(1), m.group(2)
