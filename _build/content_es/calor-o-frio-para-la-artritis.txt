@@ -1,0 +1,59 @@
+title: Calor o frío para la artritis: cuál usar
+h1: Calor o frío para el dolor de la artritis: cuál usar y por cuánto tiempo
+dek: Una ducha caliente se siente como un abrazo. Una bolsa de hielo, como un susto. Lo que dicen la Mayo Clinic y la Arthritis Foundation sobre cada uno, y unas reglas para cuidar la piel.
+cat: Remedios
+en: heat-or-ice-for-arthritis
+desc: ¿Calor o frío para la artritis? Cuándo ayuda cada uno, cuánto tiempo usarlo y cómo cuidar la piel, según la Mayo Clinic y la Arthritis Foundation.
+blurb: Cuándo ayuda el calor, cuándo ayuda el hielo y cómo usar los dos sin peligro.
+updated: 2026-12-09
+related: manos-rigidas-por-la-manana, artritis-reumatoide
+@take
+- El calor puede aliviar por un rato el dolor y la rigidez de las articulaciones: almohadillas eléctricas, baños y duchas calientes.
+- Las bolsas de hielo pueden bajar el dolor y la inflamación, sobre todo después de moverse.
+- La almohadilla, 20 minutos como máximo. Y siempre una toalla delgada entre el hielo y la piel.
+- La Mayo Clinic sugiere unos 20 minutos de calor antes del ejercicio, y hielo hasta 20 minutos después si hace falta.
+- Una articulación caliente, roja e hinchada, sobre todo con fiebre, necesita un médico, no una almohadilla.
+@lead
+Una ducha caliente por la mañana puede ser lo mejor del día. Una bolsa de hielo en la rodilla por la noche puede quedar de segunda. Hay quien discute cuál es el "correcto", y los dos tienen su lugar. El truco está en saber cuál agarrar, y cuándo dejar los dos quietos.
+@body
+## Calor: para la rigidez {#calor}
+
+La Mayo Clinic dice que el calor puede aliviar el dolor de las articulaciones por un rato. Puede usar almohadillas eléctricas, baños o duchas calientes y parafina tibia. Con la almohadilla, no pase de 20 minutos seguidos, para no quemarse la piel.[^1] La Arthritis Foundation explica que calentar una articulación adolorida abre los vasos sanguíneos, llega más sangre a la zona y se relajan los músculos y las articulaciones. Sugiere una ducha tibia y larga por la mañana para bajar la rigidez y moverse mejor, y unos 20 minutos para una compresa tibia.[^2]
+
+El calor va bien antes de moverse. La Mayo Clinic sugiere unos 20 minutos de calor antes del ejercicio para soltar el cuerpo.[^3]
+
+## Frío: para articulaciones cansadas y adoloridas {#frio}
+
+Las bolsas de hielo pueden bajar el dolor y la inflamación, sobre todo después de la actividad física. Ponga siempre una toalla delgada entre el hielo y la piel.[^1] La Mayo Clinic sugiere hielo hasta 20 minutos después del ejercicio, si lo necesita.[^3] Para un dolor leve de articulaciones, también sugiere frío de 15 a 20 minutos varias veces al día, por ejemplo con una bolsa de verduras congeladas.[^4]
+
+## Una forma sencilla de escoger {#escoger}
+
+- **¿Rígido y lento?** Pruebe primero el calor: una ducha, una taza caliente en las dos manos, una almohadilla.
+- **¿Adolorido después de un día de mucho trajín, o la articulación se siente alborotada?** Pruebe una bolsa de hielo envuelta en una toalla.
+- **¿Una crisis de repente, con hinchazón y enrojecimiento?** La Arthritis Foundation sugiere frío por unos días, y llamar a su médico.
+- **¿No está seguro?** Escoja el que lo haga sentir mejor. Si uno empeora el dolor, déjelo.
+
+## Primero, la seguridad {#seguridad}
+
+La Arthritis Foundation dice que no se use calor en una lesión o crisis repentina. Para la hinchazón y el enrojecimiento de repente recomienda frío por unos días, y sugiere esperar un par de horas entre una sesión de calor y una de frío en vez de cambiar enseguida.[^2] También dice que no se use el agua muy caliente si tiene problemas del corazón, y que tome agua antes y después de un baño tibio.[^2]
+
+Las fuentes dicen poco sobre la diabetes o la mala circulación, y la piel adormecida no avisa cuando se está quemando. Si tiene cualquiera de las dos, pregúntele a su médico antes de usar calor o frío. Revise la piel después de cada uso, nunca se duerma sobre una almohadilla eléctrica y nunca ponga el hielo directo sobre la piel.
+
+Si sus manos amanecen rígidas, vea también [manos rígidas por la mañana](manos-rigidas-por-la-manana.html).
+
+@faq
+Q: ¿Qué es mejor para la artritis, calor o frío?
+A: Los dos pueden ayudar. El calor alivia la rigidez y el dolor por un rato, y el frío baja el dolor y la inflamación, sobre todo después de moverse. Escoja el que le siente mejor.
+Q: ¿Cuánto tiempo uso la almohadilla eléctrica para la artritis?
+A: La Mayo Clinic dice que no más de 20 minutos seguidos.
+Q: ¿Cuánto tiempo le pongo hielo a una articulación adolorida?
+A: Hasta 20 minutos después del ejercicio, según la Mayo Clinic, con una toalla delgada entre el hielo y la piel.
+Q: ¿Una ducha caliente es buena para la artritis?
+A: A mucha gente le ayuda. La Mayo Clinic menciona los baños y duchas calientes para aliviar el dolor, y la Arthritis Foundation sugiere una para la rigidez de la mañana.
+Q: ¿Puedo usar calor si la articulación está hinchada?
+A: La Arthritis Foundation dice que no se use calor en una lesión o crisis repentina, y que mejor se use frío por unos días. Si la articulación está caliente, roja e hinchada, vea a un médico, sobre todo si tiene fiebre.
+@refs
+Mayo Clinic: Arthritis pain, do's and don'ts (en inglés) | https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/arthritis/art-20046440
+Arthritis Foundation: Heat therapy helps relax stiff joints (en inglés) | https://www.arthritis.org/health-wellness/healthy-living/managing-pain/pain-relief-solutions/heat-therapy-helps-relax-stiff-joints
+Mayo Clinic: Exercise helps ease arthritis pain and stiffness (en inglés) | https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/arthritis/art-20047971
+Mayo Clinic: Joint pain, when to see a doctor (en inglés) | https://www.mayoclinic.org/symptoms/joint-pain/basics/when-to-see-doctor/sym-20050668

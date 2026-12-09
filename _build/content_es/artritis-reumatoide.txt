@@ -1,0 +1,66 @@
+title: Artritis reumatoide: síntomas y qué saber
+h1: Artritis reumatoide: síntomas, a quién le da y por qué importa tratarla temprano
+dek: Mañanas largas y rígidas, las dos manos adoloridas y un cansancio que no se quita durmiendo. Qué es la artritis reumatoide, en qué se diferencia de la osteoartritis y por qué conviene ver al médico pronto.
+cat: Tipos
+en: rheumatoid-arthritis
+desc: La artritis reumatoide explicada: síntomas, diferencias con la osteoartritis, a quién le da y por qué importa el tratamiento temprano, según el NIAMS y la Arthritis Foundation.
+blurb: Rigidez larga por la mañana, articulaciones a los dos lados y por qué importa tratarla temprano.
+updated: 2026-12-09
+related: manos-rigidas-por-la-manana, calor-o-frio-para-la-artritis
+@take
+- La artritis reumatoide (AR) es una enfermedad autoinmune. El sistema de defensas ataca el revestimiento de las articulaciones.
+- Señales típicas: dolor, hinchazón, calor, rigidez de más de 30 minutos por la mañana y, muchas veces, las mismas articulaciones en los dos lados.
+- Puede causar cansancio, fiebre baja y falta de apetito, y puede afectar órganos más allá de las articulaciones.
+- Sin tratamiento, la AR puede empeorar y dañar las articulaciones. Tratarla temprano importa.
+- Solo un médico puede diagnosticarla. Si tiene estas señales, vaya a verlo.
+@lead
+Mañanas largas y rígidas, las dos manos adoloridas y un cansancio que no se quita durmiendo. Si eso le suena conocido, merece la atención de un médico, y mientras más pronto, mejor. Muchos aguantamos el dolor callados para no preocupar a la familia. Con la AR, ese aguante sale caro: funciona distinto a la osteoartritis, que es más común, y conocer la diferencia le ayuda a recibir el cuidado correcto a tiempo.
+@body
+## ¿Qué es la artritis reumatoide? {#que-es}
+
+El NIAMS dice que la artritis reumatoide es una enfermedad autoinmune crónica en la que el sistema de defensas ataca el revestimiento de las articulaciones y daña el cartílago y el hueso por dentro. Los médicos no saben qué la desencadena.[^1]
+
+## ¿Cuáles son las señales? {#senales}
+
+- Dolor en las articulaciones en reposo y al moverse, con sensibilidad, hinchazón y calor
+- Rigidez por la mañana que dura más de 30 minutos
+- Articulaciones simétricas: si le duele una mano, muchas veces le duele la otra también
+- Sobre todo muñecas, manos y pies, pero también codos, hombros, rodillas, columna y mandíbula
+- Cansancio, a veces fiebre baja y falta de apetito
+- Posibles efectos más allá de las articulaciones: corazón, pulmones, sangre, nervios, ojos y piel[^1]
+
+## A quién le da {#quien}
+
+El riesgo aumenta con la edad, aunque puede empezar a cualquier edad. A las mujeres les da dos a tres veces más que a los hombres. Los antecedentes en la familia, fumar, la obesidad, la enfermedad de las encías y las enfermedades del pulmón se asocian con más riesgo.[^1]
+
+## ¿Artritis reumatoide u osteoartritis? {#diferencias}
+
+La Arthritis Foundation enumera las diferencias principales:[^2]
+
+- **Causa:** la AR es autoinmune. La osteoartritis (artrosis) es un desgaste del cartílago.
+- **Comienzo:** la AR puede aparecer de repente y a cualquier edad. La osteoartritis llega poco a poco y es más común en personas mayores.
+- **Patrón:** la AR suele afectar las mismas articulaciones en los dos lados, a menudo las pequeñas de manos y pies. La osteoartritis muchas veces empieza en una sola articulación.
+- **Rigidez de la mañana:** con la AR suele durar más de 30 minutos. Con la osteoartritis casi siempre pasa antes de 30.
+- **Señales en todo el cuerpo:** la AR puede causar mucho cansancio, fiebre baja y falta de apetito. La osteoartritis se queda casi siempre en las articulaciones.
+
+## Por qué importa tratarla temprano {#temprano}
+
+El NIAMS dice que si la AR no se trata, o el tratamiento no funciona, puede empeorar y afectar más articulaciones, con más daño y discapacidad. La meta del tratamiento es la remisión o algo muy cerca de ella, y los tratamientos de hoy ayudan a la gente a llevar una vida activa y productiva.[^1] Mantenerse activo es parte de vivir bien con AR. Durante una crisis, la Mayo Clinic dice que su equipo médico puede sugerir solo ejercicios de movimiento suave o en el agua.[^3]
+
+Si tiene las manos rígidas al despertar, vea también [manos rígidas por la mañana](manos-rigidas-por-la-manana.html).
+
+@faq
+Q: ¿Cuáles son las primeras señales de la artritis reumatoide?
+A: Dolor, hinchazón y calor en las articulaciones, muchas veces en las mismas de los dos lados, con rigidez de más de 30 minutos por la mañana y cansancio. Un médico puede decirle si es AR.
+Q: ¿Qué causa la artritis reumatoide?
+A: Es una enfermedad autoinmune, y los médicos no saben qué la desencadena. Los antecedentes familiares, fumar, la obesidad y la enfermedad de las encías se asocian con más riesgo.
+Q: ¿En qué se diferencia la artritis reumatoide de la osteoartritis?
+A: La AR es autoinmune y suele afectar las mismas articulaciones en los dos lados, con rigidez más larga por la mañana. La osteoartritis es un desgaste gradual del cartílago, muchas veces en una sola articulación, con rigidez más corta.
+Q: ¿La artritis reumatoide tiene tratamiento?
+A: Sí. El NIAMS dice que los tratamientos de hoy ayudan a la gente a llevar una vida productiva, y que tratarla temprano busca la remisión o algo muy cerca.
+Q: ¿A quién le da más la artritis reumatoide?
+A: El riesgo aumenta con la edad, y a las mujeres les da dos a tres veces más que a los hombres.
+@refs
+NIAMS: Rheumatoid arthritis (en inglés) | https://www.niams.nih.gov/health-topics/rheumatoid-arthritis
+Arthritis Foundation: Is it rheumatoid arthritis or osteoarthritis? (en inglés) | https://www.arthritis.org/diseases/more-about/differences-between-rheumatoid-osteoarthritis
+Mayo Clinic: Exercise helps ease arthritis pain and stiffness (en inglés) | https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/arthritis/art-20047971

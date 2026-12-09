@@ -1,0 +1,72 @@
+title: Manos rígidas por la mañana: qué puede significar
+h1: Manos rígidas y adoloridas por la mañana: qué pueden significar y qué las alivia
+dek: Dedos que no cierran del todo, un pulgar que duele, nudillos que se ven más grandes que antes. Las causas más comunes, lo que ayuda y cuándo ver al médico.
+cat: Manos
+en: stiff-hands-in-the-morning
+desc: ¿Manos rígidas, adoloridas o hinchadas al despertar? Las causas más comunes, como la artritis en las manos, qué alivia los dedos rígidos y cuándo ver al médico.
+blurb: Artritis en las manos, dedos rígidos y pulgar adolorido: qué observar y qué alivia.
+updated: 2026-12-09
+related: calor-o-frio-para-la-artritis, artritis-reumatoide
+@take
+- Las manos rígidas por la mañana son comunes. La artritis es una causa posible, y solo un médico puede decirle cuál es la suya.
+- La osteoartritis (artrosis) de la mano suele aparecer en la base del pulgar y en las articulaciones de los dedos. Esa rigidez casi siempre se va en menos de 30 minutos.
+- Primero calor, y luego abrir y cerrar los dedos despacio. A mucha gente eso le ayuda a arrancar el día.
+- El dolor en las articulaciones y el adormecimiento con hormigueo son problemas distintos. Cuénteselos los dos a su médico.
+- Rigidez que dura más de 30 minutos, articulaciones calientes o rojas, o las dos manos hinchadas a la vez: vale la pena una consulta.
+@lead
+Va a agarrar la cafetera y los dedos no cierran del todo. O empieza a abotonarse la camisa y la base del pulgar ya duele. Es una mañana cualquiera y aun así se siente como una pequeña ofensa. No se lo está imaginando, y hay buenas razones por las que pasa.
+@body
+## Cómo se sienten las manos rígidas {#sentir}
+
+Las manos trabajan todo el día, y la artritis puede aparecer en ellas como dolor, rigidez, hinchazón y menos fuerza para agarrar. La Arthritis Foundation explica que la osteoartritis de la mano suele aparecer en tres lugares: la base del pulgar, la articulación más cercana a la punta del dedo y la articulación del medio del dedo.[^2] Al principio el dolor va y viene, empeora con el uso y mejora con el descanso. Mucha gente dice que es peor por la mañana.[^2]
+
+Algunas personas notan bultitos duros. Los nódulos de Heberden salen en la articulación cerca de la punta del dedo, y los nódulos de Bouchard en la del medio. Otras oyen un chasquido o un roce al doblar un dedo.[^2]
+
+Los bultos, los chasquidos y los nudillos hinchados pueden asustar. También son muy conocidos por los médicos, y hay bastante que un médico puede hacer.
+
+## ¿Es artritis o es la edad? {#edad}
+
+Desde adentro no se puede saber. La edad sí aumenta la probabilidad de osteoartritis, pero el NIAMS (el instituto de salud de Estados Unidos para la artritis) dice que no es solo desgaste, y que no a todo el mundo le da.[^1] Según la Arthritis Foundation, cerca de la mitad de las mujeres y una cuarta parte de los hombres tendrán osteoartritis en las manos a los 85 años.[^2] Es tan común que es fácil restarle importancia. Por eso mismo conviene preguntar.
+
+Una pista es cuánto dura la rigidez. La de la osteoartritis casi siempre se va en menos de 30 minutos.[^1] La artritis reumatoide, que es autoinmune, suele causar rigidez de más de 30 minutos y tiende a afectar las mismas articulaciones en los dos lados del cuerpo.[^3][^4] Lea más en nuestra página sobre la [artritis reumatoide](artritis-reumatoide.html).
+
+Una pista no es un diagnóstico. El médico se basa en su historia, un examen y a veces radiografías.[^1]
+
+## ¿Duele, o se duerme y hormiguea? {#hormigueo}
+
+Son problemas distintos. El síndrome del túnel carpiano causa adormecimiento, hormigueo y a veces un dolor como corrientazo en la muñeca y en los dedos del lado del pulgar, y suele empeorar de noche. La artritis duele en las articulaciones mismas, con rigidez e hinchazón.[^5] Las dos cosas pueden pasar al mismo tiempo.[^5]
+
+Si el adormecimiento o el hormigueo se vuelven constantes, o lo despiertan de noche, dígaselo a su médico.
+
+## Qué alivia por la mañana {#alivio}
+
+El calor puede aliviar el dolor de las articulaciones por un rato. La Mayo Clinic menciona almohadillas eléctricas, baños y duchas calientes, y recomienda no usar la almohadilla más de 20 minutos seguidos para no quemarse la piel.[^6] La Arthritis Foundation incluye los ejercicios de manos y el calor o el frío entre las formas de aliviar la osteoartritis de la mano sin medicinas.[^2]
+
+Una forma fácil de empezar:
+
+1. Caliéntese las manos con agua tibia, o sostenga una taza caliente con las dos manos.
+2. Abra y cierre los dedos despacio, unas cuantas veces.
+3. Espere unos minutos antes de hacer algo que pida mucha fuerza, como abrir un frasco o un botón apretado.
+
+En [calor o frío para la artritis](calor-o-frio-para-la-artritis.html) le explicamos cuándo conviene cada uno.
+
+@faq
+Q: ¿Por qué tengo las manos tan rígidas por la mañana?
+A: Las articulaciones que pasan la noche quietas suelen estar más rígidas al despertar. La artritis es una causa común. Con la osteoartritis, la rigidez casi siempre se va en menos de 30 minutos. Si dura más, dígaselo a su médico.
+Q: ¿Cómo se siente la artritis en las manos?
+A: Dolor o rigidez en la base del pulgar o en las articulaciones de los dedos, muchas veces peor por la mañana. Algunas personas también tienen hinchazón, menos fuerza, un chasquido o bultitos duros en las articulaciones.
+Q: ¿Las manos rígidas al despertar siempre son artritis?
+A: No. La artritis es una causa, y el túnel carpiano y otros problemas también afectan las manos. Solo un médico puede decir cuál tiene usted.
+Q: ¿Cómo aflojo los dedos rígidos?
+A: Caliéntelos primero con agua tibia o una taza caliente, y luego abra y cierre las manos despacio. El calor puede aliviar el dolor por un rato. Use la almohadilla eléctrica 20 minutos como máximo.
+Q: ¿La artritis de las manos se quita?
+A: La osteoartritis es una condición de largo plazo y no tiene cura, pero el calor, los ejercicios de manos, cuidar las articulaciones y los tratamientos de su médico ayudan a controlar los síntomas.
+Q: ¿Por qué tengo los nudillos hinchados?
+A: La hinchazón puede venir con la artritis, y también tiene otras causas. Si se hinchan las dos manos a la vez, o una articulación está caliente y roja, llame a su médico.
+@refs
+NIAMS: Osteoarthritis (en inglés) | https://www.niams.nih.gov/health-topics/osteoarthritis
+Arthritis Foundation: Osteoarthritis of the hands (en inglés) | https://www.arthritis.org/diseases/more-about/osteoarthritis-of-the-hands
+NIAMS: Rheumatoid arthritis (en inglés) | https://www.niams.nih.gov/health-topics/rheumatoid-arthritis
+Arthritis Foundation: Is it rheumatoid arthritis or osteoarthritis? (en inglés) | https://www.arthritis.org/diseases/more-about/differences-between-rheumatoid-osteoarthritis
+Arthritis Foundation: Hand arthritis, carpal tunnel syndrome or both? (en inglés) | https://www.arthritis.org/diseases/more-about/arthritis-vs-carpal-tunnel
+Mayo Clinic: Arthritis pain, do's and don'ts (en inglés) | https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/arthritis/art-20046440

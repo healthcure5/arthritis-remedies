@@ -27,6 +27,11 @@ for f, d in urls:
 for u, p in extra:
     if os.path.exists(p) and 'noindex' not in open(p, encoding='utf-8').read(6000):
         out.append('  <url><loc>https://www.hingewellco.com/%s</loc><lastmod>%s</lastmod></url>' % (u, lastmod(p)))
+if os.path.isdir('es'):
+    for f in sorted(os.listdir('es')):
+        if f.endswith('.html'):
+            u = 'es/' if f == 'index.html' else 'es/' + f
+            out.append('  <url><loc>https://www.hingewellco.com/%s</loc><lastmod>%s</lastmod></url>' % (u, lastmod('es/' + f)))
 out.append('</urlset>')
 open('sitemap.xml','w').write('\n'.join(out)+'\n')
 print(len(out)-3, 'urls')
