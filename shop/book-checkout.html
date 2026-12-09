@@ -89,7 +89,7 @@ h1{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-size:clamp(30
 </div></div><div id="hw-wait" role="status" aria-live="polite"></div><div id="whop-checkout"></div></div><script>(function(){var w=document.getElementById('whop-wrap'),s=document.getElementById('hw-skel'),t=document.getElementById('hw-wait');if(!w||!s)return;
 var ua=navigator.userAgent,safari=/Safari\//.test(ua)&&!/Chrome|CriOS|Chromium|Edg|Android|FxiOS|Firefox/.test(ua);if(safari){var g=s.querySelector('.sk-g');if(g)g.remove()}
 var live=false,ht;function go(){if(live)return;live=true;w.classList.add('hw-live');setTimeout(function(){if(s.parentNode)s.remove()},700)}
-var cap=setTimeout(go,30000);window.hwReady=function(){clearTimeout(cap);setTimeout(go,2500)};
+var cap=setTimeout(go,40000);window.hwReady=function(){clearTimeout(cap);setTimeout(go,10000)};
 s.addEventListener('click',function(){if(live||!t)return;t.textContent='The secure form is almost ready. One moment.';t.classList.add('on');clearTimeout(ht);ht=setTimeout(function(){t.classList.remove('on')},2200)});})();</script>
 <p class="small">Backed by our 30-day money-back promise. Payments are handled securely by Whop. For general wellness, not medical advice. Check with your doctor before starting new exercises.</p>
 </div>

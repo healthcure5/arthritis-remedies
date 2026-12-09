@@ -105,7 +105,7 @@ def skeleton(p):
 SCRIPT = """<script>(function(){var w=document.getElementById('whop-wrap'),s=document.getElementById('hw-skel'),t=document.getElementById('hw-wait');if(!w||!s)return;
 var ua=navigator.userAgent,safari=/Safari\\//.test(ua)&&!/Chrome|CriOS|Chromium|Edg|Android|FxiOS|Firefox/.test(ua);if(safari){var g=s.querySelector('.sk-g');if(g)g.remove()}
 var live=false,ht;function go(){if(live)return;live=true;w.classList.add('hw-live');setTimeout(function(){if(s.parentNode)s.remove()},700)}
-var cap=setTimeout(go,30000);window.hwReady=function(){clearTimeout(cap);setTimeout(go,2500)};
+var cap=setTimeout(go,40000);window.hwReady=function(){clearTimeout(cap);setTimeout(go,10000)};
 s.addEventListener('click',function(){if(live||!t)return;t.textContent='The secure form is almost ready. One moment.';t.classList.add('on');clearTimeout(ht);ht=setTimeout(function(){t.classList.remove('on')},2200)});})();</script>"""
 
 
