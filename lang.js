@@ -96,6 +96,21 @@
     fetch('/lang/'+encodeURIComponent(code)+'.json?v=5').then(function(r){return r.ok?r.json():null}).then(function(m){if(m)lockLabels(m,code);startGoogle()}).catch(startGoogle);
     setTimeout(startGoogle,2500);
   }
-  function go(){build();translate()}
+  /* first visit: show the site in the visitor's own language if we offer it (they can switch back with the picker) */
+  function auto(){
+    try{ if(localStorage.getItem('hcLang')) return false; }catch(e){ return false; }
+    if(cur()!=='en') return false;
+    var codes=LANGS.map(function(l){return l[0]}), prefs=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'en']);
+    for(var i=0;i<prefs.length;i++){
+      var p=String(prefs[i]||'').toLowerCase(), pick=null;
+      if(p.indexOf('en')===0){ try{localStorage.setItem('hcLang','en')}catch(e){} return false; }
+      if(p.indexOf('zh')===0) pick=(/tw|hk|mo|hant/.test(p))?'zh-TW':'zh-CN';
+      else { var b=p.split('-')[0]; if(b==='fil') b='tl'; if(codes.indexOf(b)>-1) pick=b; }
+      if(pick){ setLang(pick); return true; }
+    }
+    try{localStorage.setItem('hcLang','en')}catch(e){}
+    return false;
+  }
+  function go(){ if(auto()) return; build();translate()}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
