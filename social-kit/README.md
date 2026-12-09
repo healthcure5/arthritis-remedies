@@ -34,3 +34,10 @@ Sites block fetches to hingewellco.com, so add a red button to the page with JS 
 
 ## Never
 Mention the old names or myhingecare.com. Use illustrated people images (chair-exercise, walk-together, warm-mug-hands). Post the same day twice.
+
+## Video posts (Mardochee, Dec 9)
+- Some days, not every day, a few posts can be short vertical videos (1080x1920) made with video.py: words appear in timed blocks over moving photos or stock clips, ending on a brand card. See days/vdemo/videos.json.
+- Clips must be beautiful, worth stopping the scroll for, and free for business use: Pixabay first (Pixabay Content License), Pexels or Mixkit also fine. No AI-generated, cartoon or iStock (paid, sponsored) clips. Never take clips from YouTube or other sites without a free license.
+- The workspace can't reach pixabay.com. What works in Mardochee's Chrome (tested Dec 9): a pixabay.com tab can read search pages; a hingewellco.com page can fetch cdn.pixabay.com video files (URL pattern cdn.pixabay.com/video/YYYY/MM/DD/ID-HASH_{tiny,small,medium,large}.mp4, same path as the _tiny.jpg thumbnail). GitHub's upload page (signed in as healthcure5) can receive them by postMessage when it opens the hingewellco.com page itself (button click). Pixabay and GitHub pages can't talk to each other directly.
+- Open problem: the GitHub web upload stalled on Dec 9 (stuck at "Uploading 1 of 19") while Chrome was very slow. Until a reliable route is found, Mardochee can download chosen clips and attach them in chat; put them in clips/ (re-encoded short and small) and use "clip" in videos.json.
+- Candidate clips picked Dec 9 (Pixabay IDs): 285759 coffee steam sunrise, 153821 mountain sunrise, 205422 sunrise mountain village, 78735 woman with hot mug, 270538 senior couple travel, 243647 couple together, 6096 park couple walking, 44096 senior adult, 349995 tai chi, 217105 rain on window, 133333 autumn road walk, 170258 woman at sunset coast, 44289 sunset beach, 139364 beach sunrise, 106674 cabin fireplace, 34971 tea making, 11596 cooking garlic, 282995 hiking trail, 108179 forest path. Check each one by eye before use.
