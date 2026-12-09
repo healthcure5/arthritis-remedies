@@ -38,7 +38,7 @@ css += """
 /* open: a normal part of the page, so the page itself scrolls (phones won't scroll a box around Whop's frame) */
 .hwq-sheet.on{position:relative;height:auto;min-height:100vh;overflow:visible;z-index:1;opacity:1;pointer-events:auto;animation:hwqin .25s ease}
 html.hwq-open body>:not(.hwq-sheet.on){display:none!important}
-html.hwq-open,html.hwq-open body{overflow-x:hidden}
+html.hwq-open body{overflow-x:clip}
 @keyframes hwqin{from{opacity:0}to{opacity:1}}
 .hwq-top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e8e0d0;display:flex;align-items:center;justify-content:space-between;padding:8px 12px 8px 18px}
 .hwq-top span{display:inline-flex;align-items:center;gap:10px;color:#0B3B44;font:700 20px/1 "Plus Jakarta Sans",Inter,system-ui,sans-serif}
@@ -86,6 +86,6 @@ for f in ["book.html", "course-info.html", "club.html", "personal-plan.html", "i
     p = ROOT / f
     h = p.read_text()
     if "hw-quick-checkout.js" not in h:
-        h = h.replace("</body>", '<script src="/hw-quick-checkout.js?v=3" defer></script>\n</body>', 1)
+        h = h.replace("</body>", '<script src="/hw-quick-checkout.js?v=4" defer></script>\n</body>', 1)
         p.write_text(h)
         print("added to", f)
