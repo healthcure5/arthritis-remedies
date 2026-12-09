@@ -1,0 +1,26 @@
+# Hingewell Co daily social kit
+
+Used by the daily posting task. The rules (voice, mix, value ladder) are in the claude.ai project doc `claude/daily-posting-playbook.md`.
+
+## Make a day
+1. `days/dMMDD/posts.json`: 10 posts. Fields: id, time ("8:00 AM"), page (site page, or "" for no link), photo (file in `lib/`), pos, tag, headline (`<em>` for the teal words), sub, source, text (FB/IG body, ends with a lead-in line for the link), x (short, under 255 chars before the link), tags (IG hashtags), pin_title, pin_desc. Copy `days/d1209/posts.json` as the model.
+2. `python3 render.py dMMDD` makes `days/dMMDD/img/NN-ig.jpg` (1080x1350), `NN-pin.jpg` (1000x1500) and `NN-x.jpg` (1600x900).
+3. Copy the images to `/social/YYYY-MM-DD/` in the site repo, add `send.html` (copy from `/social/2026-12-09/send.html`), commit, push, wait about a minute for GitHub Pages.
+
+## Times (ET, browser time)
+8:00, 9:30, 11:00 AM, 12:30, 2:00, 3:30, 5:00, 6:30, 8:00, 9:00 PM. Friday: finish before sundown (about 4:00 PM in winter), so squeeze the 10 between 7:00 AM and 4:00 PM. No posts on Saturday.
+
+## Links
+`https://www.hingewellco.com/PAGE?utm_source=facebook|x|pinterest|youtube&utm_medium=post|pin&utm_campaign=dMMDD_NN`. Instagram gets "Link in bio: hingewellco.com" plus hashtags instead.
+
+## Getting images into the composers (Chrome)
+Sites block fetches to hingewellco.com, so add a red button to the page with JS whose onclick runs `window.open('https://www.hingewellco.com/social/DATE/send.html?f=01-ig.jpg,02-ig.jpg,...')`, plus a `message` listener that stores `e.data.files` (name and buf). Click the button with a real click (popups need a gesture). Then either set the files on the file input with DataTransfer and dispatch `change`, or override `HTMLInputElement.prototype.click` so the site's own "add photo" click receives the file.
+
+## Platform notes
+- Pinterest: ca.pinterest.com/pin-creation-tool/. Set the image on `input[type=file]`, type title, description, link, turn on "Publish at a later date", pick the time from the list (`button` whose text is "08:00 AM"), Schedule, confirm. Check the toast "Scheduled for Dec N at ...".
+- X: open composer with the sidebar Post button (no page reload), set image on `[role=dialog] input[data-testid=fileInput]`, paste text with a ClipboardEvent on `[data-testid=tweetTextarea_0]`, click `[data-testid=scheduleOption]`, set the 6 selects (month, day, year, hour, minute, am/pm) with the native value setter plus `change`, click `[data-testid=scheduledConfirmationPrimaryAction]`, wait until `[data-testid=tweetButton]` is enabled, click it. Wait for the selects to appear before setting them.
+- Facebook + Instagram: business.facebook.com composer. "Add photo/video" (file input via the click override), tick "Customize post for Facebook and Instagram", paste FB text into the editor, click the Instagram tab (role=tab), paste IG text, tick "Set date and time". Focus each `input[placeholder="mm/dd/yyyy"]` with JS, then keyboard: ctrl+a, type 12/09/2026, Tab, hour, Tab, minutes, Tab, A or P. Click Schedule, then "Maybe later" on the boost box.
+- YouTube Posts: channel Posts tab composer. Paste text into `#contenteditable-root`, Image > "select from your computer", Post dropdown > Schedule post, pick time from `tp-yt-paper-item` (text uses a narrow space before AM/PM). The channel needs phone verification (youtube.com/verify) to get past the daily post limit and to make links clickable.
+
+## Never
+Mention the old names or myhingecare.com. Use illustrated people images (chair-exercise, walk-together, warm-mug-hands). Post the same day twice.
