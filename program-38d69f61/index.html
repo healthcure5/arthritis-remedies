@@ -964,11 +964,7 @@ function todayStep(){const nx=nextId();const l=nx?(nx==='welcome'?D.welcome:LS[n
 const QUOTES=[];D.weeks.forEach(w=>w.lessons.forEach(l=>QUOTES.push(l.open)));
 function foot(){
   const f=document.getElementById('plum');const t=todayStep();const q=QUOTES[(new Date().getDate()+doneCount())%QUOTES.length];
-  f.innerHTML=`<div class="wrap"><p class="quote">${esc(q)}</p>
-  <div class="today"><b>Today's small step</b><p class="what">${t.txt?esc(t.txt):"Today's step is done. Well done."}</p>
-  ${t.txt?`<button class="btn light" id="fdone" type="button">✓ Done for today</button>`:''}</div>
-  <p>Days you've shown up so far: <b style="color:#fff">${daysShown()}</b>. Missed a day? Nothing is lost. Just pick up where you left off.</p>
-  <p class="fine"><span class="fdisc">${esc(D.disclaimer)}<br></span>Questions? Email <a href="mailto:arthritis@hingewellco.com">arthritis@hingewellco.com</a>. © Hingewell Co.</p></div>`;
+  f.innerHTML=`<div class="wrap"><p class="fine">Questions? Email <a href="mailto:arthritis@hingewellco.com">arthritis@hingewellco.com</a>. A real person writes back. © Hingewell Co.</p></div>`;
   const b=document.getElementById('fdone');if(b)b.onclick=()=>{S.days[t.w.n+'-'+t.i]=true;mark();erupt(b);toast('Step done. That counts.');foot();checkBadges();if(app.querySelector('.today-card'))setTimeout(home,800);};
 }
 function todayCard(){
@@ -1108,7 +1104,7 @@ function lesson(id){
   h+=`<p class="crumb">${crumb}</p>${sizer()}<h1>${esc(l.title)}</h1>
   <div class="read"><button class="btn ghost" id="readBtn" type="button">▶ Read this to me</button></div>
   <div id="ltext"><p class="open">${esc(l.open)}</p><div class="body">${md(l.body)}</div>
-  ${D.ver[id]&&S.track?`<div class="ver"><b>Your version (${esc(D.tracks[S.track].name)})</b>${esc(D.ver[id][S.track])}</div>`:(D.ver[id]?`<div class="ver"><b>Your version</b>Take the 2-minute starting check and this box will show the right amount for you.</div>`:'')}
+  ${D.ver[id]&&S.track?`<div class="ver"><b>Your version (${esc(D.tracks[S.track].name)})</b>${esc(D.ver[id][S.track])}</div>`:''}
   ${D.tnote&&D.tnote[id]&&S.type&&D.tnote[id][S.type]?`<div class="ver"><b>For your kind of arthritis</b>${esc(D.tnote[id][S.type])}</div>`:''}
   <div class="try"><b>Try this today</b>${esc(l.try)}</div></div>
   ${RMAP[id]?`<div class="nav2" style="margin-top:0"><button class="btn ghost" data-rt="${RMAP[id]}" type="button">▶ Do it with me: ${esc(D.routines.find(r=>r.id===RMAP[id]).name)}</button></div>`:''}`;
@@ -2160,5 +2156,5 @@ let tq=0;new MutationObserver(()=>{if(tq)return;tq=requestAnimationFrame(()=>{tq
 const m=location.hash.match(/^#\/l\/([\w-]+)/);if(m)setTimeout(()=>post(m[1]),600);setTimeout(fixHome,800);
 })();
 </script>
-</body>
+<style id="phonebar-dec9">@media(max-width:520px){#gbar .gmenu{font-size:0!important;padding:0 12px!important;min-width:48px;justify-content:center}#gbar .gmenu::before{content:"\2630";font-size:1.5rem;line-height:1}#gbar .wt{padding-left:7px!important;padding-right:7px!important;font-size:.84rem!important}#gbar .wt[aria-current=page]::after{left:7px;right:7px}#gbar .gtabs{padding-right:4px;-webkit-mask-image:none;mask-image:none}}@media(max-width:400px){#gbar .gbrand{display:none!important}}</style></body>
 </html>
