@@ -14,16 +14,16 @@ h1{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-size:clamp(28
 .small{font-size:16px;color:#5b6660}
 .alt{display:inline-block;margin:2px 0 0;color:#1E6670;font-weight:600}
 #whop-checkout{margin-top:20px;min-height:460px}
-</style></head><body>
+</style><link rel="preconnect" href="https://cdn.whop.com" crossorigin><link rel="preconnect" href="https://whop.com" crossorigin><link rel="preconnect" href="https://api.whop.com" crossorigin><link rel="preconnect" href="https://challenges.cloudflare.com" crossorigin><link rel="preload" as="script" href="https://cdn.whop.com/elements/amber/elements.js"><style id="hw-load-css">#whop-wrap{position:relative;margin-top:20px}#whop-wrap #whop-checkout{margin-top:0}.hw-load{position:absolute;inset:0;z-index:2;background:#FAFAF7;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:70px;gap:16px;transition:opacity .35s}.hw-load.gone{opacity:0;pointer-events:none}.hw-spin{width:42px;height:42px;border-radius:50%;border:4px solid #d8e6e3;border-top-color:#1E6670;animation:hwspin 1s linear infinite}.hw-ring{position:relative;width:64px;height:64px}.hw-ring .hw-spin{position:absolute;inset:0;width:auto;height:auto}.hw-logo{position:absolute;inset:14px;width:36px;height:36px;animation:hwpulse 1.6s ease-in-out infinite}@keyframes hwpulse{50%{transform:scale(.86);opacity:.75}}@media(prefers-reduced-motion:reduce){.hw-logo{animation:none}}.hw-load p{margin:0;font-size:18px;color:#3d4a48;text-align:center}@keyframes hwspin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.hw-spin{animation:none}}.hw-get{margin:18px 0 0;padding-left:22px}.hw-get li{margin:6px 0}</style></head><body>
 <div class="top"><a href="/" style="display:inline-flex;align-items:center;gap:10px;color:#0B3B44"><img src="/brand/hinge-care-logo-teal.svg" alt="" width="40" height="31">Hingewell</a></div>
 <div class="w">
 <h1>Join the Club, $90 a year</h1>
 <p>The same Club, paid once a year. One focus a month: a Sunday email with the week's routine, a recipe, a small weekend challenge and one study explained in plain words, plus your members' library and Ask Hingewell. Two months free compared with monthly. We email you before it renews.</p>
 <p><a class="alt" href="club-checkout.html">Rather pay monthly? Join for $9 a month &rarr;</a></p>
-<div id="whop-checkout"></div>
+<div id="whop-wrap"><div class="hw-load" id="hw-load" role="status" aria-live="polite"><div class="hw-ring" aria-hidden="true"><div class="hw-spin"></div><img class="hw-logo" src="/brand/hinge-care-icon-teal.svg?v=5" alt=""></div><p>Getting your secure checkout ready&hellip;</p></div><div id="whop-checkout"></div></div>
 <p class="small">Payments are handled securely by Whop. For general wellness, not medical advice. Check with your doctor before starting new exercises.</p>
 </div>
-<script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
+<script>(function(){var box=document.getElementById('whop-checkout'),ld=document.getElementById('hw-load');if(!box||!ld)return;function done(){ld.classList.add('gone');setTimeout(function(){ld.remove()},400)}var t=setTimeout(done,15000);new MutationObserver(function(m,o){var f=box.querySelector('iframe');if(f){o.disconnect();f.addEventListener('load',function(){clearTimeout(t);setTimeout(done,900)});}}).observe(box,{childList:true,subtree:true});})();</script><script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
 <script type="module">
   const el = window.WhopElements().checkout.create({
     plan: "plan_JNuRup920lPGC",
