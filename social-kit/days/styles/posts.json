@@ -1,0 +1,323 @@
+[
+ {
+  "theme": "navy",
+  "type": "modern",
+  "layout": "classic",
+  "photo": "px-airport.jpg",
+  "tag": "Holiday travel",
+  "headline": "Long flight? <em>Stand up every hour.</em>",
+  "sub": "Joints stiffen when they sit still. A short walk down the aisle helps.",
+  "id": "01"
+ },
+ {
+  "theme": "plum",
+  "type": "slab",
+  "layout": "stat",
+  "photo": "px-couple-3687274.jpg",
+  "big": "53M",
+  "tag": "By the numbers",
+  "headline": "US adults live with arthritis.",
+  "sub": "You're far from the only one figuring this out.",
+  "source": "Source: CDC",
+  "id": "02"
+ },
+ {
+  "theme": "terracotta",
+  "type": "editorial",
+  "layout": "zoom",
+  "photo": "hands.jpg",
+  "zoom": {
+   "x": 50,
+   "y": 50,
+   "scale": 2.3
+  },
+  "tag": "Hand tip",
+  "headline": "Look at <em>the knuckles.</em>",
+  "sub": "Morning swelling that eases in 30 minutes is common. Longer is worth a doctor's look.",
+  "id": "03"
+ },
+ {
+  "theme": "sky",
+  "type": "round",
+  "layout": "compare",
+  "photo": "px-pan.jpg",
+  "photo2": "px-jar.jpg",
+  "label1": "Heavy pan",
+  "label2": "Light jar",
+  "tag": "Kitchen swaps",
+  "headline": "Lighter tools, <em>easier hands.</em>",
+  "sub": "Weight matters more than you think when fingers are stiff.",
+  "id": "04"
+ },
+ {
+  "theme": "sunrise",
+  "type": "classic",
+  "layout": "full",
+  "photo": "sunrise-hills.jpg",
+  "tag": "Good morning",
+  "headline": "Five slow minutes <em>before you stand.</em>",
+  "sub": "Point and flex your feet, open and close your hands, then sit up.",
+  "id": "05"
+ },
+ {
+  "theme": "charcoal",
+  "type": "heavy",
+  "layout": "myth",
+  "photo": "px-veg.jpg",
+  "tag": "Myth check",
+  "myth": "Cracking joints causes arthritis",
+  "headline": "Studies haven't found <em>a link.</em>",
+  "sub": "Pain or swelling with the crack is a different story, worth a check.",
+  "source": "Source: Harvard Health",
+  "id": "06"
+ },
+ {
+  "theme": "lavender",
+  "type": "bookish",
+  "layout": "layered",
+  "photo": "px-booktea.jpg",
+  "photo2": "cover-habits.jpg",
+  "tag": "Free book",
+  "headline": "7 habits that keep <em>joints stiff.</em>",
+  "sub": "And an easy swap for each one. Free, by email.",
+  "id": "07"
+ },
+ {
+  "theme": "mustard",
+  "type": "geo",
+  "layout": "classic",
+  "photo": "px-shop.jpg",
+  "tag": "Shopping",
+  "headline": "Skip the <em>copper bracelet.</em>",
+  "sub": "Trials found no real difference. Spend it on good shoes instead.",
+  "id": "08"
+ },
+ {
+  "theme": "rose",
+  "type": "poster",
+  "layout": "stat",
+  "photo": "px-bench.jpg",
+  "big": "30 min",
+  "tag": "Rule of thumb",
+  "headline": "or less of morning stiffness is typical of osteoarthritis.",
+  "sub": "Longer than an hour is worth telling your doctor.",
+  "source": "Source: Arthritis Foundation",
+  "id": "09"
+ },
+ {
+  "theme": "ocean",
+  "type": "human",
+  "layout": "zoom",
+  "photo": "px-stairs.jpg",
+  "zoom": {
+   "x": 55,
+   "y": 45,
+   "scale": 2.2
+  },
+  "tag": "Stairs",
+  "headline": "The rail is <em>your friend.</em>",
+  "sub": "Hold it on the side of your sorer knee going down.",
+  "id": "10"
+ },
+ {
+  "theme": "sage",
+  "type": "modern",
+  "layout": "compare",
+  "photo": "px-road.jpg",
+  "photo2": "walk.jpg",
+  "label1": "Hills",
+  "label2": "Flat path",
+  "tag": "Walking",
+  "headline": "Start flat, <em>then build.</em>",
+  "sub": "Ten minutes on level ground beats an hour you can't repeat.",
+  "id": "11"
+ },
+ {
+  "theme": "midnight",
+  "type": "editorial",
+  "layout": "classic",
+  "photo": "px-bed.jpg",
+  "tag": "Tonight",
+  "headline": "Warm shower, <em>then bed.</em>",
+  "sub": "Loose muscles going in often mean a less stiff morning.",
+  "id": "12"
+ },
+ {
+  "theme": "paper",
+  "type": "poster",
+  "layout": "myth",
+  "photo": "px-rain.jpg",
+  "tag": "Myth check",
+  "myth": "Rain makes arthritis worse",
+  "headline": "It's mostly <em>air pressure.</em>",
+  "sub": "Damp, low-pressure days were linked to more pain than cold ones.",
+  "source": "Source: npj Digital Medicine, 2019",
+  "id": "13"
+ },
+ {
+  "theme": "forest",
+  "type": "slab",
+  "layout": "full",
+  "photo": "px-couple-6962202.jpg",
+  "tag": "Hello",
+  "headline": "Glad you're <em>here.</em>",
+  "sub": "Clear, honest help for living with arthritis. That's Hingewell Co.",
+  "id": "14"
+ },
+ {
+  "theme": "berry",
+  "type": "poster",
+  "layout": "words",
+  "tag": "Remember",
+  "headline": "Motion is <em>lotion.</em>",
+  "sub": "Gentle movement helps joints stay comfortable. Small and often beats big and rare.",
+  "id": "15"
+ },
+ {
+  "theme": "olive",
+  "type": "editorial",
+  "layout": "arch",
+  "photo": "px-mug.jpg",
+  "tag": "Evening",
+  "headline": "Wind down <em>warm.</em>",
+  "sub": "A warm drink and loose hands before bed set up tomorrow morning.",
+  "id": "16"
+ },
+ {
+  "theme": "clay",
+  "type": "slab",
+  "layout": "steps",
+  "photo": "px-jar.jpg",
+  "tag": "Kitchen",
+  "headline": "Three easy <em>jar tricks</em>",
+  "steps": [
+   "Rubber glove for grip",
+   "Run warm water over the lid",
+   "Tap the edge, then twist"
+  ],
+  "id": "17"
+ },
+ {
+  "theme": "slate",
+  "type": "heavy",
+  "layout": "duotone",
+  "photo": "walk.jpg",
+  "tag": "Today",
+  "headline": "Ten minutes <em>still counts.</em>",
+  "sub": "A short walk you repeat beats a long one you dread.",
+  "id": "18"
+ },
+ {
+  "theme": "peach",
+  "type": "round",
+  "layout": "bubble",
+  "photo": "px-coffee-1850612.jpg",
+  "tag": "Your turn",
+  "headline": "What's the first thing that <em>helps your mornings?</em>",
+  "sub": "Tell us in the comments. Someone reading needs your answer.",
+  "id": "19"
+ },
+ {
+  "theme": "mint",
+  "type": "geo",
+  "layout": "strip",
+  "photos": [
+   "px-veg.jpg",
+   "bowl.jpg",
+   "px-pan.jpg"
+  ],
+  "tag": "On the plate",
+  "headline": "Color on the plate, <em>most days.</em>",
+  "sub": "Vegetables, fish and olive oil show up again and again in joint-friendly eating.",
+  "id": "20"
+ },
+ {
+  "theme": "wine",
+  "type": "bookish",
+  "layout": "words",
+  "tag": "Worth knowing",
+  "headline": "Rest is part of <em>the plan.</em>",
+  "sub": "Pacing a busy day is a skill, and it protects tomorrow.",
+  "id": "21"
+ },
+ {
+  "theme": "denim",
+  "type": "human",
+  "layout": "classic",
+  "photo": "px-phone.jpg",
+  "tag": "Phone hands",
+  "headline": "Let your voice <em>do the typing.</em>",
+  "sub": "Voice-to-text gives sore thumbs a break on long messages.",
+  "id": "22"
+ },
+ {
+  "theme": "sand",
+  "type": "classic",
+  "layout": "arch",
+  "photo": "chair.jpg",
+  "tag": "Sitting",
+  "headline": "Stand up <em>every half hour.</em>",
+  "sub": "Joints stiffen when they stay still. A minute on your feet is enough.",
+  "id": "23"
+ },
+ {
+  "theme": "butter",
+  "type": "poster",
+  "layout": "stat",
+  "photo": "px-woman-823560.jpg",
+  "big": "1 in 4",
+  "tag": "By the numbers",
+  "headline": "adults with arthritis report severe joint pain.",
+  "sub": "If that's you, you have plenty of company.",
+  "source": "Source: CDC",
+  "id": "24"
+ },
+ {
+  "theme": "blush",
+  "type": "round",
+  "layout": "steps",
+  "photo": "px-bed.jpg",
+  "tag": "Before you get up",
+  "headline": "A slow start, <em>in bed</em>",
+  "steps": [
+   "Point and flex your feet",
+   "Open and close your hands",
+   "Roll to your side, then sit"
+  ],
+  "id": "25"
+ },
+ {
+  "theme": "espresso",
+  "type": "editorial",
+  "layout": "duotone",
+  "photo": "px-booktea.jpg",
+  "tag": "Free book",
+  "headline": "7 habits that keep <em>joints stiff.</em>",
+  "sub": "Free, by email, from Hingewell Co.",
+  "id": "26"
+ },
+ {
+  "theme": "pine",
+  "type": "human",
+  "layout": "bubble",
+  "photo": "px-bench.jpg",
+  "tag": "Question",
+  "headline": "Who taught you <em>your best trick?</em>",
+  "sub": "A parent, a nurse, a neighbor? Share it below.",
+  "id": "27"
+ },
+ {
+  "theme": "aubergine",
+  "type": "heavy",
+  "layout": "strip",
+  "photos": [
+   "px-tree.jpg",
+   "px-tree2.jpg",
+   "px-stocking.jpg"
+  ],
+  "tag": "Holidays",
+  "headline": "Wrap a few gifts <em>a day.</em>",
+  "sub": "Spreading the job out is kinder to hands than one long night.",
+  "id": "28"
+ }
+]
