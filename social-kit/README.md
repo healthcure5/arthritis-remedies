@@ -2,6 +2,11 @@
 
 Used by the daily posting task. The rules (voice, mix, value ladder) are in the claude.ai project doc `claude/daily-posting-playbook.md`.
 
+## Design variety (Mardochee, Dec 9)
+Use the graphic-designing skill every day. Mix the layouts: no more than 3 posts of the same layout in a day, and change the accent color from post to post. Keep the same font family (Inter / Inter Display) so the brand stays recognizable.
+Layouts in render.py: classic, full, stat, zoom (magnified circle pointing at a detail), compare (two photos with labels), myth (struck-through myth, then the fact), layered (second photo as a framed card on top). Extras: "badge", "accent" (teal, amber, coral, sage), "photo2". See days/demo/posts.json for one of each.
+Combining photos is welcome when it makes the point clearer (a zoomed detail, side-by-side, a photo card on a scene). Keep it honest: never fake a result, a before/after or a study. New layouts can be added to render.py if a post needs one.
+
 ## Make a day
 1. `days/dMMDD/posts.json`: 10 posts. Fields: id, time ("8:00 AM"), page (site page, or "" for no link), photo (file in `lib/`), pos, tag, headline (`<em>` for the teal words), sub, source, text (FB/IG body, ends with a lead-in line for the link), x (short, under 255 chars before the link), tags (IG hashtags), pin_title, pin_desc. Copy `days/d1209/posts.json` as the model.
 2. `python3 render.py dMMDD` makes `days/dMMDD/img/NN-ig.jpg` (1080x1350), `NN-pin.jpg` (1000x1500) and `NN-x.jpg` (1600x900).

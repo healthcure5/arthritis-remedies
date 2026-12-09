@@ -1,51 +1,202 @@
+"""Hingewell Co social image renderer.
+
+Usage: python3 render.py dMMDD [ids...]
+Reads days/dMMDD/posts.json and writes days/dMMDD/img/NN-{ig,pin,x}.jpg
+
+Each post may set "layout" (default "classic"). Layouts:
+  classic  photo on top (left on X), cream panel with tag, headline, sub, source
+  full     photo fills the frame, dark fade, white text over it
+  stat     solid brand color, giant number ("big"), photo in a circle
+  zoom     big photo plus a magnified circle of one detail ("zoom": {"x":60,"y":40,"scale":2.6})
+           joined by a line, to point at the thing that matters
+  compare  two photos side by side ("photo2"), with "label1" and "label2" chips
+  myth     "Myth" line struck through ("myth"), then the fact ("headline"), photo strip
+  layered  main photo with a second photo ("photo2") as a framed card on top
+Optional on any post: "accent" one of teal, amber, coral, sage (default teal),
+"photo2", "pos2", "badge" (short text in a round sticker).
+All photos come from lib/. Keep them real photos of real people or things.
+"""
 import json, sys, os, base64, html
 from playwright.sync_api import sync_playwright
-import os
-KIT=os.path.dirname(os.path.abspath(__file__))
 
+KIT = os.path.dirname(os.path.abspath(__file__))
 day = sys.argv[1]
-D = os.path.join(KIT,'days',day)
+D = os.path.join(KIT, 'days', day)
 posts = json.load(open(f'{D}/posts.json'))
-icon = open(os.path.join(KIT,'icon.svg')).read()
+ICON = open(os.path.join(KIT, 'icon.svg')).read()
 
-def b64(p):
-    return 'data:image/jpeg;base64,' + base64.b64encode(open(p, 'rb').read()).decode()
+ACCENTS = {'teal': '#2E8079', 'amber': '#E3A33B', 'coral': '#D9694F', 'sage': '#6E9B6A'}
+GREEN = '#1E4A44'; DARK = '#16302B'; CREAM = '#F6F0E6'
+SIZES = {'ig': (1080, 1350), 'pin': (1000, 1500), 'x': (1600, 900)}
+_cache = {}
 
-CSS = """
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter','DM Sans',sans-serif;background:#F6F0E6;color:#16302B}
-.c{width:%(w)spx;height:%(h)spx;position:relative;overflow:hidden;background:#F6F0E6;display:flex;%(dir)s}
-.ph{%(phs)s;background-size:cover;background-position:center;position:relative}
-.tx{flex:1;display:flex;flex-direction:column;padding:%(pad)spx;position:relative}
-.tag{position:absolute;top:-%(tagoff)spx;left:%(pad)spx;background:#1E4A44;color:#fff;font-weight:800;letter-spacing:.12em;font-size:%(tag)spx;padding:.55em 1.1em;border-radius:999px}
-.xtag{position:static;display:inline-block;align-self:flex-start;margin-bottom:28px}
-h1{font-family:'Inter Display','Inter',sans-serif;font-weight:800;font-size:%(h1)spx;line-height:1.02;letter-spacing:-.035em;margin-top:%(h1top)spx}
-h1 em{font-style:normal;color:#2E8079}
-.big{font-family:'Inter Display','Inter',sans-serif;font-weight:800;font-size:%(big)spx;line-height:.9;letter-spacing:-.04em;color:#2E8079;margin-top:%(h1top)spx}
-.sub{font-size:%(sub)spx;line-height:1.35;color:#3D4B47;margin-top:%(subtop)spx}
-.src{font-size:%(src)spx;color:#7A8582;margin-top:18px}
-.ft{margin-top:auto;border-top:2px solid #DCD3C5;padding-top:%(ftpad)spx;display:flex;align-items:center;justify-content:space-between}
-.br{display:flex;align-items:center;gap:14px;font-weight:800;font-size:%(br)spx;color:#16302B;letter-spacing:-.02em}
-.br svg{width:%(ic)spx;height:%(ic)spx}
-.url{font-weight:700;font-size:%(url)spx;color:#1E4A44}
+def img(name):
+    if name not in _cache:
+        p = os.path.join(KIT, 'lib', name)
+        ext = 'png' if name.lower().endswith('png') else 'jpeg'
+        _cache[name] = f'data:image/{ext};base64,' + base64.b64encode(open(p, 'rb').read()).decode()
+    return _cache[name]
+
+def esc(s): return html.escape(s or '')
+
+def base_css(w, h, acc, k):
+    return f"""
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{width:{w}px;height:{h}px;overflow:hidden;font-family:'Inter',sans-serif;color:{DARK};background:{CREAM}}}
+.c{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}
+.bg{{position:absolute;background-size:cover;background-position:center}}
+.tag{{display:inline-block;align-self:flex-start;width:fit-content;background:{GREEN};color:#fff;font-weight:800;letter-spacing:.12em;font-size:{22*k:.0f}px;padding:.55em 1.1em;border-radius:999px;text-transform:uppercase}}
+.tag.light{{background:#fff;color:{GREEN}}}
+h1{{font-family:'Inter Display','Inter',sans-serif;font-weight:800;line-height:1.03;letter-spacing:-.035em}}
+h1 em{{font-style:normal;color:{acc}}}
+.sub{{line-height:1.38;color:#3D4B47}}
+.src{{color:#7A8582;margin-top:{16*k:.0f}px;font-size:{21*k:.0f}px}}
+.ft{{display:flex;align-items:center;justify-content:space-between}}
+.br{{display:flex;align-items:center;gap:{12*k:.0f}px;font-weight:800;font-size:{32*k:.0f}px;letter-spacing:-.02em}}
+.br svg{{width:{44*k:.0f}px;height:{44*k:.0f}px}}
+.url{{font-weight:700;font-size:{27*k:.0f}px}}
+.badge{{position:absolute;width:{190*k:.0f}px;height:{190*k:.0f}px;border-radius:50%;background:{acc};color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:{30*k:.0f}px;line-height:1.05;padding:{18*k:.0f}px;transform:rotate(-8deg);box-shadow:0 {10*k:.0f}px {30*k:.0f}px rgba(0,0,0,.25)}}
 """
 
-SIZES = {
- 'ig':  dict(w=1080,h=1350,dir='flex-direction:column',phs='height:700px',pad=64,tagoff=24,tag=22,h1=84,h1top=40,big=200,sub=34,subtop=22,src=22,ftpad=30,br=34,ic=46,url=28),
- 'pin': dict(w=1000,h=1500,dir='flex-direction:column',phs='height:820px',pad=60,tagoff=24,tag=22,h1=82,h1top=42,big=200,sub=34,subtop=22,src=22,ftpad=30,br=34,ic=46,url=28),
- 'x':   dict(w=1600,h=900,dir='flex-direction:row',phs='width:760px;height:900px',pad=64,tagoff=0,tag=22,h1=80,h1top=0,big=190,sub=34,subtop=24,src=22,ftpad=28,br=34,ic=46,url=28),
-}
+def footer(k, light=False):
+    col = '#fff' if light else DARK
+    url = '#fff' if light else GREEN
+    line = 'rgba(255,255,255,.35)' if light else '#DCD3C5'
+    icon = ICON.replace('#2F4F36', '#2F4F36') if not light else ICON
+    return f'<div class="ft" style="border-top:2px solid {line};padding-top:{26*k:.0f}px;color:{col}"><div class="br">{icon}<span>Hingewell Co</span></div><div class="url" style="color:{url}">hingewellco.com</div></div>'
+
+def textblock(p, k, hsize, light=False, tagcls='tag'):
+    subc = 'rgba(255,255,255,.88)' if light else '#3D4B47'
+    srcc = 'rgba(255,255,255,.65)' if light else '#7A8582'
+    big = f'<div style="font-family:Inter Display,Inter;font-weight:800;font-size:{hsize*2.3:.0f}px;line-height:.9;letter-spacing:-.04em;color:var(--acc);margin-top:{24*k:.0f}px">{p["big"]}</div>' if p.get('big') else ''
+    hs = hsize * (0.72 if p.get('big') else 1)
+    src = f'<div class="src" style="color:{srcc}">{esc(p.get("source"))}</div>' if p.get('source') else ''
+    return (f'<span class="{tagcls}">{esc(p.get("tag"))}</span>{big}'
+            f'<h1 style="font-size:{hs:.0f}px;margin-top:{(16 if big else 30)*k:.0f}px">{p["headline"]}</h1>'
+            f'<div class="sub" style="font-size:{33*k:.0f}px;margin-top:{20*k:.0f}px;color:{subc}">{esc(p.get("sub"))}</div>{src}')
+
+def badge(p, k, style):
+    return f'<div class="badge" style="{style}">{esc(p["badge"])}</div>' if p.get('badge') else ''
+
+# ---------- layouts ----------
+def L_classic(p, w, h, k, land):
+    if land:
+        ph = f'<div class="bg" style="left:0;top:0;width:{w*0.47:.0f}px;height:{h}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+        tx = f'<div style="position:absolute;left:{w*0.47:.0f}px;top:0;right:0;bottom:0;padding:{60*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,78*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+        return ph + tx + badge(p, k, f'left:{w*0.47-110*k:.0f}px;top:{40*k:.0f}px')
+    phh = h * (0.52 if h / w < 1.3 else 0.55)
+    ph = f'<div class="bg" style="left:0;top:0;width:{w}px;height:{phh:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+    tx = f'<div style="position:absolute;left:0;right:0;top:{phh-24*k:.0f}px;bottom:0;padding:0 {62*k:.0f}px {50*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,82*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+    return ph + tx + badge(p, k, f'right:{50*k:.0f}px;top:{phh-150*k:.0f}px')
+
+def L_full(p, w, h, k, land):
+    ph = f'<div class="bg" style="inset:0;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+    if land:
+        shade = f'<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,34,31,.92) 0%,rgba(14,34,31,.75) 42%,rgba(14,34,31,0) 75%)"></div>'
+        tx = f'<div style="position:absolute;left:0;top:0;bottom:0;width:{w*0.55:.0f}px;padding:{60*k:.0f}px;display:flex;flex-direction:column;color:#fff">{textblock(p,k,80*k,True,"tag light")}<div style="margin-top:auto">{footer(k,True)}</div></div>'
+    else:
+        shade = f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,31,0) 25%,rgba(14,34,31,.6) 50%,rgba(14,34,31,.94) 78%)"></div>'
+        tx = f'<div style="position:absolute;left:0;right:0;bottom:0;padding:{62*k:.0f}px;display:flex;flex-direction:column;color:#fff">{textblock(p,k,90*k,True,"tag light")}<div style="margin-top:{40*k:.0f}px">{footer(k,True)}</div></div>'
+    return ph + shade + tx + badge(p, k, f'right:{50*k:.0f}px;top:{50*k:.0f}px')
+
+def L_stat(p, w, h, k, land):
+    bgc = f'<div style="position:absolute;inset:0;background:{GREEN}"></div>'
+    d = (h * 0.62 if land else w * 0.5)
+    circ = (f'<div class="bg" style="width:{d:.0f}px;height:{d:.0f}px;border-radius:50%;border:{12*k:.0f}px solid var(--acc);'
+            + (f'right:{70*k:.0f}px;top:{(h-d)/2:.0f}px;' if land else f'right:{-d*0.12:.0f}px;top:{60*k:.0f}px;')
+            + f'background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>')
+    num = f'<div style="font-family:Inter Display,Inter;font-weight:800;font-size:{(230 if land else 250)*k:.0f}px;line-height:.85;letter-spacing:-.05em;color:var(--acc)">{p.get("big","")}</div>'
+    hs = 70 * k if land else 74 * k
+    src = f'<div class="src" style="color:rgba(255,255,255,.6)">{esc(p.get("source"))}</div>' if p.get('source') else ''
+    body = (f'<span class="tag light">{esc(p.get("tag"))}</span><div style="height:{(30 if land else 40)*k:.0f}px"></div>{num}'
+            f'<h1 style="color:#fff;font-size:{hs:.0f}px;margin-top:{24*k:.0f}px">{p["headline"]}</h1>'
+            f'<div class="sub" style="color:rgba(255,255,255,.85);font-size:{32*k:.0f}px;margin-top:{18*k:.0f}px">{esc(p.get("sub"))}</div>{src}')
+    if land:
+        tx = f'<div style="position:absolute;left:0;top:0;bottom:0;width:{w-d-140*k:.0f}px;padding:{60*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k,True)}</div></div>'
+    else:
+        tx = f'<div style="position:absolute;left:0;right:0;top:{d*0.62:.0f}px;bottom:0;padding:{62*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k,True)}</div></div>'
+    return bgc + circ + tx
+
+def L_zoom(p, w, h, k, land):
+    z = p.get('zoom', {'x': 50, 'y': 50, 'scale': 2.5})
+    if land:
+        pw_, ph_ = w * 0.55, h
+    else:
+        pw_, ph_ = w, h * 0.56
+    ph = f'<div class="bg" style="left:0;top:0;width:{pw_:.0f}px;height:{ph_:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+    d = (h * 0.42 if land else w * 0.42)
+    # target point in the photo frame
+    tx_, ty_ = pw_ * z['x'] / 100, ph_ * z['y'] / 100
+    cx = (pw_ - d - 40 * k) if land else (w - d - 50 * k)
+    cy = (h - d - 50 * k) if land else (ph_ - d - 30 * k)
+    sc = z.get('scale', 2.5)
+    bs = f'{pw_*sc:.0f}px {ph_*sc:.0f}px'
+    bp = f'{-(tx_*sc - d/2):.0f}px {-(ty_*sc - d/2):.0f}px'
+    ring = (f'<div style="position:absolute;left:{tx_-40*k:.0f}px;top:{ty_-40*k:.0f}px;width:{80*k:.0f}px;height:{80*k:.0f}px;border-radius:50%;border:{6*k:.0f}px solid #fff;box-shadow:0 0 0 {3*k:.0f}px var(--acc)"></div>')
+    line = (f'<svg style="position:absolute;left:0;top:0" width="{w}" height="{h}"><line x1="{tx_:.0f}" y1="{ty_:.0f}" x2="{cx+d/2:.0f}" y2="{cy+d/2:.0f}" stroke="white" stroke-width="{6*k:.0f}" stroke-dasharray="{14*k:.0f} {10*k:.0f}"/></svg>')
+    circ = (f'<div style="position:absolute;left:{cx:.0f}px;top:{cy:.0f}px;width:{d:.0f}px;height:{d:.0f}px;border-radius:50%;'
+            f'background-image:url({img(p["photo"])});background-size:{bs};background-position:{bp};border:{12*k:.0f}px solid #fff;box-shadow:0 0 0 {6*k:.0f}px var(--acc),0 {14*k:.0f}px {40*k:.0f}px rgba(0,0,0,.35)"></div>')
+    if land:
+        tx = f'<div style="position:absolute;left:{w*0.55:.0f}px;top:0;right:0;bottom:0;padding:{56*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,72*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+    else:
+        tx = f'<div style="position:absolute;left:0;right:0;top:{ph_+40*k:.0f}px;bottom:0;padding:0 {62*k:.0f}px {50*k:.0f}px;display:flex;flex-direction:column;width:{w}px">{textblock(p,k,78*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+    return ph + tx + line + ring + circ
+
+def L_compare(p, w, h, k, land):
+    lab = lambda t, c: f'<span style="position:absolute;left:{24*k:.0f}px;bottom:{24*k:.0f}px;background:{c};color:#fff;font-weight:800;font-size:{28*k:.0f}px;padding:.45em .95em;border-radius:999px">{esc(t)}</span>'
+    if land:
+        cw, chh = w * 0.3, h
+        a = f'<div class="bg" style="left:0;top:0;width:{cw:.0f}px;height:{chh:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}">{lab(p.get("label1",""),"#6B6F6E")}</div>'
+        b = f'<div class="bg" style="left:{cw+8*k:.0f}px;top:0;width:{cw:.0f}px;height:{chh:.0f}px;background-image:url({img(p["photo2"])});background-position:{p.get("pos2","center")}">{lab(p.get("label2",""),"var(--acc)")}</div>'
+        tx = f'<div style="position:absolute;left:{cw*2+8*k:.0f}px;top:0;right:0;bottom:0;padding:{56*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,64*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+    else:
+        cw, chh = (w - 8 * k) / 2, h * 0.5
+        a = f'<div class="bg" style="left:0;top:0;width:{cw:.0f}px;height:{chh:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}">{lab(p.get("label1",""),"#6B6F6E")}</div>'
+        b = f'<div class="bg" style="left:{cw+8*k:.0f}px;top:0;width:{cw:.0f}px;height:{chh:.0f}px;background-image:url({img(p["photo2"])});background-position:{p.get("pos2","center")}">{lab(p.get("label2",""),"var(--acc)")}</div>'
+        tx = f'<div style="position:absolute;left:0;right:0;top:{chh+44*k:.0f}px;bottom:0;padding:0 {62*k:.0f}px {50*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,80*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+    return a + b + tx
+
+def L_myth(p, w, h, k, land):
+    myth = (f'<div style="font-weight:800;font-size:{24*k:.0f}px;letter-spacing:.14em;color:var(--acc);text-transform:uppercase">Myth</div>'
+            f'<div style="font-family:Inter Display,Inter;font-weight:700;font-size:{(46 if land else 52)*k:.0f}px;line-height:1.1;color:#8A928F;text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:{6*k:.0f}px;margin-top:{10*k:.0f}px">{esc(p.get("myth"))}</div>'
+            f'<div style="font-weight:800;font-size:{24*k:.0f}px;letter-spacing:.14em;color:{GREEN};text-transform:uppercase;margin-top:{(28 if land else 40)*k:.0f}px">What the research says</div>')
+    hs = (66 if land else 74) * k
+    src = f'<div class="src">{esc(p.get("source"))}</div>' if p.get('source') else ''
+    body = (myth + f'<h1 style="font-size:{hs:.0f}px;margin-top:{12*k:.0f}px">{p["headline"]}</h1>'
+            f'<div class="sub" style="font-size:{31*k:.0f}px;margin-top:{18*k:.0f}px">{esc(p.get("sub"))}</div>{src}')
+    if land:
+        ph = f'<div class="bg" style="right:0;top:0;width:{w*0.36:.0f}px;height:{h}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+        tx = f'<div style="position:absolute;left:0;top:0;bottom:0;width:{w*0.64:.0f}px;padding:{56*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k)}</div></div>'
+    else:
+        phh = h * 0.3
+        ph = f'<div class="bg" style="left:0;bottom:0;width:{w}px;height:{phh:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+        tx = f'<div style="position:absolute;left:0;right:0;top:0;height:{h-phh:.0f}px;padding:{64*k:.0f}px {62*k:.0f}px {36*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k)}</div></div>'
+    return ph + tx
+
+def L_layered(p, w, h, k, land):
+    ph = f'<div class="bg" style="inset:0;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")};filter:saturate(.9)"></div>'
+    if land:
+        card_w, card_h = w * 0.26, h * 0.62
+        card = (f'<div class="bg" style="left:{w*0.06:.0f}px;top:{(h-card_h)/2:.0f}px;width:{card_w:.0f}px;height:{card_h:.0f}px;background-image:url({img(p["photo2"])});background-position:{p.get("pos2","center")};'
+                f'border:{14*k:.0f}px solid #fff;transform:rotate(-4deg);box-shadow:0 {18*k:.0f}px {50*k:.0f}px rgba(0,0,0,.4)"></div>')
+        panel = f'<div style="position:absolute;right:{40*k:.0f}px;top:{40*k:.0f}px;bottom:{40*k:.0f}px;width:{w*0.5:.0f}px;background:{CREAM};border-radius:{28*k:.0f}px;padding:{50*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,64*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
+    else:
+        card_w, card_h = w * 0.44, w * 0.52
+        card = (f'<div class="bg" style="right:{50*k:.0f}px;top:{60*k:.0f}px;width:{card_w:.0f}px;height:{card_h:.0f}px;background-image:url({img(p["photo2"])});background-position:{p.get("pos2","center")};'
+                f'border:{14*k:.0f}px solid #fff;transform:rotate(4deg);box-shadow:0 {18*k:.0f}px {50*k:.0f}px rgba(0,0,0,.4)"></div>')
+        panel = f'<div style="position:absolute;left:{40*k:.0f}px;right:{40*k:.0f}px;bottom:{40*k:.0f}px;background:{CREAM};border-radius:{28*k:.0f}px;padding:{50*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,72*k)}<div style="margin-top:{36*k:.0f}px">{footer(k)}</div></div>'
+    return ph + card + panel
+
+LAYOUTS = {'classic': L_classic, 'full': L_full, 'stat': L_stat, 'zoom': L_zoom,
+           'compare': L_compare, 'myth': L_myth, 'layered': L_layered}
 
 def page(p, kind):
-    s = SIZES[kind]
-    css = CSS % s
-    tag_cls = 'tag xtag' if kind == 'x' else 'tag'
-    head = f'<div class="big">{p["big"]}</div><h1 style="font-size:{int(s["h1"]*0.7)}px;margin-top:14px">{p["headline"]}</h1>' if p.get('big') else f'<h1>{p["headline"]}</h1>'
-    src = f'<div class="src">{html.escape(p["source"])}</div>' if p.get('source') else ''
-    return f"""<!doctype html><html><head><meta charset=utf-8><style>{css}</style></head><body>
-<div class=c><div class=ph style="background-image:url('{b64(os.path.join(KIT,'lib',p['photo']))}');background-position:{p.get('pos','center')}"></div>
-<div class=tx><span class="{tag_cls}">{html.escape(p['tag'])}</span>{head}<div class=sub>{html.escape(p['sub'])}</div>{src}
-<div class=ft><div class=br>{icon}<span>Hingewell Co</span></div><div class=url>hingewellco.com</div></div></div></div></body></html>"""
+    w, h = SIZES[kind]
+    land = kind == 'x'
+    k = (h / 900) if land else (w / 1080)
+    acc = ACCENTS.get(p.get('accent', 'teal'), ACCENTS['teal'])
+    body = LAYOUTS[p.get('layout', 'classic')](p, w, h, k, land)
+    return f'<!doctype html><html><head><meta charset=utf-8><style>:root{{--acc:{acc}}}{base_css(w,h,acc,k)}</style></head><body><div class=c>{body}</div></body></html>'
 
 os.makedirs(f'{D}/img', exist_ok=True)
 only = sys.argv[2:] or None
@@ -53,9 +204,8 @@ with sync_playwright() as pw:
     b = pw.chromium.launch()
     for p in posts:
         if only and p['id'] not in only: continue
-        for kind in ('ig', 'pin', 'x'):
-            s = SIZES[kind]
-            pg = b.new_page(viewport={'width': s['w'], 'height': s['h']})
+        for kind, (w, h) in SIZES.items():
+            pg = b.new_page(viewport={'width': w, 'height': h})
             pg.set_content(page(p, kind))
             pg.wait_for_timeout(150)
             pg.screenshot(path=f'{D}/img/{p["id"]}-{kind}.jpg', type='jpeg', quality=88)

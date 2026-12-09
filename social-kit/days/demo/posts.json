@@ -1,0 +1,9 @@
+[
+{"id":"01","layout":"full","photo":"walk.jpg","pos":"center 40%","tag":"New study","headline":"Knee care from the <em>corner pharmacy.</em>","sub":"A 12-month trial: better outcomes, and money saved for most people.","source":"Source: University of Otago, 2026","accent":"amber"},
+{"id":"02","layout":"stat","photo":"chair.jpg","big":"1 in 3","tag":"By the numbers","headline":"adults with arthritis are inactive.","sub":"Most aren't lacking willpower. They don't know where to start.","source":"Source: CDC","accent":"amber"},
+{"id":"03","layout":"zoom","photo":"px-mug.jpg","zoom":{"x":50,"y":55,"scale":2.4},"tag":"Morning tip","headline":"Warm first. <em>Grip second.</em>","sub":"A minute of warmth loosens stiff fingers faster.","accent":"teal","badge":"1 minute"},
+{"id":"04","layout":"compare","photo":"px-stairs.jpg","photo2":"walk.jpg","label1":"Going down","label2":"Going up","tag":"Stairs","headline":"Up with the good. <em>Down with the sore.</em>","sub":"Lead with the stronger leg going up, the sorer leg going down.","accent":"coral"},
+{"id":"05","layout":"myth","photo":"px-rain.jpg","pos":"center","tag":"Myth check","myth":"Cold weather causes joint pain","headline":"Damp air and low pressure mattered <em>more than cold.</em>","sub":"In a study of 2,600+ people, temperature alone wasn't linked to pain.","source":"Source: npj Digital Medicine, 2019","accent":"coral"},
+{"id":"06","layout":"layered","photo":"px-menorah.jpg","photo2":"px-couple-6962202.jpg","tag":"Hanukkah","headline":"One more light <em>each night.</em>","sub":"Small steps add up, a little more each day.","accent":"amber"},
+{"id":"07","layout":"classic","photo":"px-bed.jpg","tag":"Night tip","headline":"A pillow in the <em>right place.</em>","sub":"Small changes that take pressure off sore joints at night.","accent":"sage"}
+]
