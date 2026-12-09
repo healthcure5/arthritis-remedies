@@ -22,13 +22,14 @@ h1{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;font-size:clamp(28
 <ul class="hw-get"><li>Today's three steps every morning, with a short video for each</li><li>Check-ins on days 7, 14 and 28, with an updated plan each time</li><li>Written answers from our team whenever you email us</li></ul><div id="whop-wrap"><div class="hw-load" id="hw-load" role="status" aria-live="polite"><div class="hw-ring" aria-hidden="true"><div class="hw-spin"></div><img class="hw-logo" src="/brand/hinge-care-icon-teal.svg?v=5" alt=""></div><p>Getting your secure checkout ready&hellip;</p></div><div id="whop-checkout"></div></div>
 <p class="small">Backed by our 30-day money-back promise. Payments are handled securely by Whop. For general wellness, not medical advice. Check with your doctor before starting new exercises.</p>
 </div>
-<script>(function(){var box=document.getElementById('whop-checkout'),ld=document.getElementById('hw-load');if(!box||!ld)return;function done(){ld.classList.add('gone');setTimeout(function(){ld.remove()},400)}var t=setTimeout(done,15000);new MutationObserver(function(m,o){var f=box.querySelector('iframe');if(f){o.disconnect();f.addEventListener('load',function(){clearTimeout(t);setTimeout(done,900)});}}).observe(box,{childList:true,subtree:true});})();</script><script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
+<script>(function(){var box=document.getElementById('whop-checkout'),ld=document.getElementById('hw-load');if(!box||!ld)return;function done(){if(!ld.parentNode)return;ld.classList.add('gone');setTimeout(function(){ld.remove()},400)}window.hwReady=function(){clearTimeout(t);done()};var t=setTimeout(done,15000);new MutationObserver(function(m,o){var f=box.querySelector('iframe');if(f){o.disconnect();f.addEventListener('load',function(){setTimeout(function(){clearTimeout(t);done()},6000)});}}).observe(box,{childList:true,subtree:true});})();</script><script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
 <script type="module">
   const el = window.WhopElements().checkout.create({
     plan: "plan_DTw9g2xCCKHsA",
     quantity: 1,
     returnUrl: "https://www.hingewellco.com/personal-plan-start.html",
-    locale: "en"
+    locale: "en",
+    onLoadingChange: function(loading){ if(!loading && window.hwReady) window.hwReady(); }
   });
   el.create('checkout').mount('#whop-checkout');
 </script>
