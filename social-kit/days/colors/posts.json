@@ -1,0 +1,16 @@
+[
+{"id":"01","theme":"navy","layout":"classic","photo":"px-airport.jpg","tag":"Holiday travel","headline":"Long flight? <em>Stand up every hour.</em>","sub":"Joints stiffen when they sit still. A short walk down the aisle helps."},
+{"id":"02","theme":"plum","layout":"stat","photo":"px-couple-3687274.jpg","big":"53M","tag":"By the numbers","headline":"US adults live with arthritis.","sub":"You're far from the only one figuring this out.","source":"Source: CDC"},
+{"id":"03","theme":"terracotta","layout":"zoom","photo":"hands.jpg","zoom":{"x":50,"y":50,"scale":2.3},"tag":"Hand tip","headline":"Look at <em>the knuckles.</em>","sub":"Morning swelling that eases in 30 minutes is common. Longer is worth a doctor's look.","badge":"30 min"},
+{"id":"04","theme":"sky","layout":"compare","photo":"px-pan.jpg","photo2":"px-jar.jpg","label1":"Heavy pan","label2":"Light jar","tag":"Kitchen swaps","headline":"Lighter tools, <em>easier hands.</em>","sub":"Weight matters more than you think when fingers are stiff."},
+{"id":"05","theme":"sunrise","layout":"full","photo":"sunrise-hills.jpg","tag":"Good morning","headline":"Five slow minutes <em>before you stand.</em>","sub":"Point and flex your feet, open and close your hands, then sit up."},
+{"id":"06","theme":"charcoal","layout":"myth","photo":"px-veg.jpg","tag":"Myth check","myth":"Cracking joints causes arthritis","headline":"Studies haven't found <em>a link.</em>","sub":"Pain or swelling with the crack is a different story, worth a check.","source":"Source: Harvard Health"},
+{"id":"07","theme":"lavender","layout":"layered","photo":"px-booktea.jpg","photo2":"cover-habits.jpg","tag":"Free book","headline":"7 habits that keep <em>joints stiff.</em>","sub":"And an easy swap for each one. Free, by email."},
+{"id":"08","theme":"mustard","layout":"classic","photo":"px-shop.jpg","tag":"Shopping","headline":"Skip the <em>copper bracelet.</em>","sub":"Trials found no real difference. Spend it on good shoes instead."},
+{"id":"09","theme":"rose","layout":"stat","photo":"px-bench.jpg","big":"2x","tag":"Caregivers","headline":"more likely to skip their own checkups.","sub":"If you help a parent, your joints count too."},
+{"id":"10","theme":"ocean","layout":"zoom","photo":"px-stairs.jpg","zoom":{"x":55,"y":45,"scale":2.2},"tag":"Stairs","headline":"The rail is <em>your friend.</em>","sub":"Hold it on the side of your sorer knee going down."},
+{"id":"11","theme":"sage","layout":"compare","photo":"px-road.jpg","photo2":"walk.jpg","label1":"Hills","label2":"Flat path","tag":"Walking","headline":"Start flat, <em>then build.</em>","sub":"Ten minutes on level ground beats an hour you can't repeat."},
+{"id":"12","theme":"midnight","layout":"classic","photo":"px-bed.jpg","tag":"Tonight","headline":"Warm shower, <em>then bed.</em>","sub":"Loose muscles going in often mean a less stiff morning."},
+{"id":"13","theme":"paper","layout":"myth","photo":"px-rain.jpg","tag":"Myth check","myth":"Rain makes arthritis worse","headline":"It's mostly <em>air pressure.</em>","sub":"Damp, low-pressure days were linked to more pain than cold ones.","source":"Source: npj Digital Medicine, 2019"},
+{"id":"14","theme":"forest","layout":"full","photo":"px-couple-6962202.jpg","tag":"Hello","headline":"Glad you're <em>here.</em>","sub":"Clear, honest help for living with arthritis. That's Hingewell Co."}
+]
