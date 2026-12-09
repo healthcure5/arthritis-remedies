@@ -1,0 +1,9 @@
+[
+ {"id": "v01", "theme": "ocean", "type": "slab",
+  "scenes": [
+   {"photo": "walk.jpg", "move": "in", "tag": "Walking", "headline": "Ten minutes <em>still counts.</em>", "sub": "A short walk you repeat beats a long one you dread.", "secs": 5.5},
+   {"photo": "px-bench.jpg", "move": "right", "tag": "Tired?", "headline": "Sit down, <em>then go again.</em>", "sub": "Breaks are part of the walk, not the end of it.", "secs": 5.5}
+  ],
+  "end": {"headline": "Easier days <em>start small.</em>", "sub": "More simple ideas at hingewellco.com", "secs": 3}
+ }
+]
