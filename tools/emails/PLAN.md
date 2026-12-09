@@ -66,3 +66,11 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
 - Fixed waits (Free Guide Series, Book day 14, Program day 10/plan offer/day 45, Challenge follow-up) were converted to hours (24N-20) with a 5 a.m. Sun-Fri step added after each, so spacing stays the same.
 - Instant emails (deliveries, welcomes, "Your plan is ready") still send the moment someone signs up or buys.
 - All 7 Club Sunday letters (Dec 13 to Jan 24) rescheduled to 5:00 a.m. in each reader's time zone.
+
+## Dec 9: move-forward rule and "Club member emails" section
+- Upgrade stops the old series (exit when no longer matches):
+  - 7T follow-ups, Parent follow-ups, 3 Letters series: stop on Book, Program, Club or Plan.
+  - Reader series: stops on Program, Club or Plan.
+  - Member (Program) series: stops on Club or Plan.
+- Not applied to deliveries/welcomes (they deliver a bought product), Free Guide Series or Challenge (step 0 delivers what they asked for).
+- Club items renamed with prefix "Club member emails": welcome automation, 2 old series (off), Dec 6 draft (held), 7 Sunday campaigns Dec 13 to Jan 24 (rescheduled 05:00 subscriber time).
