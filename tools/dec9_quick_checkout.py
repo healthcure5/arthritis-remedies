@@ -67,7 +67,7 @@ d.querySelector('.hwq-x').addEventListener('click',function(){close(true)});
 var fired=false;function fin(){if(fired)return;fired=true;if(done)done()}setTimeout(fin,30000);
 withWhop(function(){var el=window.WhopElements().checkout.create({plan:c.plan,quantity:1,returnUrl:c.ret,locale:'en',onLoadingChange:function(l){if(!l)fin()}});el.create('checkout').mount('#hwq-m-'+k)});
 S[k]=d;return d}
-function open(k){var d=build(k);openK=k;d.inert=false;d.setAttribute('aria-hidden','false');backY=window.pageYOffset||0;d.classList.add('on');document.documentElement.classList.add('hwq-open');window.scrollTo(0,0);try{history.pushState({hwq:k},'')}catch(e){}setTimeout(function(){var x=d.querySelector('.hwq-x');if(x)x.focus({preventScroll:true})},50);if(window.gtag)gtag('event','begin_checkout',{item_name:C[k].head})}
+function open(k){var d=build(k);openK=k;d.inert=false;d.setAttribute('aria-hidden','false');backY=(document.scrollingElement||document.documentElement).scrollTop||0;d.classList.add('on');document.documentElement.classList.add('hwq-open');window.scrollTo(0,0);try{history.pushState({hwq:k},'')}catch(e){}setTimeout(function(){var x=d.querySelector('.hwq-x');if(x)x.focus({preventScroll:true})},50);if(window.gtag)gtag('event','begin_checkout',{item_name:C[k].head})}
 function close(fromBtn){if(!openK)return;var d=S[openK];openK=null;d.classList.remove('on');d.setAttribute('aria-hidden','true');d.inert=true;document.documentElement.classList.remove('hwq-open');window.scrollTo(0,backY);if(fromBtn&&history.state&&history.state.hwq){try{history.back()}catch(e){}}}
 window.addEventListener('popstate',function(){if(openK)close(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&openK)close(true)});
@@ -86,6 +86,6 @@ for f in ["book.html", "course-info.html", "club.html", "personal-plan.html", "i
     p = ROOT / f
     h = p.read_text()
     if "hw-quick-checkout.js" not in h:
-        h = h.replace("</body>", '<script src="/hw-quick-checkout.js?v=4" defer></script>\n</body>', 1)
+        h = h.replace("</body>", '<script src="/hw-quick-checkout.js?v=5" defer></script>\n</body>', 1)
         p.write_text(h)
         print("added to", f)
