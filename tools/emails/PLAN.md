@@ -74,3 +74,9 @@ NEXT: write src/30-fg-letters.txt, 31-nb-letters.txt, 32-parent-letters.txt (14 
   - Member (Program) series: stops on Club or Plan.
 - Not applied to deliveries/welcomes (they deliver a bought product), Free Guide Series or Challenge (step 0 delivers what they asked for).
 - Club items renamed with prefix "Club member emails": welcome automation, 2 old series (off), Dec 6 draft (held), 7 Sunday campaigns Dec 13 to Jan 24 (rescheduled 05:00 subscriber time).
+
+## Dec 9: Club member emails, one weekly rhythm
+- Sunday letter (7 scheduled, Dec 13 to Jan 24) plus short Monday move, Wednesday kitchen and Friday weekend tips.
+- 21 new short campaigns, Dec 14 to Jan 29, same calendar dates for every member, 05:00 subscriber time. Source: tools/club/tips.py, build_tips.py, out/tips/index.json (campaign ids).
+- Written with the hyperskill (ghostwriter, happy-writer, experienced-copywriter, sales-page research, anti-ai-writing last, business-shared-rules).
+- Old Sunday-letter and Mon-Wed-Fri automations stay off.
