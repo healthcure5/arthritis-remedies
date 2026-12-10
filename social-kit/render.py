@@ -32,6 +32,12 @@ GREEN = '#1E4A44'; DARK = '#16302B'; CREAM = '#F6F0E6'
 # Color themes: bg (page), ink (text), brand (tags, stat background), onbrand (text on brand),
 # acc (highlight), muted (sub line), faint (source, myth), line (footer rule).
 THEMES = {
+ 'hw-day':    dict(bg='#FAFAF7', ink='#1E2A2C', brand='#0B3B44', onbrand='#FFFFFF', acc='#1E6670', muted='#455659', faint='#5E7174', line='#DAE6E8'),
+ 'hw-sky':    dict(bg='#EAF2F3', ink='#0B3B44', brand='#1E6670', onbrand='#FFFFFF', acc='#1E6670', muted='#3C5459', faint='#56707A', line='#CFE0E2'),
+ 'hw-deep':   dict(bg='#0B3B44', ink='#FAFAF7', brand='#FFC56B', onbrand='#0B3B44', acc='#FFC56B', muted='#D3E3E5', faint='#A9C3C7', line='#24525B'),
+ 'hw-gold':   dict(bg='#FFC56B', ink='#0B3B44', brand='#0B3B44', onbrand='#FFFFFF', acc='#0B3B44', muted='#173F47', faint='#2E5157', line='#E5A94F'),
+ 'hw-night':  dict(bg='#0E2230', ink='#F3F1EA', brand='#F2C46D', onbrand='#0E2230', acc='#F2C46D', muted='#C9D2DA', faint='#97A6B2', line='#253A4B'),
+ 'hw-clay':   dict(bg='#F6EDE4', ink='#2B2620', brand='#8A5A3C', onbrand='#FFFFFF', acc='#1E6670', muted='#4A4239', faint='#6E6257', line='#E6DACB'),
  'forest':    dict(bg='#F6F0E6', ink='#16302B', brand='#1E4A44', onbrand='#FFFFFF', acc='#2E8079', muted='#3D4B47', faint='#7A8582', line='#DCD3C5'),
  'navy':      dict(bg='#EEF3F8', ink='#14233B', brand='#1F3A5F', onbrand='#FFFFFF', acc='#D9952B', muted='#3B4A5E', faint='#7D8898', line='#D3DCE6'),
  'plum':      dict(bg='#F7EEF2', ink='#2E1A2B', brand='#5B2A4E', onbrand='#FFFFFF', acc='#D9694F', muted='#5A4656', faint='#957F8F', line='#E8D6DE'),
@@ -70,6 +76,8 @@ for _n, _t in {
 # Type styles: hf heading font, hw weight, ls letter spacing, lh line height, tt transform,
 # sc size multiplier, ems/emw style and weight of the highlighted words, bf body font.
 TYPES = {
+ 'brand':    dict(hf="'Plus Jakarta Sans'", hw=800, ls='-.03em', lh=1.04, tt='none', sc=1.0, ems='normal', emw=800, bf="'Plus Jakarta Sans'"),
+ 'story':    dict(hf="'Fraunces'", hw=600, ls='-.015em', lh=1.06, tt='none', sc=1.0, ems='italic', emw=600, bf="'Plus Jakarta Sans'"),
  'modern':   dict(hf="'Inter Display','Inter'", hw=800, ls='-.035em', lh=1.03, tt='none', sc=1.0, ems='normal', emw=800, bf="'Inter'"),
  'editorial':dict(hf="'Lora'", hw=700, ls='-.015em', lh=1.08, tt='none', sc=.95, ems='italic', emw=700, bf="'Inter'"),
  'classic':  dict(hf="'Crimson Text'", hw=700, ls='-.01em', lh=1.02, tt='none', sc=1.12, ems='italic', emw=700, bf="'Source Sans 3'"),
@@ -111,8 +119,23 @@ def img(name):
 
 def esc(s): return html.escape(s or '')
 
+FONTS = [('Plus Jakarta Sans', 'plus-jakarta-sans-latin-%d-normal.woff2', 'normal', w) for w in (400, 500, 700, 800)] + \
+        [('Fraunces', 'fraunces-latin-%d-' + st + '.woff2', st, w) for w in (600, 700) for st in ('normal', 'italic')]
+_ff = None
+def fontface():
+    global _ff
+    if _ff is None:
+        out = []
+        for fam, pat, st, wt in FONTS:
+            fp = os.path.join(KIT, 'fonts', pat % wt)
+            if os.path.exists(fp):
+                data = base64.b64encode(open(fp, 'rb').read()).decode()
+                out.append(f"@font-face{{font-family:'{fam}';font-style:{st};font-weight:{wt};src:url(data:font/woff2;base64,{data}) format('woff2')}}")
+        _ff = ''.join(out)
+    return _ff
+
 def base_css(w, h, acc, k):
-    return f"""
+    return fontface() + f"""
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:{w}px;height:{h}px;overflow:hidden;font-family:var(--bf),'Inter',sans-serif;color:var(--ink);background:var(--bg)}}
 .c{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}
@@ -126,15 +149,22 @@ h1 em{{font-style:var(--ems);font-weight:var(--emw);color:var(--acc)}}
 .ctr{{text-align:center}}.ctr .tag{{align-self:center}}
 .onphoto h1 em{{color:var(--glow)}}
 .sub{{line-height:1.38;color:var(--muted)}}
-.src{{color:var(--faint);margin-top:{16*k:.0f}px;font-size:{21*k:.0f}px}}
+.src{{color:var(--faint);margin-top:{16*k:.0f}px;font-size:{24*k:.0f}px}}
 .ft{{display:flex;align-items:center;justify-content:space-between}}
-.br{{display:flex;align-items:center;gap:{12*k:.0f}px;font-weight:800;font-size:{32*k:.0f}px;letter-spacing:-.02em}}
+.br{{display:flex;align-items:center;gap:{12*k:.0f}px;font-weight:800;font-size:{29*k:.0f}px;letter-spacing:-.02em}}
 .br svg{{width:{44*k:.0f}px;height:{44*k:.0f}px}}
-.url{{font-weight:700;font-size:{27*k:.0f}px}}
+.url{{font-weight:700;font-size:{25*k:.0f}px}}
 .badge{{position:absolute;width:{190*k:.0f}px;height:{190*k:.0f}px;border-radius:50%;background:var(--acc);color:var(--onacc);font-family:'Inter';display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:{30*k:.0f}px;line-height:1.05;padding:{18*k:.0f}px;transform:rotate(-8deg);box-shadow:0 {10*k:.0f}px {30*k:.0f}px rgba(0,0,0,.25)}}
 """
 
+CUR = {}
 def footer(k, light=False):
+    if CUR.get('mark') == 'corner':
+        # Dec 10: modern posts carry a small brand mark, not a footer bar
+        col = '#fff' if light is True else ('var(--onbrand)' if light == 'brand' else 'var(--ink)')
+        fill = 'rgba(255,255,255,.22)' if light is True else ('color-mix(in srgb,var(--onbrand) 22%,transparent)' if light == 'brand' else 'var(--brand)')
+        icon = ICON.replace('fill="#0B3B44"', f'style="fill:{fill}"')
+        return f'<div class="ft" style="color:{col};opacity:.9"><div class="br" style="font-size:{24*k:.0f}px">{icon}<span>Hingewell Co</span></div></div>'
     if light == 'brand':
         col = url = 'var(--onbrand)'; line = 'color-mix(in srgb,var(--onbrand) 35%,transparent)'
         icon = ICON.replace('fill="#0B3B44"', 'style="fill:color-mix(in srgb,var(--onbrand) 20%,transparent)"')
@@ -152,9 +182,10 @@ def textblock(p, k, hsize, light=False, tagcls='tag'):
     big = f'<div style="font-family:var(--hf);font-weight:var(--hw);font-size:{hsize*2.3:.0f}px;line-height:.9;letter-spacing:-.04em;color:var(--acc);margin-top:{24*k:.0f}px">{p["big"]}</div>' if p.get('big') else ''
     hs = hsize * (0.72 if p.get('big') else 1)
     src = f'<div class="src" style="color:{srcc}">{esc(p.get("source"))}</div>' if p.get('source') else ''
-    return (f'<span class="{tagcls}">{esc(p.get("tag"))}</span>{big}'
-            f'<h1 style="font-size:{hs:.0f}px;margin-top:{(16 if big else 30)*k:.0f}px">{p["headline"]}</h1>'
-            f'<div class="sub" style="font-size:{33*k:.0f}px;margin-top:{20*k:.0f}px;color:{subc}">{esc(p.get("sub"))}</div>{src}')
+    tagh = f'<span class="{tagcls}">{esc(p.get("tag"))}</span>' if p.get('tag') else ''
+    return (f'{tagh}{big}'
+            f'<h1 style="font-size:{hs:.0f}px;margin-top:{(16 if big else (30 if p.get("tag") else 0))*k:.0f}px">{p["headline"]}</h1>'
+            f'<div class="sub" style="font-size:{38*k:.0f}px;margin-top:{20*k:.0f}px;color:{subc}">{esc(p.get("sub"))}</div>{src}')
 
 def badge(p, k, style):
     return f'<div class="badge" style="{style}">{esc(p["badge"])}</div>' if p.get('badge') else ''
@@ -165,7 +196,7 @@ def L_classic(p, w, h, k, land):
         ph = f'<div class="bg" style="left:0;top:0;width:{w*0.47:.0f}px;height:{h}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
         tx = f'<div style="position:absolute;left:{w*0.47:.0f}px;top:0;right:0;bottom:0;padding:{60*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,78*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
         return ph + tx + badge(p, k, f'left:{w*0.47-110*k:.0f}px;top:{40*k:.0f}px')
-    phh = h * (0.52 if h / w < 1.3 else 0.55)
+    phh = h * (0.58 if h / w < 1.3 else 0.60) if not p.get('sub') or len(p.get('sub','')) < 90 else h * (0.52 if h / w < 1.3 else 0.55)
     ph = f'<div class="bg" style="left:0;top:0;width:{w}px;height:{phh:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
     tx = f'<div style="position:absolute;left:0;right:0;top:{phh-24*k:.0f}px;bottom:0;padding:0 {62*k:.0f}px {50*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,82*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
     return ph + tx + badge(p, k, f'right:{50*k:.0f}px;top:{phh-150*k:.0f}px')
@@ -189,13 +220,13 @@ def L_stat(p, w, h, k, land):
     num = f'<div style="font-family:var(--hf);font-weight:var(--hw);font-size:{(230 if land else 250)*k:.0f}px;line-height:.85;letter-spacing:-.05em;color:var(--pop)">{p.get("big","")}</div>'
     hs = 70 * k if land else 74 * k
     src = f'<div class="src" style="color:var(--onbrand);opacity:.7">{esc(p.get("source"))}</div>' if p.get('source') else ''
-    body = (f'<span class="tag" style="background:var(--onbrand);color:var(--brand)">{esc(p.get("tag"))}</span><div style="height:{(30 if land else 40)*k:.0f}px"></div>{num}'
+    body = (f'{_tagb(p)}<div style="height:{(30 if land else 40)*k:.0f}px"></div>{num}'
             f'<h1 style="color:var(--onbrand);font-size:{hs:.0f}px;margin-top:{24*k:.0f}px">{p["headline"]}</h1>'
             f'<div class="sub" style="color:var(--onbrand);opacity:.85;font-size:{32*k:.0f}px;margin-top:{18*k:.0f}px">{esc(p.get("sub"))}</div>{src}')
     if land:
         tx = f'<div style="position:absolute;left:0;top:0;bottom:0;width:{w-d-140*k:.0f}px;padding:{60*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k,'brand')}</div></div>'
     else:
-        tx = f'<div style="position:absolute;left:0;right:0;top:{d*0.62:.0f}px;bottom:0;padding:{62*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k,'brand')}</div></div>'
+        tx = f'<div style="position:absolute;left:0;right:0;top:{d*0.62 + (d*0.38 if len(p.get("big",""))>4 else 0):.0f}px;bottom:0;padding:{62*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k,'brand')}</div></div>'
     return bgc + circ + tx
 
 def L_zoom(p, w, h, k, land):
@@ -241,7 +272,7 @@ def L_myth(p, w, h, k, land):
     myth = (f'<div style="font-weight:800;font-size:{24*k:.0f}px;letter-spacing:.14em;color:var(--acc);text-transform:uppercase">Myth</div>'
             f'<div style="font-family:var(--hf);font-weight:var(--hw);font-size:{(46 if land else 52)*k:.0f}px;line-height:1.1;color:var(--faint);text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:{6*k:.0f}px;margin-top:{10*k:.0f}px">{esc(p.get("myth"))}</div>'
             f'<div style="font-weight:800;font-size:{24*k:.0f}px;letter-spacing:.14em;color:var(--brand);text-transform:uppercase;margin-top:{(28 if land else 40)*k:.0f}px">What the research says</div>')
-    hs = (66 if land else 74) * k
+    hs = (66 if land else 86) * k
     src = f'<div class="src">{esc(p.get("source"))}</div>' if p.get('source') else ''
     body = (myth + f'<h1 style="font-size:{hs:.0f}px;margin-top:{12*k:.0f}px">{p["headline"]}</h1>'
             f'<div class="sub" style="font-size:{31*k:.0f}px;margin-top:{18*k:.0f}px">{esc(p.get("sub"))}</div>{src}')
@@ -251,7 +282,7 @@ def L_myth(p, w, h, k, land):
     else:
         phh = h * 0.3
         ph = f'<div class="bg" style="left:0;bottom:0;width:{w}px;height:{phh:.0f}px;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
-        tx = f'<div style="position:absolute;left:0;right:0;top:0;height:{h-phh:.0f}px;padding:{64*k:.0f}px {62*k:.0f}px {36*k:.0f}px;display:flex;flex-direction:column">{body}<div style="margin-top:auto">{footer(k)}</div></div>'
+        tx = f'<div style="position:absolute;left:0;right:0;top:0;height:{h-phh:.0f}px;padding:{64*k:.0f}px {62*k:.0f}px {36*k:.0f}px;display:flex;flex-direction:column"><div style="margin:auto 0">{body}</div><div>{footer(k)}</div></div>'
     return ph + tx
 
 def L_layered(p, w, h, k, land):
@@ -269,6 +300,7 @@ def L_layered(p, w, h, k, land):
     return ph + card + panel
 
 def _tagb(p):
+    if not p.get('tag'): return ''
     return f'<span class="tag" style="background:var(--onbrand);color:var(--brand)">{esc(p.get("tag"))}</span>'
 
 def L_words(p, w, h, k, land):
@@ -359,7 +391,46 @@ def L_strip(p, w, h, k, land):
         tx = f'<div style="position:absolute;left:0;right:0;top:{y0+ah+40*k:.0f}px;bottom:0;padding:0 {62*k:.0f}px {50*k:.0f}px;display:flex;flex-direction:column">{textblock(p,k,84*k)}<div style="margin-top:auto">{footer(k)}</div></div>'
     return dot + cols + tx
 
-LAYOUTS = {'classic': L_classic, 'full': L_full, 'stat': L_stat, 'zoom': L_zoom,
+def L_quiet(p, w, h, k, land):
+    # Dec 10: a calm post with room to breathe. Photo does the work, a few words, small footer, no tag.
+    ph = f'<div class="bg" style="inset:0;background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+    if land:
+        shade = '<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,28,.82) 0%,rgba(8,20,28,.45) 40%,rgba(8,20,28,0) 65%)"></div>'
+        box = f'position:absolute;left:0;top:0;bottom:0;width:{w*0.5:.0f}px;padding:{60*k:.0f}px'
+        hs = 76 * k
+    else:
+        shade = '<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,28,0) 52%,rgba(8,20,28,.55) 72%,rgba(8,20,28,.86) 100%)"></div>'
+        box = f'position:absolute;left:0;right:0;bottom:0;top:0;padding:{64*k:.0f}px'
+        hs = 84 * k
+    sub = f'<div class="sub" style="font-size:{34*k:.0f}px;margin-top:{18*k:.0f}px;color:rgba(255,255,255,.9)">{esc(p.get("sub"))}</div>' if p.get('sub') else ''
+    tx = (f'<div class="onphoto" style="{box};display:flex;flex-direction:column;color:#fff"><div style="margin-top:auto">'
+          f'<h1 style="font-size:{hs:.0f}px;color:#fff">{p["headline"]}</h1>{sub}</div>'
+          f'<div style="margin-top:{34*k:.0f}px;opacity:.92">{footer(k,True)}</div></div>')
+    return ph + shade + tx
+
+def L_card(p, w, h, k, land):
+    # Dec 10: a text post from Hingewell Co, styled like a social post card (one voice, few words)
+    icon = ICON.replace('fill="#0B3B44"', 'style="fill:var(--brand)"')
+    fs = (52 if land else 64) * k
+    card = (f'<div style="background:#fff;color:#16222A;border-radius:{36*k:.0f}px;padding:{(50 if land else 60)*k:.0f}px;box-shadow:0 {16*k:.0f}px {50*k:.0f}px rgba(0,0,0,.18);max-width:{(w*0.78 if land else w):.0f}px">'
+            f'<div style="display:flex;align-items:center;gap:{18*k:.0f}px;font-family:Inter;margin-bottom:{30*k:.0f}px">'
+            f'<div style="width:{84*k:.0f}px;height:{84*k:.0f}px;border-radius:50%;background:#EAF2F3;display:flex;align-items:center;justify-content:center"><div style="width:{52*k:.0f}px;height:{52*k:.0f}px">{icon}</div></div>'
+            f'<div><div style="font-weight:800;font-size:{32*k:.0f}px">Hingewell Co</div><div style="color:#5E7174;font-size:{26*k:.0f}px">@hingewell</div></div></div>'
+            f'<div style="font-family:var(--bf);font-weight:500;font-size:{fs:.0f}px;line-height:1.28;letter-spacing:-.01em">{p["headline"]}</div></div>')
+    return f'<div style="position:absolute;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:{70*k:.0f}px">{card}</div>'
+
+def L_cover(p, w, h, k, land):
+    # Dec 10: first slide of a swipe set. The headline is the picture; small line and an arrow invite the swipe.
+    hs = (96 if land else 118) * k
+    sub = f'<div class="sub" style="font-size:{(32 if land else 38)*k:.0f}px;margin-top:{26*k:.0f}px">{esc(p.get("sub"))} <b style="color:var(--acc)">&rarr;</b></div>'
+    ph = ''
+    if p.get('photo'):
+        d = (h * 0.42 if land else w * 0.46)
+        ph = f'<div class="bg" style="width:{d:.0f}px;height:{d:.0f}px;border-radius:50%;{f"right:{70*k:.0f}px;top:{(h-d)/2:.0f}px" if land else f"left:{(w-d)/2:.0f}px;bottom:{110*k:.0f}px"};background-image:url({img(p["photo"])});background-position:{p.get("pos","center")}"></div>'
+    box = f'position:absolute;left:0;top:0;bottom:0;width:{(w*0.62 if land else w):.0f}px;padding:{70*k:.0f}px'
+    return ph + f'<div style="{box};display:flex;flex-direction:column{";text-align:center;align-items:center" if not land else ""}"><div style="margin:{("auto 0" if land else "0")}">{_tagb(p) if p.get("tag") else ""}<h1 style="font-size:{hs:.0f}px;margin-top:{20*k:.0f}px">{p["headline"]}</h1>{sub}</div><div style="margin-top:auto;width:100%">{footer(k)}</div></div>'
+
+LAYOUTS = {'card': L_card, 'cover': L_cover, 'quiet': L_quiet, 'classic': L_classic, 'full': L_full, 'stat': L_stat, 'zoom': L_zoom,
            'compare': L_compare, 'myth': L_myth, 'layered': L_layered,
            'words': L_words, 'arch': L_arch, 'steps': L_steps, 'duotone': L_duotone, 'bubble': L_bubble, 'strip': L_strip}
 
@@ -385,6 +456,7 @@ def page(p, kind):
     t['tint'] = t['brand'] if _lum(t['brand']) < .4 else t['acc'] if _lum(t['acc']) < .4 else '#3A2A1E'
     ty = TYPES.get(p.get('type', 'modern'), TYPES['modern'])
     t.update(hf=ty['hf'], hw=ty['hw'], hls=ty['ls'], hlh=ty['lh'], htt=ty['tt'], ems=ty['ems'], emw=ty['emw'], bf=ty['bf'])
+    CUR.clear(); CUR['mark'] = p.get('mark', 'bar')
     body = LAYOUTS[p.get('layout', 'classic')](p, w, h, k, land)
     body = re.sub(r'(<h1 style="[^"]*?font-size:)(\d+)px', lambda m: f'{m.group(1)}{int(m.group(2))*ty["sc"]:.0f}px', body)
     vars_ = ';'.join(f'--{a}:{b}' for a, b in t.items())

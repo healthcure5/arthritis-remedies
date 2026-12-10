@@ -1,0 +1,22 @@
+[
+ {
+  "id": "t1",
+  "layout": "card",
+  "theme": "hw-sky",
+  "type": "brand",
+  "mark": "corner",
+  "headline": "A slow morning isn't laziness.<br><br>It's how stiff joints warm up. Give them five minutes before you ask anything big of them."
+ },
+ {
+  "id": "t2",
+  "layout": "cover",
+  "theme": "hw-day",
+  "type": "brand",
+  "mark": "corner",
+  "photo": "pexels-35017794.jpg",
+  "pos": "center 30%",
+  "tag": "Swipe",
+  "headline": "5 habits that keep joints stiff",
+  "sub": "Two of them look healthy"
+ }
+]
