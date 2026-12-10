@@ -1,0 +1,12 @@
+[
+ {"id": "night-ad-1", "theme": "midnight", "type": "editorial",
+  "scenes": [
+   {"clip": "rain-window.mp4", "move": "in", "tag": "3:12 a.m.", "headline": "Awake again, <em>waiting for morning.</em>", "sub": "Too stiff and sore to get comfortable.", "secs": 5},
+   {"photo": "hands.jpg", "move": "right", "tag": "You're not imagining it", "headline": "And it isn't <em>just your age.</em>", "sub": "Night pain is common with arthritis, and there's more you can do than wait it out.", "secs": 5.5},
+   {"photo": "px-bed.jpg", "move": "in", "tag": "Try this tonight", "headline": "Warm the stiffest joint <em>before bed.</em>", "sub": "15 to 20 minutes with a heat pack or a warm shower can help it settle.", "secs": 6},
+   {"photo": "chair.jpg", "move": "left", "tag": "Then, each day", "headline": "A few easy moves, <em>even from a chair.</em>", "sub": "Straight answers and a short daily plan. No gym, and no more guessing.", "secs": 5.5},
+   {"clip": "misty-village-sunrise.mp4", "move": "out", "tag": "Little by little", "headline": "Nights can get easier. <em>Mornings follow.</em>", "sub": "", "secs": 4.5}
+  ],
+  "end": {"headline": "Start with the <em>free book.</em>", "sub": "7 Bad Habits for Arthritis, with the audiobook. Free at hingewellco.com", "secs": 3.5}
+ }
+]
