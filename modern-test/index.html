@@ -300,40 +300,96 @@
 <figure class="f3"><img src="/images/modern/face-70s.jpg" alt="" loading="eager" style="object-position:40% 30%"></figure>
 </div>
 </div></section>
-<section class="s"><div class="w split">
-<div class="story-h"><h2>You're not imagining it, and it isn't just your age.</h2></div><div><p style="margin-top:0">Some nights the ache wakes you, and you lie there waiting for morning. Then you get up stiff, shuffle to the bathroom before you can really walk, and some days the stiffness hangs on until lunch.</p><p>The stairs are where it shows. A hand on the rail, then both, one step at a time, hoping nobody's waiting behind you. The jar goes to someone else. Your ring stays in the dish because it won't slide over the knuckle anymore.</p><p>Then you mention it, and someone says it's just getting older, as if the only thing left is to put up with it. At Hingewell, we don't accept that answer. There's a lot you can do, and it starts smaller than you'd think.</p></div>
-<div class="vids slide" role="region" aria-label="What the Program gives back" tabindex="0">
-<figure><img src="/images/px-couple-6962202.jpg"  alt="A smiling couple outdoors in the morning" loading="lazy" decoding="async" width="1280" height="853" style="object-position:50% 50%"><figcaption><b>Shorter stiff mornings</b><span class="vd">Less time waiting for your joints to loosen, so the morning is yours again.</span></figcaption></figure>
-<figure><img src="https://images.pexels.com/photos/3216574/pexels-photo-3216574.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Two hands cradling a warm mug in a cozy sweater" loading="lazy" decoding="async" width="800" height="1000" style="object-position:50% 45%"><figcaption><b>A cup you can hold again</b><span class="vd">Hold a mug, turn a key or do up a button without thinking twice. We help you bring your hands back into your day.</span></figcaption></figure>
-<figure><img src="https://images.pexels.com/photos/1446203/pexels-photo-1446203.jpeg?auto=compress&cs=tinysrgb&w=1000" srcset="https://images.pexels.com/photos/1446203/pexels-photo-1446203.jpeg?auto=compress&cs=tinysrgb&w=700 700w, https://images.pexels.com/photos/1446203/pexels-photo-1446203.jpeg?auto=compress&cs=tinysrgb&w=1000 1000w, https://images.pexels.com/photos/1446203/pexels-photo-1446203.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w" sizes="(max-width:860px) 85vw, 33vw" alt="Two hikers on a sunny mountain trail above a bright blue lake" loading="lazy" decoding="async" width="1400" height="934" style="object-position:62% 55%"><figcaption><b>Stronger, at your own pace</b><span class="vd">Moves made for your kind of arthritis, starting small and building as your body allows. You never have to overdo it.</span></figcaption></figure>
+<style>
+/* Modern sections (Dec 10 test). Big type, fewer words, real moments, swipe rails. */
+.m-sec{padding:clamp(56px,8vw,112px) 0}
+.m-sec h2{font:800 clamp(34px,4.6vw,60px)/1.02 "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.033em;margin:0;text-wrap:balance;max-width:16ch}
+.m-sec .m-lead{font-size:clamp(18px,1.5vw,20px);line-height:1.55;color:#455659;max-width:36em;margin:20px 0 0}
+.m-rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin-top:clamp(28px,4vw,48px);scrollbar-width:thin}
+.m-rail>*{scroll-snap-align:start;min-width:0}
+.m-moment{background:#EAF2F3;border-radius:26px;padding:28px 26px 30px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
+.m-moment b{font:800 clamp(30px,2.6vw,38px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;color:#0B3B44}
+.m-moment p{margin:18px 0 0;font-size:18px;line-height:1.45;color:#1E2A2C}
+.m-moment.dark{background:#0B3B44}.m-moment.dark b{color:#FFC56B}.m-moment.dark p{color:#E6F0F1}
+.m-moment.gold{background:#FFC56B}
+.m-close{font:700 clamp(22px,2.2vw,30px)/1.25 "Plus Jakarta Sans",sans-serif;letter-spacing:-.015em;color:#0B3B44;max-width:30em;margin:clamp(28px,4vw,44px) 0 0;text-wrap:pretty}
+.m-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(28px,4vw,48px)}
+.m-col{border-radius:30px;padding:clamp(26px,3vw,40px)}
+.m-col h3{font:800 clamp(22px,2vw,28px)/1.1 "Plus Jakarta Sans",sans-serif;margin:0 0 18px;letter-spacing:-.02em}
+.m-col ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.m-col li{font-size:19px;line-height:1.4;padding-left:30px;position:relative}
+.m-col li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%}
+.m-no{background:#E3E9EA;color:#2B3A3D}.m-no li::before{border:2px solid #7B8C8F}
+.m-yes{background:#0B3B44;color:#F4F8F8}.m-yes h3{color:#FFC56B}.m-yes li::before{background:#FFC56B}
+.m-note{font-size:16px;color:#455659;margin:22px 0 0;max-width:46em}
+.m-slide{border-radius:28px;padding:30px 28px;min-height:340px;display:flex;flex-direction:column;background:#FAFAF7;border:1.5px solid #DAE6E8}
+.m-slide.cover{background:#0B3B44;color:#fff;border:0;justify-content:space-between}
+.m-slide.cover h3{font:800 clamp(34px,3.2vw,46px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.035em;margin:0;color:#fff}
+.m-slide.cover p{color:#CFE0E2;margin:16px 0 0;font-size:17px}
+.m-slide.cover span{font-weight:800;color:#FFC56B;font-size:15px}
+.m-slide h4{font:800 22px/1.15 "Plus Jakarta Sans",sans-serif;margin:0 0 12px;color:#0B3B44;letter-spacing:-.015em}
+.m-slide p,.m-slide li{font-size:17.5px;line-height:1.5;color:#1E2A2C;margin:0}
+.m-slide ul{margin:0;padding-left:20px;display:grid;gap:10px}
+.m-slide.gold{background:#FFC56B;border:0;justify-content:space-between}
+.m-slide.gold h4{font-size:28px}
+.m-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;background:#0B3B44;color:#fff;font-weight:800;text-decoration:none;font-size:17px}
+.m-btn:focus-visible,.m-nav button:focus-visible{outline:3px solid #1E6670;outline-offset:3px}
+.m-railbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:clamp(28px,4vw,48px)}
+.m-railbar .m-rail{margin-top:0}
+.m-nav{display:flex;gap:10px}.m-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid #0B3B44;background:#fff;color:#0B3B44;font-size:20px;cursor:pointer}
+.m-ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(28px,4vw,48px)}
+.m-ways h3{font:800 clamp(24px,2.2vw,30px)/1.08 "Plus Jakarta Sans",sans-serif;letter-spacing:-.025em;margin:0 0 12px;color:#0B3B44}
+.m-ways p{font-size:18px;line-height:1.5;color:#455659;margin:0}
+.m-ways div{border-top:3px solid #0B3B44;padding-top:20px}
+@media(max-width:760px){.m-split,.m-ways{grid-template-columns:1fr}.m-rail{grid-auto-columns:82%}.m-nav{display:none}}
+.mh .b1{background:#FFC56B!important;color:#0B3B44!important;border-color:#FFC56B!important}
+.mh .b3{background:transparent!important;color:#fff!important;border:2px solid rgba(255,255,255,.7)!important}
+</style>
+
+<section class="m-sec" aria-labelledby="m1"><div class="w">
+<h2 id="m1">You're not imagining it, and it isn't just your age.</h2>
+<div class="m-rail" tabindex="0" aria-label="Moments people with arthritis know">
+<div class="m-moment dark"><b>3 a.m.</b><p>The ache wakes you, and you lie there waiting for morning.</p></div>
+<div class="m-moment"><b>The first steps</b><p>You shuffle to the bathroom before you can really walk. Some days the stiffness hangs on until lunch.</p></div>
+<div class="m-moment gold"><b>The stairs</b><p>A hand on the rail, then both, hoping nobody's waiting behind you.</p></div>
+<div class="m-moment"><b>"You're too young"</b><p>Twenty-nine and told it can't be arthritis. Your knees didn't get the message.</p></div>
+<div class="m-moment"><b>The jar</b><p>It goes to someone else. Your ring stays in the dish because it won't slide over the knuckle.</p></div>
+</div>
+<p class="m-close">Then someone says it's just getting older, as if the only thing left is to put up with it. We don't accept that answer. There's a lot you can do, and it starts smaller than you'd think.</p>
+</div></section>
+
+<section class="m-sec" style="background:#EAF2F3" aria-labelledby="m2"><div class="w">
+<h2 id="m2">Two ways the next year can go.</h2>
+<p class="m-lead">Arthritis rarely takes much in a single day. Moving hurts, so you move less, the muscles that steady the joint get weaker, and the next time hurts a bit more. That slow slide is why waiting feels free, and isn't.</p>
+<div class="m-split">
+<div class="m-col m-no"><h3>If nothing changes</h3><ul><li>Mornings that stay stiff until lunch</li><li>Stairs one at a time, both hands on the rail</li><li>Walks that get shorter, then get skipped</li><li>Nights spent shifting to find a spot that doesn't ache</li><li>Plans picked by what your joints will allow</li></ul></div>
+<div class="m-col m-yes"><h3>What we work toward with you</h3><ul><li>Up and moving before your coffee goes cold</li><li>A steady step on the stairs, one hand free</li><li>Back out the door, a little farther each week</li><li>Evenings set up for a better night's rest</li><li>Saying yes to plans again</li></ul></div>
+</div>
+<p class="m-note">The CDC estimates that 25.7 million of the 58.5 million US adults with arthritis say it limits what they can do. It turns around the same way it slid: a little at a time, starting with a few easy minutes tomorrow morning.</p>
+</div></section>
+
+<section class="m-sec" aria-labelledby="m3"><div class="w">
+<h2 id="m3">One habit from the free book, on the house.</h2>
+<div class="m-railbar" style="margin-bottom:0"><p class="m-lead" style="margin:0">Swipe through it. It takes about a minute.</p><div class="m-nav"><button type="button" data-dir="-1" aria-label="Previous slide">&#8592;</button><button type="button" data-dir="1" aria-label="Next slide">&#8594;</button></div></div>
+<div class="m-rail" id="m-habit" tabindex="0" aria-label="The good-day trap, in five slides" style="grid-auto-columns:minmax(280px,340px)">
+<div class="m-slide cover"><div><h3>The good-day trap</h3><p>Most people with stiff joints fall into it without noticing.</p></div><span>Swipe to see why</span></div>
+<div class="m-slide"><h4>It starts with a good morning</h4><p>You feel like your old self, so you clean the whole house, weed the garden and carry the groceries in one trip. Then you pay for it the rest of the week.</p></div>
+<div class="m-slide"><h4>Why it backfires</h4><p>Cartilage has no blood supply. It's fed by joint fluid, and that fluid only moves when the joint moves. Long rests weaken the muscles around it, and one big push is a common trigger for flares.</p></div>
+<div class="m-slide"><h4>Do this instead</h4><ul><li>Get up and move every half hour.</li><li>Walk five or ten minutes a few times a day.</li><li>On a good day, break big jobs into short blocks.</li><li>Sorer two hours later? Do a little less next time. Just don't stop.</li></ul></div>
+<div class="m-slide gold"><div><h4>That's one habit out of seven.</h4><p>The other six are in the free book, including the sleep habit that can make tomorrow's pain worse.</p></div><a class="m-btn" href="guide.html">Get all seven habits free</a></div>
 </div>
 </div></section>
-<section class="s alt"><div class="w road"><h2>Two ways the next year can go</h2>
-<p class="road-in">Arthritis rarely takes much in a single day. It takes a little at a time. Moving hurts, so you move less. The muscles that hold the joint steady get weaker, the joint carries more of the load, and the next time hurts a bit more. That slow slide is why waiting feels free, and isn't.</p>
-<div class="road-cols"><div class="road-col road-no"><h3>If nothing changes</h3><ul><li>Mornings that stay stiff until lunch</li><li>Stairs one at a time, both hands on the rail</li><li>Walks that get shorter, then get skipped</li><li>Plans picked by what your joints will allow</li><li>Nights spent shifting to find a spot that doesn't ache</li></ul></div>
-<div class="road-col road-yes"><h3>What we work toward with you</h3><ul><li>Up and moving before your coffee goes cold</li><li>A steady step on the stairs, one hand free</li><li>Back out the door, a little farther each week</li><li>Saying yes to plans again</li><li>Evenings set up for a better night's rest</li></ul></div></div>
-<p class="road-note">The CDC estimates that 25.7 million of the 58.5 million US adults with arthritis say it limits what they can do. Staying active is one of the best ways to keep doing the things you love.</p>
-<p class="road-end">It turns around the same way it slid: a little at a time, starting with a few easy minutes tomorrow morning.</p>
+
+<section class="m-sec" style="background:#FAFAF7" aria-labelledby="m4"><div class="w">
+<h2 id="m4">What most arthritis advice gets wrong.</h2>
+<div class="m-ways">
+<div><h3>It treats one ache at a time.</h3><p>We look at the whole day: how you eat, move, rest and live, and turn the research into steps you can take at home.</p></div>
+<div><h3>It's the same for everyone.</h3><p>Osteoarthritis, rheumatoid, gout or another kind: you get the steps that fit yours and skip the ones that don't.</p></div>
+<div><h3>It forgets the bad days.</h3><p>Every move works from a chair or the edge of the bed, because the bad days are exactly when you need something you can do.</p></div>
+</div>
 </div></section>
-<section class="s habit"><div class="w"><div class="habit-card" style="max-width:760px">
-<h2>The good-day trap</h2>
-<p class="sub">One of the seven habits from our free book, on the house. Most people with stiff joints fall into it without noticing.</p>
-<p>A good morning finally comes. You feel like your old self, so you clean the whole house, weed the garden and carry the groceries in one trip. Then you pay for it the rest of the week, and go back to resting until the next good day.</p>
-<p>Here's why it backfires. Cartilage, the cushion in your joints, has no blood supply. It's fed by joint fluid, and that fluid only moves when the joint moves. Long rests let the muscles around the joint get weaker, and one big push is a common trigger for flares.</p>
-<h3 style="margin-top:22px">What to do instead: a little, often</h3>
-<ul class="habit-list" style="padding-left:1.2em;margin:10px 0 18px">
-<li>Stand up and move every half hour, even if it's only to the kitchen and back.</li>
-<li>Walk for five or ten minutes a few times a day, and let it grow slowly.</li>
-<li>On a good day, break big jobs into short blocks with real rests in between.</li>
-<li>If a joint is clearly sorer two hours later, do a little less next time. Just don't stop.</li>
-</ul>
-<p>Your body is still listening. That's one habit out of seven. The other six are in the free book, including the sleep habit that can make tomorrow's pain worse.</p>
-<div class="btns"><a class="b b1" href="guide.html">Get all seven habits free</a></div>
-</div></div></section>
-<section class="s"><div class="w"><h2>How Hingewell helps with arthritis</h2><p class="sub">What most arthritis advice gets wrong, and what we do instead.</p>
-<ol class="steps reveal"><li><span class="num">1</span><h3>A real reset for your joints</h3><p>We read the research on what helps joints heal and move again, from how you eat to how you move, rest and live, so you don't have to. Then we turn it into steps you can take at home, starting small.</p></li>
-<li><span class="num">2</span><h3>A plan made for your kind of arthritis</h3><p>Osteoarthritis, rheumatoid, gout or another kind. You get the steps that fit yours and skip the ones that don't.</p></li>
-<li><span class="num">3</span><h3>Something you can do, even on bad days</h3><p>Every move works from a chair or the edge of the bed, because the bad days are exactly when you need something you can actually do.</p></li></ol></div></section>
+<script>{const r=document.getElementById('m-habit');document.querySelectorAll('.m-nav button').forEach(b=>b.addEventListener('click',()=>{const w=r.firstElementChild.getBoundingClientRect().width+16;r.scrollBy({left:w*Number(b.dataset.dir),behavior:'smooth'})}));}</script>
+
 <section class="s val"><div class="w"><h2>What you get back, and what it costs you.</h2><div class="vgrid"><div class="vget"><h3>What you get back</h3><ul><li>First steps out of bed that feel less like a test.</li><li>Your hands back on the small jobs you now hand to someone else.</li><li>A body that feels more like yours again, and a life that stops bending around your joints.</li><li>A simple plan to follow every day, so you always know what to do next.</li></ul></div><div class="vcost"><h3>What it costs you</h3><ul><li><b>Money</b><span>Free to start. The book is $17, paid once.</span></li><li><b>Time</b><span>A few minutes a day, whenever suits you.</span></li><li><b>Effort</b><span>No gym, no equipment and nothing to install.</span></li><li><b>Risk</b><span>Your money back within 30 days if it isn't right for you.</span></li></ul></div></div></div></section><section class="s"><div class="w">
 <div class="quote"><p class="eye">About Hingewell</p><h3>An arthritis wellness company built around one goal: easier mornings that turn into an easier life.</h3><p>Our team reads the research on arthritis, keeps only what holds up and turns it into steps you can take at home, with the source behind every one. We don't sell pills, creams or braces, so the only thing we gain is your days getting easier.</p><p>Hingewell Co. · Orlando, Florida · <a href="mailto:arthritis@hingewellco.com">arthritis@hingewellco.com</a> · <a href="tel:+13218057049">(321) 805-7049</a></p><p>Questions or feedback? <a href="contact.html">Write to us</a>. Our team reads and answers every message.</p></div>
 </div></section>
