@@ -1,0 +1,180 @@
+[
+ {
+  "id": "01",
+  "format": "cover",
+  "photo": "pexels-7445232.jpg",
+  "kicker": "Hingewell · Mornings",
+  "kicker2": "Sunday",
+  "headline": "A slow morning <i>isn't laziness.</i>",
+  "sub": "Joints that sat still all night need a few minutes to get going. That's how bodies work."
+ },
+ {
+  "id": "02",
+  "format": "search",
+  "typed": "why do my joints hurt",
+  "suggestions": [
+   "when i wake up",
+   "when it rains",
+   "all of a sudden",
+   "when it gets cold",
+   "at night"
+  ],
+  "headline": "You're not the only one typing this <em>at 6 a.m.</em>",
+  "sub": "These are real searches. We answer them in plain words, with the source next to every fact."
+ },
+ {
+  "id": "03",
+  "format": "texts",
+  "name": "Mom",
+  "messages": [
+   [
+    "me",
+    "How were the stairs this morning?"
+   ],
+   [
+    "them",
+    "I'm fine. Don't fuss."
+   ],
+   [
+    "me",
+    "You held the rail with both hands, Mom."
+   ]
+  ],
+  "headline": "\"I'm fine\" is <i>rarely the whole story.</i>",
+  "sub": "Three kinder things to say when a parent won't admit it hurts.",
+  "foot": "Swipe →"
+ },
+ {
+  "id": "04",
+  "format": "number",
+  "big": "30",
+  "unit": "min",
+  "headline": "How long are you stiff after you wake up?",
+  "left": [
+   "Eases within 30 minutes",
+   "typical of osteoarthritis"
+  ],
+  "right": [
+   "Lasts longer than 30",
+   "common with rheumatoid arthritis"
+  ],
+  "tick": [
+   "Wake up",
+   "30 min →"
+  ],
+  "sub": "Time it tomorrow. It's one of the first things a doctor will ask, and only a doctor can tell you which kind you have.",
+  "source": "Sources: NIAMS, Arthritis Foundation"
+ },
+ {
+  "id": "05",
+  "format": "marker",
+  "photo": "px-stairs.jpg",
+  "title": "the <i>stair</i> rule",
+  "notes": [
+   {
+    "text": "going UP?<br><i>strong leg first</i>",
+    "x": 90,
+    "y": 470,
+    "rot": -4
+   },
+   {
+    "text": "coming DOWN?<br><i>sore leg first</i>",
+    "x": 70,
+    "y": 760,
+    "rot": 3,
+    "align": "right"
+   }
+  ],
+  "arrows": [
+   {
+    "x": 560,
+    "y": 420,
+    "dir": "up"
+   },
+   {
+    "x": 330,
+    "y": 900,
+    "dir": "down"
+   }
+  ],
+  "sub": "Physical therapists teach it as \"up with the good, down with the bad.\" Hand on the rail both ways."
+ },
+ {
+  "id": "06",
+  "format": "note",
+  "title": "Things that count as exercise (yes, really)",
+  "date": "December 13, 2026 at 7:12 AM",
+  "items": [
+   "Ankle circles while the coffee brews",
+   "Standing up from the chair twice instead of once",
+   "The long way to the mailbox",
+   "Opening and closing your hands under warm water",
+   "Two trips with the laundry instead of one"
+  ],
+  "script": "it all counts."
+ },
+ {
+  "id": "07",
+  "format": "poll",
+  "headline": "Be honest. You wake up stiff. <i>What's first?</i>",
+  "options": [
+   "Lie there and negotiate",
+   "Stretch under the covers",
+   "Straight to the hot shower",
+   "Coffee. Then we'll talk."
+  ]
+ },
+ {
+  "id": "08",
+  "format": "book",
+  "cover": "cover-habits-rust.jpg",
+  "number": "7",
+  "headline": "habits keep joints stiff. <i>One is probably yours.</i>",
+  "sub": "Each habit sits next to an easy swap, and most swaps cost nothing. Large print. It arrives by email.",
+  "cta": "Free at <i>hingewellco.com</i>"
+ },
+ {
+  "id": "09",
+  "format": "slidecover",
+  "total": 4,
+  "lines": "<i>HEAT</i><br>OR<br><u>ICE?</u>",
+  "sub": "Pick the right one in ten seconds."
+ },
+ {
+  "id": "10",
+  "format": "slide",
+  "n": 2,
+  "total": 4,
+  "q": "Stiff and slow to get going?",
+  "a": "HEAT.",
+  "d": "About 20 minutes, before you move. A warm shower counts.",
+  "bg": "#F28C5B",
+  "fg": "#14201F",
+  "acc": "#14201F"
+ },
+ {
+  "id": "11",
+  "format": "slide",
+  "n": 3,
+  "total": 4,
+  "q": "Sore after a busy day?",
+  "a": "ICE.",
+  "d": "Up to 20 minutes, with a thin towel between the pack and your skin.",
+  "bg": "#BFE6F2",
+  "fg": "#14201F",
+  "acc": "#0B3B44"
+ },
+ {
+  "id": "12",
+  "format": "slide",
+  "n": 4,
+  "total": 4,
+  "q": "Hot, red and swollen?",
+  "a": "CALL.",
+  "d": "Skip the heating pad and ring your doctor, especially with a fever.",
+  "bg": "#14201F",
+  "fg": "#fff",
+  "acc": "#F6C766",
+  "foot": "Source: Mayo Clinic, Arthritis Foundation"
+ }
+]

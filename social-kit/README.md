@@ -1,5 +1,15 @@
 # Hingewell Co daily social kit
 
+## START HERE (Dec 13, 2026): the modern formats lead
+Mardochee approved the new post styles on Dec 13. Use `modern.py` for posts from now on; `render.py` layouts are the fallback.
+- `python3 modern.py days/dMMDD` reads `days/dMMDD/modern.json` and writes `days/dMMDD/img/ID.jpg` (1080x1350, used on every platform). It needs Playwright with Chromium.
+- Formats: cover (magazine cover, real person), search (search bar with real suggestions), texts (phone thread, an illustration, never a real customer), number (giant number and a teaching bar), marker (handwritten notes and arrows on a photo), note (phone note), poll, book (product post led by what the reader gets), slidecover and slide (swipe sets).
+- One of each, ready to copy: `days/samples1213/modern.json`.
+- Handwritten marker notes and drawings on photos are allowed (Mardochee, Dec 13). The old "real photos only, no drawings" rule is removed.
+- No two posts in a day share a format, except slides of one swipe set. Only the corner mark, the brand fonts and the voice stay the same.
+- A new format is welcome whenever a post has a better idea. Add it to modern.py.
+- Posts per day and the per-platform plan are in the project doc `claude/post-redesign-dec13.md`.
+
 Used by the daily posting task. The rules (voice, mix, value ladder) are in the claude.ai project doc `claude/daily-posting-playbook.md`.
 
 ## Design variety (Mardochee, Dec 9)
@@ -33,7 +43,7 @@ Sites block fetches to hingewellco.com, so add a red button to the page with JS 
 - YouTube Posts: channel Posts tab composer. Paste text into `#contenteditable-root`, Image > "select from your computer", Post dropdown > Schedule post, pick time from `tp-yt-paper-item` (text uses a narrow space before AM/PM). The channel needs phone verification (youtube.com/verify) to get past the daily post limit and to make links clickable.
 
 ## Never
-Mention the old names or myhingecare.com. Use illustrated people images (chair-exercise, walk-together, warm-mug-hands). Post the same day twice.
+Mention the old names or myhingecare.com. Use the AI-looking illustrated people images (chair-exercise, walk-together, warm-mug-hands). Post the same day twice.
 
 ## Video posts (Mardochee, Dec 9)
 - Some days, not every day, a few posts can be short vertical videos (1080x1920) made with video.py: words appear in timed blocks over moving photos or stock clips, ending on a brand card. See days/vdemo/videos.json.
