@@ -1,0 +1,46 @@
+name: Free helper (daily brief)
+
+# Runs free on GitHub Actions for this public repo. No Claude credits.
+# Times are UTC. Eastern = UTC-5 in winter, UTC-4 in summer.
+on:
+  schedule:
+    - cron: "5 9 * * 0-5"    # about 4:05 am ET: full morning brief
+    - cron: "45 16 * * 0-5"  # about 11:45 am ET: fresh forum questions
+    - cron: "45 0 * * 1-6"   # about 7:45 pm ET (Sun to Fri evening): fresh forum questions
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "morning or refresh"
+        default: "morning"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: helper
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the brief
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "5 9 * * 0-5" ]; then MODE=morning; else MODE=refresh; fi
+          fi
+          python helper/daily_brief.py "$MODE"
+      - name: Save it to the repo
+        run: |
+          git config user.name "hingewell-helper"
+          git config user.email "helper@hingewellco.com"
+          git add helper/briefs
+          git diff --cached --quiet && exit 0
+          git commit -m "Free helper: brief $(date -u +%F-%H%M) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
