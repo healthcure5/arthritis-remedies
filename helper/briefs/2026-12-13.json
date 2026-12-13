@@ -1,5 +1,5 @@
 {
- "made": "2026-12-13T11:55-05:00",
+ "made": "2026-12-13T11:57-05:00",
  "mode": "morning",
  "forum_questions": [],
  "studies": [
@@ -146,54 +146,6 @@
  ],
  "news": [
   {
-   "source": "ScienceDaily, arthritis",
-   "title": "A single injection could help stop osteoarthritis in its tracks",
-   "date": "Mon, 30 Nov 2026 05:26:24 EST",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "Natural compound could fight rheumatoid arthritis at its source",
-   "date": "Wed, 21 Oct 2026 23:37:25 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261020085309.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "New knee arthritis treatment delivers lasting pain relief without surgery",
-   "date": "Wed, 14 Oct 2026 00:39:11 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261013234801.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "A surprisingly simple way to relieve knee arthritis pain without pills or surgery",
-   "date": "Sat, 10 Oct 2026 20:00:24 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261009025434.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "FDA-approved epilepsy drug may help reverse osteoarthritis damage",
-   "date": "Thu, 08 Oct 2026 09:52:56 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261006234528.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "Goodbye joint replacements? Stanford scientists found a way to regrow cartilage and stop arthritis",
-   "date": "Tue, 06 Oct 2026 09:03:47 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261005011249.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "Some joints may be primed for rheumatoid arthritis before birth",
-   "date": "Sat, 05 Sep 2026 18:19:53 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/09/260901070538.htm"
-  },
-  {
-   "source": "ScienceDaily, arthritis",
-   "title": "A cancer therapy put severe rheumatoid arthritis into remission",
-   "date": "Sat, 29 Aug 2026 21:28:13 EDT",
-   "url": "https://www.sciencedaily.com/releases/2026/08/260828082330.htm"
-  },
-  {
    "source": "NIH news releases",
    "title": "Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskeletal and Skin Diseases",
    "date": "Mon, 12/07/2026 - 10:00",
@@ -207,21 +159,15 @@
   },
   {
    "source": "Google News, arthritis (2 days)",
-   "title": "UK's first in-depth study of farming with arthritis aims to improve farmers' quality of life - Farmers Guardian",
-   "date": "Sun, 13 Dec 2026 12:03:16 GMT",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnh6LVdzNmljMjRvQ2M1OE16ZEJYRnI0bHZNd1lOdHBqeWdvS1JaU0d2WFhUNUlaTmNkeG85UWM3ZnpmUlVrX0JURXJCN0NsSk9yZGJzaVRmajcxNHUzcTlFYnpZeTZhNC1pYmRfR1oySm5UWDVuWjhFcGpGb091WEpPekQzdWc0NTducE94dzNVV3ZfcTl2cmY2OU5tTHZNUGJmcUJWSlRaSVdWbi1CY3ln?oc=5"
-  },
-  {
-   "source": "Google News, arthritis (2 days)",
    "title": "Study finds a mixed signal for GLP-1 drugs in psoriatic arthritis: less joint pain and swelling, but more recorded psoriasis - Medical Daily",
    "date": "Fri, 11 Dec 2026 17:51:19 GMT",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVU5X0E3ejZlQzBxRmlodkNNeU9RR2g2ZTN5R3BodkN1dG1tVlhsQURwczlhcmhUb0pLaE1obFpnZmdGcTBmbERaLThvOURZLURuV3RhSVhsZ0N5NHljMi1IV2lzTzBIWWNmMERWU0xNdGV2WHZQSmpYcXpISHBSUEhVR0J3REtQN0NuUjcwZVFIcktLVGlaSA?oc=5"
   },
   {
    "source": "Google News, arthritis (2 days)",
-   "title": "Insights: new treatment for arthritis patients - WZMQ 19 News",
-   "date": "Sat, 12 Dec 2026 04:44:23 GMT",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcHh0MlZQaW9TamRqdTNJOGF3NU9VU3dQYXlET0hXbUpxem1JSmtPQzhLZWZnaUVvN0FFUHplb0F0eFhtODhHMHIwSFd4NHVBUWJPb3RySnBmcmN1VDVxcnc4TmRvTkxnSm1BcW5FakQyRHN4X3NpYXN3OXp2cmdfZUs5SmpyaVE?oc=5"
+   "title": "UK's first in-depth study of farming with arthritis aims to improve farmers' quality of life - Farmers Guardian",
+   "date": "Sun, 13 Dec 2026 12:03:16 GMT",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnh6LVdzNmljMjRvQ2M1OE16ZEJYRnI0bHZNd1lOdHBqeWdvS1JaU0d2WFhUNUlaTmNkeG85UWM3ZnpmUlVrX0JURXJCN0NsSk9yZGJzaVRmajcxNHUzcTlFYnpZeTZhNC1pYmRfR1oySm5UWDVuWjhFcGpGb091WEpPekQzdWc0NTducE94dzNVV3ZfcTl2cmY2OU5tTHZNUGJmcUJWSlRaSVdWbi1CY3ln?oc=5"
   },
   {
    "source": "Google News, arthritis (2 days)",
@@ -231,15 +177,21 @@
   },
   {
    "source": "Google News, arthritis (2 days)",
-   "title": "Two-time Olympic skicross medalist Alex Fiva has serious knee injury at age 40 - Beaumont Enterprise",
-   "date": "Sun, 13 Dec 2026 14:15:52 GMT",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9mNW01ZzV2Zi1BM0k1U2dNNXpRYjN3Qm1NWkVmTmJVaWtOVEh4VnN3T1NCU09nLWl5U1B5cWxpenB1TF9uSWxBMEhjc29NUDB1NlluSjRMLXJJSmNHTTBTU1ZaMEFCRTN0bElIXzRnLXNkaGs5TlNPMmFGaEFqUUhRZnZHQm11eVN6cy1RSm9RZTBiUnRlcmpUa0N5d0tEVl8xWEo0S1JVemd4V1JyQw?oc=5"
-  },
-  {
-   "source": "Google News, arthritis (2 days)",
    "title": "Jo Neva Knight Light - The Arkansas Democrat-Gazette",
    "date": "Sun, 13 Dec 2026 06:03:30 GMT",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY25Ea1BkX3FFRk9qVmt1TmRvTWUwLTk5Mmg1a0hUMzJ6VEZXaE5GU0hmVkptNWw3QU5yTEFtdkJIai1mdjR4Q3NyUGpQSXQ5ZXItYWVmMnlpTW1SZDVhNzdIUE5IVzZvVW5xTm53YXdZNGMxWWlYb1pmaTgxSjZrU2l1MTM0Mkh1?oc=5"
+  },
+  {
+   "source": "Google News, arthritis (2 days)",
+   "title": "Insights: new treatment for arthritis patients - WZMQ 19 News",
+   "date": "Sat, 12 Dec 2026 04:44:23 GMT",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcHh0MlZQaW9TamRqdTNJOGF3NU9VU3dQYXlET0hXbUpxem1JSmtPQzhLZWZnaUVvN0FFUHplb0F0eFhtODhHMHIwSFd4NHVBUWJPb3RySnBmcmN1VDVxcnc4TmRvTkxnSm1BcW5FakQyRHN4X3NpYXN3OXp2cmdfZUs5SmpyaVE?oc=5"
+  },
+  {
+   "source": "Google News, arthritis (2 days)",
+   "title": "Two-time Olympic skicross medalist Alex Fiva has serious knee injury at age 40 - Beaumont Enterprise",
+   "date": "Sun, 13 Dec 2026 14:15:52 GMT",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9mNW01ZzV2Zi1BM0k1U2dNNXpRYjN3Qm1NWkVmTmJVaWtOVEh4VnN3T1NCU09nLWl5U1B5cWxpenB1TF9uSWxBMEhjc29NUDB1NlluSjRMLXJJSmNHTTBTU1ZaMEFCRTN0bElIXzRnLXNkaGs5TlNPMmFGaEFqUUhRZnZHQm11eVN6cy1RSm9RZTBiUnRlcmpUa0N5d0tEVl8xWEo0S1JVemd4V1JyQw?oc=5"
   },
   {
    "source": "Google News, arthritis (2 days)",
@@ -267,6 +219,12 @@
   },
   {
    "source": "Google News, joint pain (2 days)",
+   "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration - Stamford Advocate",
+   "date": "Sun, 13 Dec 2026 09:22:30 GMT",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3hUYkpuYXdhRVdJdFRDMDE0al9MRENzMkFmcHhhRnZtQW9xdmZ6RGF2WDktTjFLaXViY0NJb3EteWJiRGtzd3Nrb0JSR2lFZzh6bEN0M1Jrb1VLV2NxYmFBRHBvUmhPQ18tWUVzdGNHWXM2YkhyZTVmbWRBNHpaM0hkeERpQUoySVRBcGI3bXRXYU5wdHpGVkF3Vmc3RkZzOHdRNlJIeE5YTWhF?oc=5"
+  },
+  {
+   "source": "Google News, joint pain (2 days)",
    "title": "Prolonged Smartphone Use Raises Risk of Back Pain and Headache - Pain News Network",
    "date": "Fri, 11 Dec 2026 22:23:30 GMT",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0V6cGZoOGNBbkFTY3pQYlB6c1NEWGc0cWdrak95Q0VIV0ZCZWJXYXRram8xQkZQZGdmV2l0X2k4MWM2dVQ5elROclBhbkxnZEt0MTdseWxvQ1oxWWtFUjNmdFlZV2Q3TVZzYXhibWthNFE4QWIwckJ1ejB2d3FTWGxtN3RJcWZnYzdKZVNMUm8yYmplR1p0ejFLQlFjOVFldGJQQmpic2J5d1NJYnc?oc=5"
@@ -285,15 +243,9 @@
   },
   {
    "source": "Google News, joint pain (2 days)",
-   "title": "Study finds a mixed signal for GLP-1 drugs in psoriatic arthritis: less joint pain and swelling, but more recorded psoriasis - Medical Daily",
-   "date": "Fri, 11 Dec 2026 17:51:19 GMT",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVU5X0E3ejZlQzBxRmlodkNNeU9RR2g2ZTN5R3BodkN1dG1tVlhsQURwczlhcmhUb0pLaE1obFpnZmdGcTBmbERaLThvOURZLURuV3RhSVhsZ0N5NHljMi1IV2lzTzBIWWNmMERWU0xNdGV2WHZQSmpYcXpISHBSUEhVR0J3REtQN0NuUjcwZVFIcktLVGlaSA?oc=5"
-  },
-  {
-   "source": "Google News, joint pain (2 days)",
-   "title": "Review Finds No Overall Link Between Chronic Pain and Cancer Risk - Bioengineer.org",
-   "date": "Sat, 12 Dec 2026 09:33:42 GMT",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGVlS0Z5d215bnA4Zy1rZDE0ZUJ4ajFrOXRwbVFoZEY5YVhueDZidnk4VFNIWmcyWktNVWdfNVFGa2RPeEhKdkxCdTBmSkkwN0h4QnNHN2hGenBxSUlPR0hHdFlZY2t5aklrcm9kaFJrbnUzOXBmczhkejR4d1FVT0M5S20zZ1lZSUdqWU9LVXh1SHpJ?oc=5"
+   "title": "FAERS Reports Show Early Inclisiran Adverse Event Reporting Pattern - Bioengineer.org",
+   "date": "Sun, 13 Dec 2026 00:08:42 GMT",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3VtWTRmMnA0SW5fbU5wbmM5QUhyd1IxTUZTRE95U3pJN0lSNEFQek1QSzZFWG1fLUdFdDREamo5RUh1SlZQRGx3cXd0cEQ1YlQ5amsxd3A1a2NkQ2E1Z2gxa0ktNlBXZ2NDbHVEVEw0dVY0NV8tZGlXbmZUMGQzdnV2eTZDTmx6Vm5GU2xSRE12aUZRTnZJ?oc=5"
   }
  ],
  "weather": [
@@ -312,7 +264,7 @@
    "city": "New York",
    "low_today": 35.0,
    "lows_next": [
-    41.2,
+    41.6,
     52.4
    ],
    "flags": [
@@ -344,7 +296,7 @@
   },
   {
    "city": "Dallas",
-   "low_today": 41.0,
+   "low_today": 41.1,
    "lows_next": [
     37.1,
     35.3
@@ -353,18 +305,18 @@
   },
   {
    "city": "Denver",
-   "low_today": 20.4,
+   "low_today": 21.2,
    "lows_next": [
     25.0,
     27.9
    ],
    "flags": [
-    "freezing (low 20\u00b0F)"
+    "freezing (low 21\u00b0F)"
    ]
   },
   {
    "city": "Los Angeles",
-   "low_today": 46.8,
+   "low_today": 47.0,
    "lows_next": [
     48.5,
     55.1
@@ -375,7 +327,7 @@
    "city": "Seattle",
    "low_today": 40.3,
    "lows_next": [
-    47.2,
+    47.1,
     39.3
    ],
    "flags": [
@@ -384,7 +336,7 @@
   },
   {
    "city": "Minneapolis",
-   "low_today": 22.2,
+   "low_today": 21.9,
    "lows_next": [
     14.3,
     10.7
@@ -397,7 +349,7 @@
    "city": "Boston",
    "low_today": 26.2,
    "lows_next": [
-    40.3,
+    40.5,
     56.7
    ],
    "flags": [
@@ -407,7 +359,7 @@
   },
   {
    "city": "Phoenix",
-   "low_today": 40.8,
+   "low_today": 41.6,
    "lows_next": [
     35.5,
     42.3
@@ -435,8 +387,8 @@
    "arthritis cream",
    "arthritis symptoms",
    "arthritis in knee",
-   "arthritis pain relief",
-   "arthritis treatment"
+   "arthritis treatment",
+   "arthritis and rheumatism associates"
   ],
   "why does arthritis": [
    "why does arthritis hurt",
@@ -546,11 +498,6 @@
   "sitemap_missing": []
  },
  "problems": [
-  "reddit r/Arthritis: HTTPError",
-  "reddit r/rheumatoid: HTTPError",
-  "reddit r/Osteoarthritis: HTTPError",
-  "reddit r/ChronicPain: HTTPError",
-  "reddit r/Fibromyalgia: HTTPError",
-  "reddit r/Gout: HTTPError"
+  "Reddit refused the helper (HTTPError); the answer tasks find fresh questions themselves"
  ]
 }
