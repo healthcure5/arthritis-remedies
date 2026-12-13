@@ -99,8 +99,9 @@ FEEDS = [
     ("Google News, joint pain (2 days)",
      "https://news.google.com/rss/search?q=%22joint+pain%22+when:2d&hl=en-US&gl=US&ceid=US:en"),
 ]
-NIH_KEEP = re.compile(r"arthrit|joint|rheumat|osteo|gout|lupus|pain|inflamm|musculo|bone|aging|sleep",
-                      re.I)
+KEEP = re.compile(r"arthrit|joint|rheumat|osteo|gout|lupus|cartilage|knee|hip\b|stiff|musculo|"
+                  r"chronic pain|back pain|fibromyalg|inflamm", re.I)
+SKIP = re.compile(r"\bcats?\b|\bdogs?\b|\bpets?\b|obituar|funeral|light$", re.I)
 
 
 def rss():
@@ -114,7 +115,7 @@ def rss():
         n = 0
         for item in root.iter("item"):
             title = clean(item.findtext("title"), 180)
-            if name.startswith("NIH") and not NIH_KEEP.search(title):
+            if not KEEP.search(title) or SKIP.search(title):
                 continue
             raw_date = item.findtext("pubDate") or ""
             try:
