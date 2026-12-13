@@ -14,6 +14,7 @@ Standard library only. Every source is optional: if one can't be reached the
 brief says so and moves on.
 """
 import datetime as dt
+import email.utils
 import html
 import json
 import os
@@ -115,7 +116,14 @@ def rss():
             title = clean(item.findtext("title"), 180)
             if name.startswith("NIH") and not NIH_KEEP.search(title):
                 continue
-            out.append({"source": name, "title": title, "date": clean(item.findtext("pubDate"), 40),
+            raw_date = item.findtext("pubDate") or ""
+            try:
+                when = email.utils.parsedate_to_datetime(raw_date)
+                if (NOW - when).days > 3:
+                    continue
+            except Exception:  # noqa: BLE001
+                pass
+            out.append({"source": name, "title": title, "date": clean(raw_date, 40),
                         "url": (item.findtext("link") or "").strip()})
             n += 1
             if n >= 8:
@@ -212,8 +220,9 @@ def reddit():
         try:
             data = json.loads(get(f"https://www.reddit.com/r/{sub}/new.json?limit=30&raw_json=1"))
         except Exception as e:  # noqa: BLE001
-            problems.append(f"reddit r/{sub}: {type(e).__name__}")
-            continue
+            problems.append(f"Reddit refused the helper ({type(e).__name__}); "
+                            "the answer tasks find fresh questions themselves")
+            break
         for c in data.get("data", {}).get("children", []):
             p = c["data"]
             age_h = (NOW.timestamp() - p.get("created_utc", 0)) / 3600
@@ -357,8 +366,8 @@ def main():
         md_list(data["recent_posts"], lambda p: f"- {p}"),
         "",
         "## Site check",
-        md_list([f"{k} (linked from {', '.join(v)})" for k, v in (sc.get("broken_links") or {}).items()],
-                lambda x: f"- broken link: {x}"),
+        "\n".join(f"- broken link: {k} (linked from {', '.join(v)})"
+                  for k, v in (sc.get("broken_links") or {}).items()) or "- links: none broken",
         md_list(sc.get("sitemap_missing") or [], lambda x: f"- sitemap page missing: {x}")
         if sc.get("sitemap_missing") else "- sitemap: every page exists",
     ]

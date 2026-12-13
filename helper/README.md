@@ -8,7 +8,7 @@ Gathers the raw material the scheduled tasks need, for free, on GitHub Actions
   dates in the next 7 days, real Google search suggestions, fresh Reddit questions, our posts from
   the last 8 days, and a check of the site's links and sitemap.
   Writes `helper/briefs/YYYY-MM-DD.md` (+ `.json`) and `helper/briefs/latest.md`.
-- `daily_brief.py refresh` (about 11:45 am and 7:45 pm ET): fresh Reddit questions only,
+- `daily_brief.py refresh`: fresh Reddit questions only (not scheduled: Reddit refuses GitHub's servers),
   in `helper/briefs/latest-forums.md`, before the midday and evening answer runs.
 
 The brief is leads, not facts: tasks still open the primary source before anything goes out.

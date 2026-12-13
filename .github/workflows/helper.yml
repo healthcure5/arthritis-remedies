@@ -5,8 +5,6 @@ name: Free helper (daily brief)
 on:
   schedule:
     - cron: "5 9 * * 0-5"    # about 4:05 am ET: full morning brief
-    - cron: "45 16 * * 0-5"  # about 11:45 am ET: fresh forum questions
-    - cron: "45 0 * * 1-6"   # about 7:45 pm ET (Sun to Fri evening): fresh forum questions
   workflow_dispatch:
     inputs:
       mode:
@@ -32,9 +30,7 @@ jobs:
       - name: Build the brief
         run: |
           MODE="${{ github.event.inputs.mode }}"
-          if [ -z "$MODE" ]; then
-            if [ "${{ github.event.schedule }}" = "5 9 * * 0-5" ]; then MODE=morning; else MODE=refresh; fi
-          fi
+          [ -z "$MODE" ] && MODE=morning
           python helper/daily_brief.py "$MODE"
       - name: Save it to the repo
         run: |
