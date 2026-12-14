@@ -690,3 +690,8 @@ html body .club-band .wide a.b.b1:hover{background:#0F3F45!important}
 .js .finale.in .rush .w2 svg{animation:hcflow 26s linear 1.75s infinite reverse}
 .js .finale.in .rush .w3 svg{animation:hcflow 32s linear 1.8s infinite}
 .js .finale.in .rush .w4 svg{animation:hcflow 40s linear 1.85s infinite reverse}
+
+/* Dec 14: keep menu words on one line; computer menu shows from 1280px */
+.hd .nav a{white-space:nowrap}
+@media (min-width:1100px) and (max-width:1279px){.hd .nav{display:none}}
+@media (min-width:1280px){.hd .nav{gap:22px}}
