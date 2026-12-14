@@ -237,6 +237,48 @@ def reddit():
     return out[:30]
 
 
+# ---------- fresh questions on Bluesky and Mastodon (public, read-only) ----------
+def fediverse():
+    out = []
+    try:
+        q = urllib.parse.urlencode({"q": "arthritis", "sort": "latest", "limit": 50})
+        data = json.loads(get("https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?" + q))
+        for p in data.get("posts", []):
+            rec = p.get("record", {})
+            text = rec.get("text", "")
+            when = dt.datetime.fromisoformat(rec.get("createdAt", "").replace("Z", "+00:00"))
+            age_h = (NOW - when).total_seconds() / 3600
+            if age_h > 30 or not QUESTION.search(text):
+                continue
+            rkey = p.get("uri", "").rsplit("/", 1)[-1]
+            handle = p.get("author", {}).get("handle", "")
+            out.append({"where": "Bluesky", "title": clean(text, 160), "hours_ago": round(age_h, 1),
+                        "comments": p.get("replyCount", 0),
+                        "url": f"https://bsky.app/profile/{handle}/post/{rkey}"})
+    except Exception as e:  # noqa: BLE001
+        problems.append(f"Bluesky search: {type(e).__name__}")
+    for tag in ("arthritis", "rheumatoidarthritis", "chronicpain"):
+        try:
+            data = json.loads(get(f"https://mastodon.social/api/v1/timelines/tag/{tag}?limit=40"))
+        except Exception as e:  # noqa: BLE001
+            problems.append(f"Mastodon #{tag}: {type(e).__name__}")
+            continue
+        for p in data:
+            text = clean(p.get("content", ""), 300)
+            when = dt.datetime.fromisoformat(p.get("created_at", "").replace("Z", "+00:00"))
+            age_h = (NOW - when).total_seconds() / 3600
+            if age_h > 30 or not QUESTION.search(text):
+                continue
+            out.append({"where": f"Mastodon #{tag}", "title": clean(text, 160), "hours_ago": round(age_h, 1),
+                        "comments": p.get("replies_count", 0), "url": p.get("url", "")})
+    seen, uniq = set(), []
+    for o in sorted(out, key=lambda x: (x["comments"], x["hours_ago"])):
+        if o["url"] in seen:
+            continue
+        seen.add(o["url"]); uniq.append(o)
+    return uniq[:20]
+
+
 # ---------- recent post topics from the repo (avoid repeats) ----------
 def recent_posts():
     out = []
@@ -307,6 +349,7 @@ def main():
     stamp = NOW.strftime("%Y-%m-%d")
     data = {"made": NOW.isoformat(timespec="minutes"), "mode": mode}
     data["forum_questions"] = section(reddit) or []
+    data["social_questions"] = section(fediverse) or []
     if mode == "morning":
         data["studies"] = section(pubmed) or []
         data["news"] = section(rss) or []
@@ -362,6 +405,10 @@ def main():
         "## Fresh questions on Reddit (last 30 hours, least answered first)",
         md_list(data["forum_questions"],
                 lambda q: f"- r/{q['sub']} · {q['hours_ago']} h ago · {q['comments']} replies: {q['title']} {q['url']}"),
+        "",
+        "## Fresh questions on Bluesky and Mastodon (last 30 hours, least answered first)",
+        md_list(data["social_questions"],
+                lambda q: f"- {q['where']} · {q['hours_ago']} h ago · {q['comments']} replies: {q['title']} {q['url']}"),
         "",
         "## Our posts in the last 8 days (don't repeat these topics)",
         md_list(data["recent_posts"], lambda p: f"- {p}"),
