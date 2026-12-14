@@ -51,10 +51,10 @@
     'guide':['/images/cover-habits-rust.jpg','7 Bad Habits for Arthritis, free in your inbox.'],
     'book':['/images/cover-joint-reset.jpg','The Joint Reset: what to try, and how to start.'],
     'course-info':['https://images.pexels.com/photos/8436937/pexels-photo-8436937.jpeg?auto=compress&cs=tinysrgb&w=900','The Program: one small step a day, at your own pace.'],
-    'club':['https://images.pexels.com/photos/6972778/pexels-photo-6972778.jpeg?auto=compress&cs=tinysrgb&w=900','The Club: one focus a month, from $9 a month.'],
-    'shop':['https://images.pexels.com/photos/6975819/pexels-photo-6975819.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
-    '#shop':['https://images.pexels.com/photos/6975819/pexels-photo-6975819.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
-    'about-hingewell':['https://images.pexels.com/photos/6874324/pexels-photo-6874324.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
+    'club':['https://images.pexels.com/photos/3760554/pexels-photo-3760554.jpeg?auto=compress&cs=tinysrgb&w=900','The Club: one focus a month, from $9 a month.'],
+    'shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
+    '#shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
+    'about-hingewell':['https://images.pexels.com/photos/1417249/pexels-photo-1417249.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
     'contact':['https://images.pexels.com/photos/5257554/pexels-photo-5257554.jpeg?auto=compress&cs=tinysrgb&w=900','Write to us. A real person writes back.'],
     'circle':['https://images.pexels.com/photos/8172782/pexels-photo-8172782.jpeg?auto=compress&cs=tinysrgb&w=900','The Circle: a small group, opening in January 2027.']
   };
