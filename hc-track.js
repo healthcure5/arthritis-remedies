@@ -55,22 +55,62 @@
 })();
 
 /* Remembers where a visitor came from (the tag in the link, or the site that sent them) for up to 30 days,
-   so the signup forms can save it with the subscriber. Only a short source label is stored in the browser. */
+   so the signup forms can save it with the subscriber. Only a short source label is stored in the browser.
+   Dec 14: platform names are cleaned up (m.facebook.com, l.instagram.com, t.co and so on become one name),
+   visits from inside the Facebook, Instagram and other apps are recognised even when the app hides where
+   they came from, and the first place someone ever came from is kept too. */
 (function () {
-  var KEY = 'hc-src';
+  var KEY = 'hc-src', FIRST = 'hc-first';
+  var HOSTS = [
+    [/(^|\.)facebook\.com$|^fb\.(com|me)$/, 'facebook'], [/(^|\.)instagram\.com$/, 'instagram'],
+    [/(^|\.)youtube\.com$|^youtu\.be$/, 'youtube'], [/^t\.co$|(^|\.)(x|twitter)\.com$/, 'x'],
+    [/(^|\.)pinterest\.[a-z.]+$|^pin\.it$/, 'pinterest'], [/(^|\.)reddit\.com$/, 'reddit'],
+    [/(^|\.)threads\.(net|com)$/, 'threads'], [/(^|\.)tiktok\.com$/, 'tiktok'], [/(^|\.)bsky\.app$/, 'bluesky'],
+    [/(^|\.)quora\.com$/, 'quora'], [/(^|\.)nextdoor\.com$/, 'nextdoor'], [/(^|\.)linkedin\.com$|^lnkd\.in$/, 'linkedin'],
+    [/(^|\.)healthunlocked\.com$/, 'healthunlocked'], [/(^|\.)myrateam\.com$/, 'myrateam'], [/(^|\.)inspire\.com$/, 'inspire'],
+    [/(^|\.)themighty\.com$/, 'themighty'], [/(^|\.)bezzy\.com$/, 'bezzy'], [/(^|\.)agingcare\.com$/, 'agingcare'],
+    [/(^|\.)substack\.com$/, 'substack'], [/(^|\.)tumblr\.com$/, 'tumblr'], [/(^|\.)medium\.com$/, 'medium'],
+    [/(^|\.)google\.[a-z.]+$/, 'google'], [/(^|\.)bing\.com$/, 'bing'], [/(^|\.)duckduckgo\.com$/, 'duckduckgo'],
+    [/(^|\.)yahoo\.com$/, 'yahoo'], [/(^|\.)chatgpt\.com$|(^|\.)openai\.com$/, 'chatgpt'], [/(^|\.)perplexity\.ai$/, 'perplexity'],
+    [/(^|\.)mail\.google\.com$|mailerlite|mlsend/, 'email']
+  ];
+  var ALIAS = { fb: 'facebook', ig: 'instagram', yt: 'youtube', twitter: 'x', pin: 'pinterest', tw: 'x' };
   function safe(v) { return (v || '').replace(/[^\w\s\-\/.:+]/g, '').trim().slice(0, 80); }
-  function read() { try { var v = JSON.parse(localStorage.getItem(KEY) || 'null'); return v && Date.now() - v.t < 2592000000 ? v : null; } catch (e) { return null; } }
-  function write(o) { try { o.t = Date.now(); localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} }
+  function get(k) { try { var v = JSON.parse(localStorage.getItem(k) || 'null'); return v && (k === FIRST || Date.now() - v.t < 2592000000) ? v : null; } catch (e) { return null; } }
+  function put(k, o) { try { o.t = Date.now(); localStorage.setItem(k, JSON.stringify(o)); } catch (e) {} }
+  function host(h) { h = (h || '').toLowerCase().replace(/^www\./, ''); for (var i = 0; i < HOSTS.length; i++) if (HOSTS[i][0].test(h)) return HOSTS[i][1]; return h; }
+  function inApp() {
+    var ua = navigator.userAgent || '';
+    if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A/.test(ua)) return 'facebook';
+    if (/Instagram/.test(ua)) return 'instagram';
+    if (/Pinterest/.test(ua)) return 'pinterest';
+    if (/musical_ly|TikTok|BytedanceWebview/.test(ua)) return 'tiktok';
+    if (/Threads/.test(ua)) return 'threads';
+    if (/Snapchat/.test(ua)) return 'snapchat';
+    if (/LinkedInApp/.test(ua)) return 'linkedin';
+    if (/Twitter/.test(ua)) return 'x';
+    return '';
+  }
+  var found = null;
   try {
-    var q = new URLSearchParams(location.search), s = safe(q.get('utm_source')), m = safe(q.get('utm_medium')), c = safe(q.get('utm_campaign'));
-    if (s) { write({ source: s + (m ? ' / ' + m : ''), campaign: c }); }
-    else if (!read() && document.referrer) {
-      var h = new URL(document.referrer).hostname.replace(/^www\./, '');
-      if (h && h !== location.hostname.replace(/^www\./, '')) write({ source: safe(h) + ' / referral', campaign: '' });
-    }
+    var q = new URLSearchParams(location.search), s = safe(q.get('utm_source')).toLowerCase(), m = safe(q.get('utm_medium')), c = safe(q.get('utm_campaign'));
+    s = ALIAS[s] || s;
+    var ref = '';
+    try { if (document.referrer) { var rh = new URL(document.referrer).hostname.replace(/^www\./, ''); if (rh && rh !== location.hostname.replace(/^www\./, '')) ref = host(rh); } } catch (x) {}
+    if (s) found = { source: s + (m ? ' / ' + m : ''), campaign: c };
+    else if (ref) found = { source: ref + ' / referral', campaign: '' };
+    else if (inApp()) found = { source: inApp() + ' / in-app', campaign: '' };
+    if (found && (s || !get(KEY))) put(KEY, found);
+    if (found && !get(FIRST)) put(FIRST, { source: found.source, campaign: found.campaign });
   } catch (e) {}
   window.hcSource = function () {
-    var v = read();
-    return v && v.source ? { source: v.source, campaign: v.campaign || '' } : { source: 'direct / unknown', campaign: '' };
+    var v = get(KEY), f = get(FIRST);
+    var out = v && v.source ? { source: v.source, campaign: v.campaign || '' } : { source: 'direct / unknown', campaign: '' };
+    if (f && f.source && f.source !== out.source && !out.campaign) out.campaign = 'first: ' + f.source;
+    return out;
   };
+  try {
+    var now = window.hcSource();
+    if (typeof gtag === 'function') gtag('set', 'user_properties', { hw_source: now.source.split(' / ')[0].slice(0, 36) });
+  } catch (e) {}
 })();

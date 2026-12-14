@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hingewell Co</title>
+<meta http-equiv="refresh" content="2; url=/?utm_source=email&amp;utm_medium=bio">
+<script>
+/* Short link for email. Sends the visitor on to the site with a tag saying which platform they came from.
+   Optional: ?m=post (or short, video, reel, answer) and ?c=d1214 for the campaign, ?to=start.html for another page. */
+(function(){
+  var q=new URLSearchParams(location.search);
+  var clean=function(v,re){v=(v||'').toLowerCase();return re.test(v)?v:'';};
+  var m=clean(q.get('m'),/^[a-z0-9_-]{1,20}$/)||'bio';
+  var c=clean(q.get('c'),/^[a-z0-9_-]{1,40}$/);
+  var to=q.get('to')||'';
+  if(!/^[a-z0-9][a-z0-9_\-\/]{0,79}\.html$/i.test(to)||to.indexOf('//')>-1) to='';
+  var u='/'+to+'?utm_source=email&utm_medium='+m+(c?'&utm_campaign='+c:'');
+  location.replace(u);
+})();
+</script></head>
+<body style="font-family:system-ui,sans-serif;font-size:18px;padding:32px">
+<p><a href="/?utm_source=email&amp;utm_medium=bio">Continue to Hingewell Co</a></p>
+</body></html>
