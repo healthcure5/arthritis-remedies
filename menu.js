@@ -65,6 +65,8 @@
     'shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
     '#shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
     'about-hingewell':['https://images.pexels.com/photos/1417249/pexels-photo-1417249.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
+    'start':['https://images.pexels.com/photos/9895729/pexels-photo-9895729.jpeg?auto=compress&cs=tinysrgb&w=900','Start here: tell us what is hardest, get three steps for today.'],
+    'things-that-help':['https://images.pexels.com/photos/13734547/pexels-photo-13734547.jpeg?auto=compress&cs=tinysrgb&w=900','Things that help: the gear and comforts worth having at home.'],
     'contact':['https://images.pexels.com/photos/5257554/pexels-photo-5257554.jpeg?auto=compress&cs=tinysrgb&w=900','Write to us. A real person writes back.'],
     'circle':['https://images.pexels.com/photos/8172782/pexels-photo-8172782.jpeg?auto=compress&cs=tinysrgb&w=900','The Circle: a small group, opening in January 2027.']
   };
@@ -97,4 +99,17 @@
       if(here===x[0].slice(1))a.setAttribute('aria-current','page');n.appendChild(a);});
   });}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',trim);else trim();
+})();
+
+/* Dec 14: phones and tablets have no hover, so the menu picture gently changes on its own while the menu is open */
+(function(){
+  if(!(window.matchMedia&&matchMedia('(hover: none)').matches))return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var timer=0,i=0;
+  function tick(d){var ls=d.querySelectorAll('.mlinks a');if(!ls.length)return;i=(i+1)%ls.length;
+    [].forEach.call(ls,function(x){x.classList.remove('on')});ls[i].classList.add('on');ls[i].dispatchEvent(new Event('mouseenter'));}
+  function watch(d){new MutationObserver(function(){var open=d.hasAttribute('open')||d.classList.contains('is-open');
+    clearInterval(timer);if(open){i=-1;tick(d);timer=setInterval(function(){tick(d)},2600);}}).observe(d,{attributes:true,attributeFilter:['open','class']});}
+  function init(){[].forEach.call(document.querySelectorAll('details.mnav'),watch);}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
