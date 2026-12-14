@@ -79,4 +79,12 @@
 <script src="/menu.js?v=18" defer></script>
 <script src="/haptics.js?v=1" defer></script>
 <script src="/lang.js?v=16" defer></script>
+<script>
+/* Count clicks on every product button (shows in Google Analytics as affiliate_click) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-aff]');if(!a)return;
+var card=a.closest('.th-card');var item=card?((card.querySelector('h3')||{}).textContent||''):'';
+var shop=a.hostname.replace('www.','');
+try{gtag('event','affiliate_click',{link_id:a.dataset.aff,item_name:item,shop:shop,link_url:a.href,transport_type:'beacon'});}catch(err){}
+},true);
+</script>
 </body></html>
