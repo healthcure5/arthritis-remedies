@@ -66,7 +66,7 @@
     '#shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
     'about-hingewell':['https://images.pexels.com/photos/1417249/pexels-photo-1417249.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
     'start':['https://images.pexels.com/photos/9895729/pexels-photo-9895729.jpeg?auto=compress&cs=tinysrgb&w=900','Start here: tell us what is hardest, get three steps for today.'],
-    'things-that-help':['https://images.pexels.com/photos/13734547/pexels-photo-13734547.jpeg?auto=compress&cs=tinysrgb&w=900','Things that help: the gear and comforts worth having at home.'],
+    'things-that-help':['https://images.pexels.com/photos/6868622/pexels-photo-6868622.jpeg?auto=compress&cs=tinysrgb&w=900','Things that help: products we picked to make home life with arthritis easier.'],
     'contact':['https://images.pexels.com/photos/5257554/pexels-photo-5257554.jpeg?auto=compress&cs=tinysrgb&w=900','Write to us. A real person writes back.'],
     'circle':['https://images.pexels.com/photos/8172782/pexels-photo-8172782.jpeg?auto=compress&cs=tinysrgb&w=900','The Circle: a small group, opening in January 2027.']
   };
