@@ -695,3 +695,18 @@ html body .club-band .wide a.b.b1:hover{background:#0F3F45!important}
 .hd .nav a{white-space:nowrap}
 @media (min-width:1100px) and (max-width:1279px){.hd .nav{display:none}}
 @media (min-width:1280px){.hd .nav{gap:22px}}
+
+/* Dec 14: each main page gets its own palette so the site doesn't look the same everywhere. Same fonts, header and layout; contrast checked to WCAG AA. */
+body.t-start{--cream:#FFF6EC;--sand:#FCE9D6;--line:#F0D8BF;--g:#6E2A10;--g2:#A9481B;--rust:#A9481B}
+body.t-shop{--cream:#F2F7F2;--sand:#E2EEE3;--line:#CDE0CF;--g:#1E4D2E;--g2:#2C6A40;--rust:#2C6A40}
+body.t-book{--cream:#F8F4EA;--sand:#EFE6D3;--line:#E0D4BB;--g:#23462F;--g2:#2F5E3F;--rust:#2F5E3F}
+body.t-program{--cream:#F6F3FB;--sand:#EBE4F6;--line:#DBD0EE;--g:#36206A;--g2:#55389B;--rust:#55389B}
+body.t-club{--cream:#EEF7F8;--sand:#DCEEF1;--line:#C6E0E5;--g:#0B4A57;--g2:#136B7A;--rust:#136B7A}
+body.t-about{--cream:#F8F4EE;--sand:#EFE5D9;--line:#E0D3C2;--g:#45301F;--g2:#7A5238;--rust:#7A5238}
+body.t-contact{--cream:#F0F4FA;--sand:#DFE8F5;--line:#CAD8EC;--g:#1B3A66;--g2:#2C5794;--rust:#2C5794}
+body[class*="t-"] .hd{background:var(--cream)}
+body[class*="t-"] .b1,body[class*="t-"] .b3,body[class*="t-"] .hero .btns .b3,html body[class*="t-"] a.b[href*="checkout"]{background:var(--g2)!important;border-color:var(--g2)!important;color:#fff!important;box-shadow:none}
+body[class*="t-"] .ft,body[class*="t-"] footer.ft{background:var(--sand)!important;border-top-color:var(--line)!important}
+body[class*="t-"] .nav a[aria-current]{border-bottom-color:var(--g2)!important;color:var(--g)!important}
+body[class*="t-"] form button[type=submit],body[class*="t-"] form .b{background:var(--g2)!important;border-color:var(--g2)!important;color:#fff!important}
+body.t-start .hwm-chip,body.t-start [class*="chip"]{border-color:var(--g2)!important;color:var(--g)!important}
