@@ -9,6 +9,7 @@ import os, re, json, glob, subprocess, urllib.request, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__))
 REQ, OUT = os.path.join(HERE, 'requests'), os.path.join(HERE, 'stock')
 UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'}
+USED = set()  # the same clip is never used twice in one request
 PEX, PIX = os.environ.get('PEXELS_KEY'), os.environ.get('PIXABAY_KEY')
 
 def get(url, headers=None):
@@ -40,9 +41,12 @@ def mixkit(q, n):
     page = f'https://mixkit.co/free-stock-video/{slug}/'
     try: html = get(page).decode('utf-8', 'ignore')
     except Exception as e: print('mixkit failed', q, e); return []
-    urls = []
+    urls, seen = [], set()
     for u in re.findall(r'https://assets\.mixkit\.co/[^"\'\s]+?\.mp4', html):
-        if u not in urls: urls.append(u)
+        m = re.search(r'/videos/(?:preview/[^/]*?-)?(\d+)', u) or re.search(r'(\d{3,})', u)
+        key = m.group(1) if m else u
+        if key in seen or key in USED: continue
+        seen.add(key); USED.add(key); urls.append(u)
     return [{'site': 'Mixkit', 'page': page, 'url': u, 'license': 'Mixkit Stock Video Free License (free for commercial use, no attribution needed)'} for u in urls[:n]]
 
 for req in sorted(glob.glob(os.path.join(REQ, '*.txt'))):
@@ -52,6 +56,7 @@ for req in sorted(glob.glob(os.path.join(REQ, '*.txt'))):
     os.makedirs(dst, exist_ok=True)
     lines = ['# Clip sources for ' + rid, '', 'Every clip below is free for business use under the license named.', '']
     k = 0
+    USED.clear()
     for raw in open(req, encoding='utf-8').read().splitlines():
         if not raw.strip() or raw.strip().startswith('#'): continue
         q, _, num = raw.partition('|'); q = q.strip(); n = int(num.strip() or 2)

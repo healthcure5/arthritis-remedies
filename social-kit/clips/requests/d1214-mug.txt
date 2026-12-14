@@ -1,0 +1,6 @@
+coffee mug | 2
+holding cup | 2
+morning coffee | 2
+woman drinking coffee | 1
+hands | 1
+sunrise window | 1
