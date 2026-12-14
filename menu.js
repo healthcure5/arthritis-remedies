@@ -1,3 +1,13 @@
+/* Dec 14: every menu carries Start here (first) and Things that help (after The Club) */
+(function(){
+  [].forEach.call(document.querySelectorAll('details.mnav>div'),function(d){
+    var hs=[].map.call(d.querySelectorAll('a'),function(a){return a.getAttribute('href')||''}).join(' ');
+    if(!/start\.html/.test(hs)){var s=document.createElement('a');s.href='/start.html';s.textContent='Start here';d.insertBefore(s,d.firstChild);}
+    if(!/things-that-help/.test(hs)){var t=document.createElement('a');t.href='/things-that-help.html';t.textContent='Things that help';
+      var club=[].filter.call(d.querySelectorAll('a'),function(a){return /club\.html/.test(a.getAttribute('href')||'')})[0];
+      if(club&&club.nextSibling)d.insertBefore(t,club.nextSibling);else d.appendChild(t);}
+  });
+})();
 /* Hingewell: the menu drops down smoothly from the top, and closes the same way. */
 (function(){
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -75,4 +85,16 @@
   }
   function init(){[].forEach.call(document.querySelectorAll('details.mnav'),build);}
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+
+/* Dec 14: outside the menu, the top row only shows Start here and Things that help. Everything else stays in the menu. */
+(function(){
+  function trim(){[].forEach.call(document.querySelectorAll('.hd .nav'),function(n){
+    var here=location.pathname.replace(/^\//,'');
+    n.innerHTML='';
+    [['/start.html','Start here'],['/things-that-help.html','Things that help']].forEach(function(x){
+      var a=document.createElement('a');a.href=x[0];a.textContent=x[1];
+      if(here===x[0].slice(1))a.setAttribute('aria-current','page');n.appendChild(a);});
+  });}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',trim);else trim();
 })();
