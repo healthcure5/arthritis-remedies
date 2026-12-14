@@ -5,6 +5,8 @@ Each video: {"id", "theme", "type", "scenes": [...], "end": {...}}
 A scene: {"photo" (lib/ file) or "clip" (a video file in clips/), "pos" ("center", "left", "right"),
           "tag", "headline" (<em> for highlight), "sub", "secs" (default 5), "move" ("in" | "out" | "left" | "right")}
 End card: {"headline", "sub", "secs" (default 3)}
+Sound (Dec 14): "voice": "voice/out/<id>.mp3" (free narrator), "voice_start" (default 0.4 s),
+"music": "music/<file>.mp3" (free for business use), "music_vol" (default 0.12 under a voice).
 Writes days/<day>/vid/<id>.mp4 plus a cover <id>-cover.jpg.
 Uses the same THEMES and TYPES as render.py. Words appear one block at a time so people can read them.
 """
@@ -150,6 +152,29 @@ with sync_playwright() as pw:
         dst = os.path.join(OUT, f"{v['id']}.mp4")
         run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', dst + '.tmp.mp4'])
         os.replace(dst + '.tmp.mp4', dst)
+        # Dec 14: voice-over and music. "voice": a file from voice/out (made by the free narrator),
+        # "music": a file in music/ that is free for business use. Music sits quietly under the voice.
+        vo = v.get('voice'); mu = v.get('music')
+        if vo or mu:
+            dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', dst],
+                                       capture_output=True, text=True).stdout.strip())
+            ins, fl, n = ['-i', dst], [], 1
+            if vo:
+                vp = vo if os.path.isabs(vo) else os.path.join(KIT, vo)
+                ins += ['-i', vp]; fl.append(f"[{n}:a]adelay={int(v.get('voice_start', 0.4)*1000)}:all=1,apad[vo]"); n += 1
+            if mu:
+                mp = mu if os.path.isabs(mu) else os.path.join(KIT, mu)
+                ins += ['-stream_loop', '-1', '-i', mp]
+                fl.append(f"[{n}:a]volume={v.get('music_vol', 0.12 if vo else 0.5)},afade=t=out:st={max(dur-1.5,0):.2f}:d=1.5[mu]"); n += 1
+            if vo and mu: fl.append('[vo][mu]amix=inputs=2:duration=first:normalize=0[a]')
+            else: fl.append(('[vo]' if vo else '[mu]') + 'anull[a]')
+            run(['ffmpeg', '-y', '-loglevel', 'error', *ins, '-filter_complex', ';'.join(fl), '-map', '0:v', '-map', '[a]',
+                 '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-t', f'{dur:.2f}', '-movflags', '+faststart', dst + '.tmp.mp4'])
+            os.replace(dst + '.tmp.mp4', dst)
+            if vo:
+                vd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', vp],
+                                          capture_output=True, text=True).stdout.strip())
+                if vd + v.get('voice_start', 0.4) > dur: print(f"WARNING {v['id']}: voice is {vd:.1f}s, video {dur:.1f}s; lengthen scenes")
         run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '3', '-i', dst, '-frames:v', '1', '-q:v', '3', os.path.join(OUT, f"{v['id']}-cover.jpg")])
         shutil.rmtree(tmp)
         print('made', dst)
