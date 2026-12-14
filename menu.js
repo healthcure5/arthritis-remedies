@@ -76,3 +76,15 @@
   function init(){[].forEach.call(document.querySelectorAll('details.mnav'),build);}
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
 })();
+
+/* Dec 14: on computers the link row is the only menu, so it also carries Prices and About */
+(function(){
+  function add(){[].forEach.call(document.querySelectorAll('.hd .nav'),function(n){
+    var hs=[].map.call(n.querySelectorAll('a'),function(a){return a.getAttribute('href')||''}).join(' ');
+    var free=[].filter.call(n.querySelectorAll('a'),function(a){return /guide\.html/.test(a.getAttribute('href')||'')})[0];
+    [['/index.html#shop','Prices',/#shop|prices/],['/about-hingewell.html','About',/about/]].forEach(function(x){
+      if(x[2].test(hs))return;var a=document.createElement('a');a.href=x[0];a.textContent=x[1];
+      if(free)n.insertBefore(a,free);else n.appendChild(a);});
+  });}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();
