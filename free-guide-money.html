@@ -36,9 +36,9 @@
 <input type="hidden" name="_subject" value="New signup for the free 7 Things Not to Buy for Arthritis free book">
 <input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-<label for="first">First name</label><input id="first" name="First name" type="text" autocomplete="given-name">
+<label for="first">First name <span style="font-weight:400">(optional)</span></label><input id="first" name="First name" type="text" autocomplete="given-name">
 <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email">
-<label class="check" for="tips"><input id="tips" type="checkbox" name="Wants tips by email" value="Yes"><span>Yes, send me the free book and joint-care tips by email. I can unsubscribe any time.</span></label>
+<input type="hidden" name="Wants tips by email" value="Yes"><p class="fine" style="margin:0 0 4px">We'll email you the book, then joint-care tips. One click stops them.</p>
 <div id="err" class="alert" role="alert" hidden></div>
 <button type="submit" class="b b1">Send me the free book</button>
 <p class="fine">Hingewell uses your details only to send the book and our tips. We never sell them. <a href="privacy.html">Privacy policy</a></p>
@@ -53,7 +53,7 @@
 <section class="s sources"><div class="w"><p class="signoff">Questions? Write to arthritis@hingewellco.com. Our team reads and answers every message.<span class="sig">Hingewell Co.</span></p></div></section>
 <footer class="ft"><div class="w">
 <div class="ft-cols">
-<div><h2 class="ft-h">Free books</h2><a href="guide.html">7 Bad Habits for Arthritis</a><a href="free-guide-money.html">7 Things Not to Buy for Arthritis</a><a href="free-guide-parent.html">For sons and daughters</a></div>
+<div><h2 class="ft-h">Free books</h2><a href="start.html">Start here: what's hardest?</a><a href="guide.html">7 Bad Habits for Arthritis</a><a href="free-guide-money.html">7 Things Not to Buy for Arthritis</a><a href="free-guide-parent.html">For sons and daughters</a></div>
 <div><h2 class="ft-h">Products</h2><a href="book.html">The Joint Reset</a><a href="course-info.html">The Program</a><a href="club.html">The Club</a></div>
 <div><h2 class="ft-h">Company</h2><a href="about-hingewell.html">About</a><a href="articles.html">Articles</a><a href="contact.html">Contact</a><a href="shop/partners.html">Partners</a></div>
 <div><h2 class="ft-h">Help</h2><a href="refund.html">Refunds</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
@@ -64,13 +64,12 @@
 </div></footer>
 <script>(function(){var f=document.getElementById('free-form'),err=document.getElementById('err'),t0=Date.now();
 f.addEventListener('submit',function(e){e.preventDefault();var first=document.getElementById('first').value.trim(),email=document.getElementById('email').value.trim(),msg='';
-if(!first||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){msg='Please add your first name and a valid email address so we know where to send the guide.';}
-else if(!document.getElementById('tips').checked){msg='Please tick the box so we can email you the guide.';}
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){msg='Please check your email address so we know where to send the book.';}
 if(msg){err.textContent=msg;err.hidden=false;return;}err.hidden=true;
-if(f.querySelector('[name="_honey"]').value!==''||Date.now()-t0<2500){return;}
+if(f.querySelector('[name="_honey"]').value!==''){return;}var bt=f.querySelector('button[type=submit]');if(bt){bt.disabled=true;bt.textContent='Sending\u2026';}try{if(typeof gtag==='function'){gtag('event','sign_up',{method:'guide-money',transport_type:'beacon'});gtag('event','generate_lead',{method:'guide-money',transport_type:'beacon'});}}catch(x){}
 try{sessionStorage.setItem('ar-email',email);}catch(x){}
 var done=false;function go(){if(done){return;}done=true;HTMLFormElement.prototype.submit.call(f);}
-var ml=new URLSearchParams();ml.append('fields[email]',email);ml.append('fields[name]',first);ml.append('ml-submit','1');ml.append('anticsrf','true');try{var hs=window.hcSource?window.hcSource():null;if(hs){ml.append('fields[signup_source]',hs.source);ml.append('fields[signup_campaign]',hs.campaign);}}catch(x){}
+var ml=new URLSearchParams();ml.append('fields[email]',email);if(first){ml.append('fields[name]',first);}ml.append('ml-submit','1');ml.append('anticsrf','true');try{var hs=window.hcSource?window.hcSource():null;if(hs){ml.append('fields[signup_source]',hs.source);ml.append('fields[signup_campaign]',hs.campaign);}}catch(x){}
 try{fetch('https://assets.mailerlite.com/jsonp/2784798/forms/204884458702112027/subscribe',{method:'POST',mode:'no-cors',body:ml,keepalive:true}).then(go,go);}catch(x){go();}setTimeout(go,4000);});})();</script>
 
 <script src="/smooth.js?v=2" defer></script>
