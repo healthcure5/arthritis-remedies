@@ -1,0 +1,35 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "total_secs": 32.92,
+ "lines": [
+  {
+   "line": "Hey, hey. Wait. Don't drink that coffee yet.",
+   "secs": 3.35
+  },
+  {
+   "line": "I know, I know... it's right there. Just wrap both hands around it first.",
+   "secs": 4.9
+  },
+  {
+   "line": "Mmm. Yeah. Let that warmth sink in... about thirty seconds.",
+   "secs": 4.6
+  },
+  {
+   "line": "Now, nice and slow... open your fingers wide. And close them.",
+   "secs": 4.75
+  },
+  {
+   "line": "Five times. No rush. Nobody's timing you.",
+   "secs": 3.6
+  },
+  {
+   "line": "If your hands wake up a little grumpy... this is a kinder way to say good morning to them.",
+   "secs": 6.28
+  },
+  {
+   "line": "Okay. Now you can drink it. ...You're welcome.",
+   "secs": 3.0
+  }
+ ]
+}
