@@ -1,0 +1,12 @@
+[
+ {"id": "mug-warmup",
+  "voice": "voice/out/d1214-mug.mp3",
+  "shots": ["clips/stock/d1214-mug/06-morning-coffee.mp4", "clips/stock/d1214-mug/04-holding-cup.mp4",
+            "clips/stock/d1214-mug/05-morning-coffee.mp4", "clips/stock/d1214-mug/08-hands.mp4",
+            "clips/stock/d1214-mug/03-holding-cup.mp4", "clips/stock/d1214-mug/07-woman-drinking-coffee.mp4",
+            "clips/stock/d1214-mug/04-holding-cup.mp4"],
+  "words": ["Don't drink that coffee yet.", "Wrap both hands around the mug.", "Let the warmth sink in. 30 seconds.",
+            "Open your fingers wide. Close them slowly.", "5 times. No rush.",
+            "Stiff mornings are made of small things. So are better ones.", "Okay. Now you can drink it."],
+  "end": {"big": "One small thing every morning.", "small": "hingewellco.com/yt"}}
+]
