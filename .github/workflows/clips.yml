@@ -1,0 +1,39 @@
+name: Free clip fetcher (stock video for Reels and Shorts)
+
+# Runs free on GitHub Actions for this public repo. No Claude credits.
+# Push searches to social-kit/clips/requests/<id>.txt and the clips appear in
+# social-kit/clips/stock/<id>/ with SOURCES.md a few minutes later.
+on:
+  push:
+    paths:
+      - "social-kit/clips/requests/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: clips
+  cancel-in-progress: false
+
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the clips
+        env:
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 social-kit/clips/fetch_clips.py
+      - name: Save them
+        run: |
+          git config user.name "hingewell-helper"
+          git config user.email "helper@hingewellco.com"
+          git add social-kit/clips/stock
+          git diff --cached --quiet && exit 0
+          git commit -m "Free clip fetcher: new clips [skip ci]"
+          git pull --rebase -q && git push

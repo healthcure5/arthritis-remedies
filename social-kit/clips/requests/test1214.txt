@@ -1,0 +1,4 @@
+coffee | 2
+hands | 2
+walking | 2
+sunrise | 1
