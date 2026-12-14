@@ -99,7 +99,7 @@ def motion(s, secs):
     mv = s.get('move', 'in')
     z = {'in': f"1.0+0.12*on/{n}", 'out': f"1.12-0.12*on/{n}"}.get(mv, '1.1')
     x = {'left': f"(iw-iw/zoom)*(1-on/{n})", 'right': f"(iw-iw/zoom)*on/{n}"}.get(mv, f"(iw-iw/zoom)*{ {'left':0,'center':.5,'right':1}.get(s.get('pos','center'),.5) }")
-    return f"scale=-2:{PH*2},zoompan=z='{z}':x='{x}':y='(ih-ih/zoom)/2':d={n}:s={W}x{PH}:fps={FPS}"
+    return f"scale={W*2}:{PH*2}:force_original_aspect_ratio=increase,crop={W*2}:{PH*2},setsar=1,zoompan=z='{z}':x='{x}':y='(ih-ih/zoom)/2':d={n}:s={W}x{PH}:fps={FPS}"
 
 def scene_file(v, t, i, s, base, lay, tmp, first):
     secs = s.get('secs', 5)
@@ -122,7 +122,7 @@ def scene_file(v, t, i, s, base, lay, tmp, first):
         st = starts[key]
         f.append(f"[{idx}:v]format=rgba,fade=t=in:st={st}:d=0.5:alpha=1[l{idx}]")
         f.append(f"[v{k}][l{idx}]overlay=0:0[v{k+1}]"); k += 1; idx += 1
-    fin = f"[v{k}]" + ("fade=t=in:st=0:d=0.4," if first else "fade=t=in:st=0:d=0.25,") + f"fade=t=out:st={secs-0.25:.2f}:d=0.25,format=yuv420p[out]"
+    fin = f"[v{k}]" + ("fade=t=in:st=0:d=0.4," if first else "fade=t=in:st=0:d=0.25,") + f"fade=t=out:st={secs-0.25:.2f}:d=0.25,format=yuv420p,setsar=1[out]"
     f.append(fin)
     o = os.path.join(tmp, f'scene{i}.tmp.mp4')
     run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', ';'.join(f), '-map', '[out]', '-t', str(secs), *ENC, o])
