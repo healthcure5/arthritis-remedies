@@ -1,0 +1,27 @@
+{
+ "voice": "bf_emma",
+ "speed": 0.95,
+ "total_secs": 19.35,
+ "lines": [
+  {
+   "line": "Stiff hands first thing in the morning?",
+   "secs": 2.75
+  },
+  {
+   "line": "Before you reach for the coffee, try this.",
+   "secs": 2.95
+  },
+  {
+   "line": "Run warm water over your hands for two minutes.",
+   "secs": 3.62
+  },
+  {
+   "line": "Then slowly open and close them ten times.",
+   "secs": 3.45
+  },
+  {
+   "line": "It won't fix everything. But it's a gentler start to the day.",
+   "secs": 4.33
+  }
+ ]
+}
