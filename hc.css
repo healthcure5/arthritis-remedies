@@ -710,3 +710,5 @@ body[class*="t-"] .ft,body[class*="t-"] footer.ft{background:var(--sand)!importa
 body[class*="t-"] .nav a[aria-current]{border-bottom-color:var(--g2)!important;color:var(--g)!important}
 body[class*="t-"] form button[type=submit],body[class*="t-"] form .b{background:var(--g2)!important;border-color:var(--g2)!important;color:#fff!important}
 body.t-start .hwm-chip,body.t-start [class*="chip"]{border-color:var(--g2)!important;color:var(--g)!important}
+/* Dec 14: on wide screens "Start here" is already in the top row, so it leaves the side menu there. Smaller screens keep it in the menu (no top row there). */
+@media (min-width:1280px){details.mnav a[href$="start.html"]{display:none!important}}
