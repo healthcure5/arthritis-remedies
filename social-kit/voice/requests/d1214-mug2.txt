@@ -1,0 +1,9 @@
+voice: af_heart
+speed: 0.95
+{1.0} Hey, hey. Wait. Don't drink that coffee yet.
+{0.92} I know, I know... it's right there. Just wrap both hands around it first.
+{0.82} Mmm. Yeah. Let that warmth sink in... about thirty seconds.
+{0.88} Now, nice and slow... open your fingers wide. And close them.
+{0.95} Five times. No rush. Nobody's timing you.
+{0.85} If your hands wake up a little grumpy... this is a kinder way to say good morning to them.
+{1.0} Okay. Now you can drink it. ...You're welcome.

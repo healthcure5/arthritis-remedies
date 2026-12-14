@@ -1,7 +1,7 @@
 """Free narrator for Hingewell videos. Runs on GitHub Actions (no Claude credits).
 Reads every social-kit/voice/requests/<id>.txt that has no matching out/<id>.mp3 yet.
 Optional first lines:  voice: af_heart   speed: 0.95
-The rest is the script, one sentence per line. A blank line adds a short pause.
+The rest is the script, one sentence per line; {0.85} at the start of a line sets that line's pace. A blank line adds a short pause.
 Writes out/<id>.mp3 and out/<id>.json (seconds of each line, total seconds)."""
 import os, sys, json, glob, subprocess
 import numpy as np, soundfile as sf
@@ -34,9 +34,12 @@ for req in sorted(glob.glob(os.path.join(REQ, '*.txt'))):
     for ln in lines:
         if not ln:
             chunks.append(np.zeros(int(SR * 0.5), dtype=np.float32)); continue
-        parts = [a for _, _, a in p(ln, voice=voice, speed=speed)]
+        sp, txt = speed, ln
+        if ln.startswith('{') and '}' in ln:   # {0.85} at the start of a line: this line's own pace
+            sp, txt = float(ln[1:ln.index('}')]), ln[ln.index('}') + 1:].strip()
+        parts = [a for _, _, a in p(txt, voice=voice, speed=sp)]
         a = np.concatenate([np.asarray(x, dtype=np.float32) for x in parts]) if parts else gap
-        timing.append({'line': ln, 'secs': round(len(a) / SR, 2)})
+        timing.append({'line': txt, 'secs': round(len(a) / SR, 2)})
         chunks += [a, gap]
     audio = np.concatenate(chunks) if chunks else gap
     wav = os.path.join(OUT, rid + '.wav')
