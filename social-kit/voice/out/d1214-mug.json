@@ -1,0 +1,35 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "total_secs": 24.05,
+ "lines": [
+  {
+   "line": "Don't drink that coffee yet.",
+   "secs": 2.25
+  },
+  {
+   "line": "Wrap both hands around the mug first.",
+   "secs": 2.7
+  },
+  {
+   "line": "Let the warmth sink in for thirty seconds.",
+   "secs": 2.85
+  },
+  {
+   "line": "Now open your fingers wide, and close them slowly.",
+   "secs": 3.67
+  },
+  {
+   "line": "Five times. No rush.",
+   "secs": 2.27
+  },
+  {
+   "line": "It's a small thing. But stiff mornings are made of small things, and so are better ones.",
+   "secs": 5.55
+  },
+  {
+   "line": "Okay. Now you can drink it.",
+   "secs": 2.3
+  }
+ ]
+}
