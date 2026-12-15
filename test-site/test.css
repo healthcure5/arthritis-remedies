@@ -159,6 +159,9 @@ html.t-polish .s.val,html.t-polish .val{background:#073A42!important}
 html.t-polish .val li{border-top:0!important;padding:9px 0!important}
 html.t-polish .hasvid{background:#FBE3C8!important}
 html.t-polish .rs-d .hw-stats.rs-d-grid{background:#F1F8F7!important;border:1px solid rgba(46,125,128,.22)!important;box-shadow:none!important}
+/* New book covers (Dec 14): titles fit inside the cover, heavier letters, one shared sunrise idea */
+html.t-polish img[src*="cover-habits.jpg"]{content:url(img/cover-habits-v2.jpg)}
+html.t-polish img[src*="cover-joint-reset.jpg"]{content:url(img/cover-joint-reset-v2.jpg)}
 
 /* generated: text floor */
 html.t-floor .audc .aud-tag{font-size:17px!important}
