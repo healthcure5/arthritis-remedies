@@ -145,9 +145,11 @@ def check(text, kind='post'):
     you = len(re.findall(r'\byou(?:r|\'re|’re|rself)?\b', low))
     voice = clamp(40 + contractions / n * 100 * 6 + you / n * 100 * 4)
     scores = dict(rhythm=rhythm, specifics=specifics, word_choice=wordchoice, fingerprint=fingerprint, voice=voice)
-    overall = round(statistics.mean(scores.values()) * 0.6 + min(scores.values()) * 0.4)
-    verdict = 'PASS' if overall >= 70 and min(scores.values()) >= 55 and hard == 0 else 'REVIEW'
-    return dict(verdict=verdict, overall=overall, scores=scores, words=n, hard=hard, lines=lines)
+    # short replies (under 80 words) are judged without the specifics score: a warm 30-word reply needs no numbers
+    judged = {k: v for k, v in scores.items() if not (k == 'specifics' and n < 80)}
+    overall = round(statistics.mean(judged.values()) * 0.6 + min(judged.values()) * 0.4)
+    verdict = 'PASS' if overall >= 70 and min(judged.values()) >= 55 and hard == 0 else 'REVIEW'
+    return dict(verdict=verdict, overall=overall, scores=scores, judged=judged, words=n, hard=hard, lines=lines)
 
 
 def clean(text):
@@ -177,7 +179,7 @@ def main():
     for lvl, msg in r['lines']:
         print(f'  {lvl:4} {msg}')
     if r['verdict'] == 'REVIEW':
-        weakest = min(r['scores'], key=r['scores'].get)
+        weakest = min(r['judged'], key=r['judged'].get)
         print(f'  Next: fix every HARD line, then the weakest score ({weakest}), and run it again.')
 
 
