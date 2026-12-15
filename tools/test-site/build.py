@@ -40,7 +40,7 @@ def rewrite(html):
     html = html.replace('href="/"', 'href="index.html"')
     html = re.sub(r'href="/([a-z0-9-]+\.html)([#?][^"]*)?"', lambda m: f'href="{m.group(1)}{m.group(2) or ""}"', html)
     head = ('<meta name="robots" content="noindex,nofollow">'
-            '<link rel="stylesheet" href="test.css?v=3"><script src="test.js?v=3"></script>')
+            '<link rel="stylesheet" href="test.css?v=4"><script src="test.js?v=4"></script>')
     return html.replace('</head>', head + '</head>', 1)
 
 
@@ -107,7 +107,7 @@ HERO3D = """<section class="h3d" aria-label="Welcome"><div class="h3d-back" aria
 <div class="btns"><a class="b b1" href="guide.html">Get the free book</a><a class="b b3" href="#shop">See prices</a></div>
 <p class="trust">Free to start. 30-day money-back promise on anything you buy. <a href="refund.html">Refund policy</a></p></div>
 <div class="h3d-stage"><img class="h3d-subj" src="img/hero-couple-cut.webp" alt="A smiling older couple, close together" width="836" height="797"></div></div></section>
-<script type="module" src="fx/hero3d.js?v=3"></script>
+<script type="module" src="fx/hero3d.js?v=4"></script>
 """
 
 
@@ -136,7 +136,7 @@ KEYWORD = '''<section class="kw" aria-label="On Instagram"><div class="w"><b>MOR
 def homepage(h):
     i = h.find('<section class="hero full">')
     h = h[:i] + POSTER + h[i:]
-    h = h.replace('</body>', '<script type="module" src="fx/hero3d.js?v=3"></script></body>', 1)
+    h = h.replace('</body>', '<script type="module" src="fx/hero3d.js?v=4"></script></body>', 1)
     j = h.find('<section class="s alt">')          # after the first story section
     h = h[:j] + carousel() + h[j:]
     k = h.find('<section class="s alt" id="shop">')

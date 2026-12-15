@@ -166,7 +166,8 @@ html.t-polish img[src*="cover-joint-reset.jpg"]{content:url(img/cover-joint-rese
 .h3d-word,.h3d-man{display:none}
 html.t-hero3d .h3d-word,html.t-hero3d .h3d-man{display:block}
 .hero.full .h3d-man{position:absolute;inset:auto;pointer-events:none;-webkit-mask-image:url(img/hero-man-mask.png);mask-image:url(img/hero-man-mask.png);-webkit-mask-size:cover;mask-size:cover;-webkit-mask-position:50% 25%;mask-position:50% 25%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;transform-origin:50% 70%;will-change:transform}
-.hero.full .h3d-word{position:absolute;pointer-events:none;user-select:none;white-space:nowrap;font:800 clamp(80px,10vw,168px)/.9 "Plus Jakarta Sans",Inter,system-ui,sans-serif;letter-spacing:-.03em;color:#1E6670;opacity:0}
+.hero.full .h3d-word{position:absolute;pointer-events:none;user-select:none;white-space:nowrap;font:800 clamp(72px,8.6vw,140px)/.9 "Plus Jakarta Sans",Inter,system-ui,sans-serif;letter-spacing:-.03em;color:#1E6670;opacity:0}
+@media (max-width:760px){html.t-hero3d .h3d-word,html.t-hero3d .h3d-man{display:none!important}}
 
 /* generated: text floor */
 html.t-floor .audc .aud-tag{font-size:17px!important}

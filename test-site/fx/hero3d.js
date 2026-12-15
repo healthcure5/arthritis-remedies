@@ -13,7 +13,7 @@ if (hero && photo && root.classList.contains('t-hero3d')) {
     const r = photo.getBoundingClientRect(), h = hero.getBoundingClientRect();
     Object.assign(man.style, { left: (r.left - h.left) + 'px', top: (r.top - h.top) + 'px', width: r.width + 'px', height: r.height + 'px' });
     // the word sits in the bright ceiling, just behind his head
-    word.style.left = (r.left - h.left + r.width * 0.47) + 'px';
+    word.style.left = (r.left - h.left + r.width * 0.44) + 'px';
     word.style.top = (r.top - h.top + r.height * 0.13) + 'px';
   };
   place(); addEventListener('resize', place);
