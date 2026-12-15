@@ -12,6 +12,9 @@ import argparse, html, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageFont
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from looks import super_piece, swiss_piece, render_plain, hero_photo  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 FONT = Path.home() / '.cache/charles-print/fonts/BodoniModa[opsz,wght].ttf'
 
@@ -196,25 +199,46 @@ def main():
         title = page_title(p)
         if slug == 'index':
             title = 'Stiff mornings and sleepless nights aren’t something you just have to live with'
-        struct = 'BDAC'[i % 4]
-        comp = COMP[(i // 4) % 4]
-        i += 1
         lang = 'es' if p.parent.name == 'es' else 'en'
         cover = BOOKS.get(p.stem)
+        is_article = 'og:type" content="article' in p.read_text(encoding='utf-8')
+        photo = hero_photo(p, out / '_photos')
+        looks = ['grain', 'super', 'swiss']
+        look = 'grain' if cover else looks[i % 3]
+        if look == 'swiss' and not photo:
+            look = 'super'
+        struct = 'BDAC'[(i // 3) % 4]
+        comp = COMP[(i // 4) % 4]
         if cover and struct == 'C':
             struct = 'B'
-        d = piece('share-' + slug, title, struct, comp, 1200, 630, out, cover, lang)
-        probs = render(a.kit, d)
-        Image.open(d / 'out/piece.png').convert('RGB').save(ROOT / f'images/share/{slug}.jpg', quality=86, progressive=True)
-        print(f'share {slug}: {struct} {title!r}', *probs, sep='\n  ' if probs else '')
-        is_article = 'og:type" content="article' in p.read_text(encoding='utf-8')
-        if a.pins and is_article:
-            pstruct = 'BDAC'[(i + 1) % 4]
-            d = piece('pin-' + slug, title, pstruct, comp, 1000, 1500, out, None, lang)
+        if look == 'grain':
+            d = piece('share-' + slug, title, struct, comp, 1200, 630, out, cover, lang)
             probs = render(a.kit, d)
+        elif look == 'super':
+            d = super_piece('share-' + slug, title, 1200, 630, out, i // 3, a.kit)
+            probs = render_plain(a.kit, d)
+        else:
+            d = swiss_piece('share-' + slug, title, 1200, 630, out, i // 3, photo)
+            probs = render_plain(a.kit, d)
+        Image.open(d / 'out/piece.png').convert('RGB').save(ROOT / f'images/share/{slug}.jpg', quality=86, progressive=True)
+        print(f'share {slug}: {look} {title!r}', *probs, sep='\n  ' if probs else '')
+        if a.pins and is_article:
+            plook = looks[(i + 1) % 3]
+            if plook == 'swiss' and not photo:
+                plook = 'grain'
+            if plook == 'grain':
+                d = piece('pin-' + slug, title, 'BDAC'[(i // 3 + 1) % 4], comp, 1000, 1500, out, None, lang)
+                probs = render(a.kit, d)
+            elif plook == 'super':
+                d = super_piece('pin-' + slug, title, 1000, 1500, out, i // 3 + 1, a.kit)
+                probs = render_plain(a.kit, d)
+            else:
+                d = swiss_piece('pin-' + slug, title, 1000, 1500, out, i // 3 + 1, photo)
+                probs = render_plain(a.kit, d)
             Image.open(d / 'out/piece.png').convert('RGB').save(ROOT / f'images/pins/{slug}.jpg', quality=86,
                                                                  progressive=True)
-            print(f'pin   {slug}: {pstruct}', *probs, sep='\n  ' if probs else '')
+            print(f'pin   {slug}: {plook}', *probs, sep='\n  ' if probs else '')
+        i += 1
 
 
 if __name__ == '__main__':
