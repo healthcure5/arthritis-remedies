@@ -162,6 +162,34 @@ html.t-polish .rs-d .hw-stats.rs-d-grid{background:#F1F8F7!important;border:1px 
 /* New book covers (Dec 14): titles fit inside the cover, heavier letters, one shared sunrise idea */
 html.t-polish img[src*="cover-habits.jpg"]{content:url(img/cover-habits-v2.jpg)}
 html.t-polish img[src*="cover-joint-reset.jpg"]{content:url(img/cover-joint-reset-v2.jpg)}
+/* ===== 3D hero (charles-hero-effects ladder): switch html.t-hero3d ===== */
+.h3d{display:none}
+html.t-hero3d .h3d{display:block}
+html.t-hero3d .hero.full{display:none!important}
+.h3d{position:relative;overflow:hidden;background:#F4E9DA;color:#0B3B44;min-height:min(760px,92svh);perspective:1200px}
+.h3d .h3d-back{position:absolute;inset:0;opacity:0;background:radial-gradient(70% 80% at 78% 92%,#FFC56B 0%,#F7B26A 22%,rgba(247,178,106,0) 62%),linear-gradient(180deg,#F6EEE3 0%,#F3DCC2 100%)}
+.h3d .h3d-grain{position:absolute;inset:0;opacity:.55}
+.h3d .h3d-word{position:absolute;left:52%;top:clamp(130px,19vh,170px);font:800 clamp(80px,8.6vw,124px)/.9 "Plus Jakarta Sans",Inter,system-ui,sans-serif;color:#1E6670;opacity:0;white-space:nowrap;pointer-events:none;user-select:none}
+.h3d .h3d-subj{position:absolute;right:3vw;bottom:-2px;width:min(40vw,560px);height:auto;transform-origin:50% 100%;will-change:transform}
+.h3d .w{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:clamp(120px,16vh,170px) 20px 60px}
+.h3d .h3d-copy{max-width:min(560px,45vw)}
+.h3d h1{font-size:clamp(38px,5.2vw,62px);line-height:1.08;letter-spacing:-.022em;margin:0 0 .45em;color:#0B3B44}
+.h3d .lede{font-size:clamp(18px,1.6vw,20px);line-height:1.5;color:#1E2A2C;margin:0 0 26px;max-width:34em}
+.h3d .btns{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.h3d .b1{font-size:clamp(22px,2.2vw,28px)!important;line-height:1.4;padding:.45em 1em!important;border-radius:.5em!important;background:#0B3B44!important;color:#fff!important;white-space:nowrap}
+.h3d .b3{font-size:17px!important;padding:.6em 1.2em!important;background:transparent!important;color:#0B3B44!important;border:2px solid #0B3B44!important;box-shadow:none!important}
+.h3d .trust{font-size:16px;color:#2F4547;margin-top:16px}
+.h3d .trust a{color:inherit}
+@media (max-width:760px){
+ .h3d{min-height:auto}
+ .h3d .w{padding:104px 20px 0}
+ .h3d .h3d-copy{max-width:none}
+ .h3d .btns>*{flex:1 1 100%;text-align:center}
+ .h3d .h3d-stage{height:460px;margin-top:10px}
+ .h3d .h3d-word{left:0;right:0;top:auto;bottom:350px;text-align:center;font-size:19vw}
+ .h3d .h3d-subj{width:min(92vw,440px);right:50%;margin-right:calc(min(92vw,440px)/-2)}
+}
+@media (prefers-reduced-motion:reduce){.h3d .h3d-subj{will-change:auto}}
 
 /* generated: text floor */
 html.t-floor .audc .aud-tag{font-size:17px!important}

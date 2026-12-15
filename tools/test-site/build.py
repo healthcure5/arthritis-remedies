@@ -100,6 +100,17 @@ def carousel():
             'The advice on how much to do comes from the CDC.</p></div></section>\n')
 
 
+HERO3D = """<section class="h3d" aria-label="Welcome"><div class="h3d-back" aria-hidden="true"></div><div class="h3d-grain" aria-hidden="true"></div>
+<div class="h3d-word" aria-hidden="true">mornings</div>
+<div class="w"><div class="h3d-copy"><h1>Stiff mornings and sleepless nights aren't something you just have to live with.</h1>
+<p class="lede">Hingewell gives you straight answers about what helps sore joints, and a short daily plan you can follow at home, even from a chair. No gym, and no more guessing.</p>
+<div class="btns"><a class="b b1" href="guide.html">Get the free book</a><a class="b b3" href="#shop">See prices</a></div>
+<p class="trust">Free to start. 30-day money-back promise on anything you buy. <a href="refund.html">Refund policy</a></p></div>
+<div class="h3d-stage"><img class="h3d-subj" src="img/hero-couple-cut.webp" alt="A smiling older couple, close together" width="836" height="797"></div></div></section>
+<script type="module" src="fx/hero3d.js"></script>
+"""
+
+
 STRIPES = '<div class="stripes" aria-hidden="true"><img src="art/stripes.svg" alt="" width="1600" height="380"></div>\n'
 
 INSIDE = '''<section class="s inside" aria-label="Inside the Program"><div class="w">
@@ -124,7 +135,7 @@ KEYWORD = '''<section class="kw" aria-label="On Instagram"><div class="w"><b>MOR
 
 def homepage(h):
     i = h.find('<section class="hero full">')
-    h = h[:i] + POSTER + h[i:]
+    h = h[:i] + POSTER + HERO3D + h[i:]
     j = h.find('<section class="s alt">')          # after the first story section
     h = h[:j] + carousel() + h[j:]
     k = h.find('<section class="s alt" id="shop">')
@@ -139,7 +150,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    for d in ('fonts', 'img', 'art'):
+    for d in ('fonts', 'img', 'art', 'fx'):
         shutil.copytree(HERE / d, OUT / d)
     css = (HERE / 'test.css').read_text()
     hc = (ROOT / 'hc.css').read_text()
