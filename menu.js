@@ -1,8 +1,8 @@
-/* Dec 14: every menu carries Start here (first) and Things that help (after The Club) */
+/* Dec 14 (renamed Dec 15 to I'm new here): every menu carries Start here (first) and Things that help (after The Club) */
 (function(){
   [].forEach.call(document.querySelectorAll('details.mnav>div'),function(d){
     var hs=[].map.call(d.querySelectorAll('a'),function(a){return a.getAttribute('href')||''}).join(' ');
-    if(!/start\.html/.test(hs)){var s=document.createElement('a');s.href='/start.html';s.textContent='Start here';d.insertBefore(s,d.firstChild);}
+    if(!/start\.html/.test(hs)){var s=document.createElement('a');s.href='/start.html';s.textContent="I'm new here";d.insertBefore(s,d.firstChild);}
     if(!/things-that-help/.test(hs)){var t=document.createElement('a');t.href='/things-that-help.html';t.textContent='The Hingewell Shop';
       var club=[].filter.call(d.querySelectorAll('a'),function(a){return /club\.html/.test(a.getAttribute('href')||'')})[0];
       if(club&&club.nextSibling)d.insertBefore(t,club.nextSibling);else d.appendChild(t);}
@@ -65,7 +65,7 @@
     'shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
     '#shop':['https://images.pexels.com/photos/5386480/pexels-photo-5386480.jpeg?auto=compress&cs=tinysrgb&w=900','Every price in one place. Sales tax, where it applies, is shown before you pay.'],
     'about-hingewell':['https://images.pexels.com/photos/1417249/pexels-photo-1417249.jpeg?auto=compress&cs=tinysrgb&w=900','We read the studies, then explain them in plain words.'],
-    'start':['https://images.pexels.com/photos/9895729/pexels-photo-9895729.jpeg?auto=compress&cs=tinysrgb&w=900','Start here: tell us what is hardest, get three steps for today.'],
+    'start':['https://images.pexels.com/photos/9895729/pexels-photo-9895729.jpeg?auto=compress&cs=tinysrgb&w=900',"I'm new here: tell us what is hardest, get three steps for today."],
     'things-that-help':['https://images.pexels.com/photos/6868622/pexels-photo-6868622.jpeg?auto=compress&cs=tinysrgb&w=900','The Hingewell Shop: products we picked to make home life with arthritis easier.'],
     'contact':['https://images.pexels.com/photos/5257554/pexels-photo-5257554.jpeg?auto=compress&cs=tinysrgb&w=900','Write to us. A real person writes back.'],
     'circle':['https://images.pexels.com/photos/8172782/pexels-photo-8172782.jpeg?auto=compress&cs=tinysrgb&w=900','The Circle: a small group, opening in January 2027.']
@@ -94,7 +94,7 @@
   function trim(){[].forEach.call(document.querySelectorAll('.hd .nav'),function(n){
     var here=location.pathname.replace(/^\//,'');
     n.innerHTML='';
-    [['/start.html','Start here'],['/things-that-help.html','The Hingewell Shop']].forEach(function(x){
+    [['/start.html',"I'm new here"],['/things-that-help.html','The Hingewell Shop']].forEach(function(x){
       var a=document.createElement('a');a.href=x[0];a.textContent=x[1];
       if(here===x[0].slice(1))a.setAttribute('aria-current','page');n.appendChild(a);});
   });}
