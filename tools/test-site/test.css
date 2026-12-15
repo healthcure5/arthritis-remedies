@@ -154,3 +154,8 @@ html.t-polish .hero .btns{display:flex!important;flex-wrap:wrap;align-items:cent
 html.t-polish .hero .b-ringwrap,html.t-polish .hero .btns>.b{flex:0 0 auto;width:auto!important}
 html.t-polish .hero .b.b1{white-space:nowrap}
 @media (max-width:600px){html.t-polish .hero .btns>*{flex:1 1 100%}html.t-polish .hero .b-ringwrap .b,html.t-polish .hero .btns>.b{width:100%!important}}
+/* Backgrounds and cards (unslop: at most one gradient per page, one way to show depth, spacing instead of divider lines) */
+html.t-polish .s.val,html.t-polish .val{background:#073A42!important}
+html.t-polish .val li{border-top:0!important;padding:9px 0!important}
+html.t-polish .hasvid{background:#FBE3C8!important}
+html.t-polish .rs-d .hw-stats.rs-d-grid{background:#F1F8F7!important;border:1px solid rgba(46,125,128,.22)!important;box-shadow:none!important}
