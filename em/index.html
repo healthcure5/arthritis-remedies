@@ -3,7 +3,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hingewell Co</title>
-<meta http-equiv="refresh" content="2; url=/?utm_source=email&amp;utm_medium=bio">
+<meta http-equiv="refresh" content="2; url=/things-that-help.html?utm_source=email&amp;utm_medium=bio">
 <script>
 /* Short link for email. Sends the visitor on to the site with a tag saying which platform they came from.
    Optional: ?m=post (or short, video, reel, answer), ?c=d1214 for the campaign, ?to=start.html for another page, ?s=nights for a section of that page. */
@@ -14,11 +14,12 @@
   var c=clean(q.get('c'),/^[a-z0-9_-]{1,40}$/);
   var to=q.get('to')||'';
   if(!/^[a-z0-9][a-z0-9_\-\/]{0,79}\.html$/i.test(to)||to.indexOf('//')>-1) to='';
+  if(!to&&m==='bio') to='things-that-help.html'; /* Dec 15: bio links open the Hingewell Shop */
   var sec=clean(q.get('s'),/^[a-z0-9-]{1,30}$/);
   var u='/'+to+'?utm_source=email&utm_medium='+m+(c?'&utm_campaign='+c:'')+(sec?'#'+sec:'');
   location.replace(u);
 })();
 </script></head>
 <body style="font-family:system-ui,sans-serif;font-size:18px;padding:32px">
-<p><a href="/?utm_source=email&amp;utm_medium=bio">Continue to Hingewell Co</a></p>
+<p><a href="/things-that-help.html?utm_source=email&amp;utm_medium=bio">Continue to the Hingewell Shop</a></p>
 </body></html>
