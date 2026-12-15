@@ -1,0 +1,1 @@
+{"size": [1080, 1440], "paper": "#ECE5E1", "seed": 8, "layers": [{"kind": "bands", "from": 0.0, "to": 0.7, "edge": "soft", "fade": 0.1, "bow": 0.06, "sides": 0.12, "centre": 0.95, "stops": [[0.0, "#3096E2"], [0.24, "#C9DCE6"], [0.44, "#F23C14"], [0.62, "#E7A97B"]], "seam": 0.0}], "grain": {"sigma": 4, "fade": [[0.85, 1], [0.98, 0.3]]}}
