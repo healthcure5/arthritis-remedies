@@ -1,26 +1,33 @@
-// Test site: 3D hero (charles-hero-effects ladder, MIT). Three steps, smallest first: warm grainy backdrop,
-// the word behind the couple, then the couple lifting forward and turning gently with the pointer.
+// Test site: 3D look on the ORIGINAL hero photo (charles-hero-effects ladder, MIT). The man is cut out with a mask
+// (img/hero-man-mask.png) and laid over the photo. Steps, smallest first: the word "mornings" appears behind him,
+// then he lifts forward and turns gently with the pointer while the room stays put. Slow; reduced motion shows the end.
 import { createHero, ready, follower, loop, ease, lerp } from './hero.js';
-import { grain } from './grain.js';
 const root = document.documentElement;
-const hero = document.querySelector('.h3d');
-if (hero && root.classList.contains('t-hero3d')) {
-  grain(hero.querySelector('.h3d-grain'), { amount: 0.55, blend: 'soft-light', size: 260, scale: 1.2 });
-  const back = hero.querySelector('.h3d-back'), word = hero.querySelector('.h3d-word'), subj = hero.querySelector('.h3d-subj');
-  const ptr = follower(hero, { lag: 5, sway: 0.25, period: 11 });
+const hero = document.querySelector('.hero.full');
+const photo = hero && hero.querySelector('.heroimg');
+if (hero && photo && root.classList.contains('t-hero3d')) {
+  const word = document.createElement('div'); word.className = 'h3d-word'; word.setAttribute('aria-hidden', 'true'); word.textContent = 'mornings';
+  const man = photo.cloneNode(); man.className = 'heroimg h3d-man'; man.alt = ''; man.removeAttribute('fetchpriority');
+  photo.after(word, man);
+  const place = () => {
+    const r = photo.getBoundingClientRect(), h = hero.getBoundingClientRect();
+    Object.assign(man.style, { left: (r.left - h.left) + 'px', top: (r.top - h.top) + 'px', width: r.width + 'px', height: r.height + 'px' });
+    // the word sits in the bright ceiling, just behind his head
+    word.style.left = (r.left - h.left + r.width * 0.47) + 'px';
+    word.style.top = (r.top - h.top + r.height * 0.13) + 'px';
+  };
+  place(); addEventListener('resize', place);
+  const ptr = follower(hero, { lag: 5, sway: 0.2, period: 12 });
   let lift = 0;
-  const hd = document.querySelector('.hd.over');
   loop((now) => {
-    if (hd && !hd.classList.contains('solid')) hd.classList.add('solid');
     ptr.tick(now);
     const w = hero.clientWidth;
-    subj.style.transform = `translate3d(${-ptr.x * lift * 0.018 * w}px, ${-ptr.y * lift * 0.008 * w}px,0) scale(${1 + 0.05 * lift}) rotateY(${ptr.x * lift * 4}deg)`;
-    word.style.transform = `translate3d(${ptr.x * lift * 0.008 * w}px,0,0)`;
+    man.style.transform = `translate3d(${-ptr.x * lift * 0.014 * w}px, ${-ptr.y * lift * 0.006 * w}px,0) scale(${1 + 0.035 * lift})`;
+    word.style.transform = `translate3d(${ptr.x * lift * 0.006 * w}px,0,0)`;
   });
   const ladder = createHero([
-    { name: 'Warm backdrop', dur: 1.2, ease: ease.soft, apply(p) { back.style.opacity = p; } },
-    { name: 'Word behind', dur: 1.0, ease: ease.soft, apply(p) { word.style.opacity = p; word.style.letterSpacing = lerp(0.04, -0.02, p) + 'em'; } },
-    { name: '3D lift', dur: 1.1, ease: ease.swift, apply(p) { lift = p; subj.style.filter = `drop-shadow(0 ${lerp(0, 24, p)}px ${lerp(0, 28, p)}px rgb(11 40 46 / ${lerp(0, .22, p)}))`; } },
+    { name: 'Word behind', dur: 1.1, ease: ease.soft, apply(p) { word.style.opacity = 0.92 * p; } },
+    { name: '3D lift', dur: 1.2, ease: ease.swift, apply(p) { lift = p; man.style.filter = `drop-shadow(0 ${lerp(0, 18, p)}px ${lerp(0, 26, p)}px rgb(11 40 46 / ${lerp(0, .28, p)}))`; } },
   ], { keys: false });
-  ready().then(() => ladder.play({ delay: 0.5, gap: 0.5 }));
+  ready().then(() => { place(); ladder.play({ delay: 0.6, gap: 0.5 }); });
 }

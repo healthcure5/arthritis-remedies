@@ -9,7 +9,7 @@
     ['thin','Thin italic accents (Instrument Serif)','Thin type is harder to read for 50+ readers',1],
     ['floor','Nothing smaller than 17px','Raises captions, fine print and labels',0],
     ['keyword','"Comment MORNINGS" band','Someone must answer every comment by hand',1],
-    ['hero3d','3D hero (warm backdrop, word behind, the couple lifts forward)','Charles Liu hero-effects ladder; photo cut out here',0,0],
+    ['hero3d','3D look on the hero photo (word behind him, he lifts forward)','Charles Liu hero-effects ladder; he is cut out with a mask',0,1],
     ['polish','Page polish (new design rules, Dec 14)','Body lines at 1.5, headings closer to their text, layered shadows, a bigger main button, balanced headings',0,1]
   ];
   var root=document.documentElement, store={};

@@ -135,7 +135,8 @@ KEYWORD = '''<section class="kw" aria-label="On Instagram"><div class="w"><b>MOR
 
 def homepage(h):
     i = h.find('<section class="hero full">')
-    h = h[:i] + POSTER + HERO3D + h[i:]
+    h = h[:i] + POSTER + h[i:]
+    h = h.replace('</body>', '<script type="module" src="fx/hero3d.js"></script></body>', 1)
     j = h.find('<section class="s alt">')          # after the first story section
     h = h[:j] + carousel() + h[j:]
     k = h.find('<section class="s alt" id="shop">')
