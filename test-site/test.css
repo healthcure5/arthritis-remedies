@@ -126,6 +126,35 @@ html.t-poster .hd.over:not(.solid):not(:has(.mnav[open])) .mnav summary::before{
 .tp .live{display:block;background:#FFF3D6;color:#5A4300;border-radius:8px;padding:8px 10px;margin:0 0 12px;font-size:15px}.tp .live a{color:#5A4300;font-weight:700}
 @media (max-width:600px){.sl .mk span:first-child{display:none}html.t-art #shop{background:#F6EFE6}}
 
+/* ===== Page polish (Dec 14, 2026): graphic-designing "Page polish" rules, from Charles Liu's design tips, design laws and unslop (MIT / CC BY 4.0). Switch: html.t-polish ===== */
+/* Body text: line height 1.5 (was 1.65 to 1.7) */
+html.t-polish :is(p,li,dd,blockquote){line-height:1.5!important}
+/* No lone word on a line; headings wrap evenly */
+html.t-polish :is(h1,h2,h3,h4){text-wrap:balance}
+html.t-polish :is(p,li,dd){text-wrap:pretty}
+/* Long text is left-aligned, never centered */
+html.t-polish .signoff{text-align:left!important}
+/* Headings sit at least twice as close to their own text as to what's above */
+html.t-polish :is(h2,h3){margin-bottom:.45em!important}
+html.t-polish :is(p,ul,ol,figure,img,picture,blockquote,table,.cover)+h2{margin-top:1.5em!important}
+html.t-polish :is(p,ul,ol,figure,img,picture,blockquote,table,.cover)+h3{margin-top:1.1em!important}
+html.t-polish :is(h2,h3)+:is(p,ul,ol){margin-top:0!important}
+/* Layered shadows instead of one big blur: an edge, a contact shadow and a soft lift */
+html.t-polish :is(.cover,.card,.verdicts,.letter-copy,.lib-card,.lib-course,.lib-letter,.bubble,.club-band .wide,.wide.hasvid,main>section:first-child .panel,.mnav .mprev,.mnav>div>.mprev,.shot){
+  box-shadow:0 0 0 1px rgb(11 40 46/.06),0 2px 4px rgb(11 40 46/.06),0 12px 28px -6px rgb(11 40 46/.16)!important}
+html.t-polish .card:hover{box-shadow:0 0 0 1px rgb(11 40 46/.08),0 3px 6px rgb(11 40 46/.08),0 16px 28px -6px rgb(11 40 46/.16)!important}
+html.t-polish .sheet{box-shadow:0 0 0 1px rgb(11 40 46/.08),0 4px 8px rgb(11 40 46/.08),0 20px 28px -8px rgb(11 40 46/.16)!important}
+/* First screen: the main button is clearly the biggest thing to press; the second is quieter */
+html.t-polish .hero .b.b1{font-size:28px!important;line-height:1.4!important;padding:.45em 1em!important;border-radius:.5em!important}
+html.t-polish .hero .b.b3{font-size:17px!important;background:transparent!important;box-shadow:none!important;border:2px solid currentColor!important;padding:.6em 1.2em!important}
+@media (max-width:420px){html.t-polish .hero .b.b1{font-size:25px!important}}
+/* Mixed text sizes on one line sit on the same baseline */
+html.t-polish :is(.price,.prices,.cost){align-items:baseline}
+html.t-polish .hero .btns{display:flex!important;flex-wrap:wrap;align-items:center;gap:14px}
+html.t-polish .hero .b-ringwrap,html.t-polish .hero .btns>.b{flex:0 0 auto;width:auto!important}
+html.t-polish .hero .b.b1{white-space:nowrap}
+@media (max-width:600px){html.t-polish .hero .btns>*{flex:1 1 100%}html.t-polish .hero .b-ringwrap .b,html.t-polish .hero .btns>.b{width:100%!important}}
+
 /* generated: text floor */
 html.t-floor .audc .aud-tag{font-size:17px!important}
 html.t-floor .b-ring{font-size:17px!important}
